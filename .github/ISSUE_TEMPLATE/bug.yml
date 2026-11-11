@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible problem with implemented behavior or documentation.
+title: "bug: "
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Lunlo is currently a planning foundation. Use synthetic examples; omit secrets, personal study content, and local file paths."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: "App/commit version, OS, device, and browser version as relevant."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and impact
+      description: "Sanitized errors or screenshots, frequency, and any workaround."

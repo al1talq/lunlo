@@ -1,0 +1,55 @@
+# Roadmap
+
+Status: planning foundation. GitHub issues are the execution queue; this document explains ordering and release gates.
+
+## Milestone 1: Prove platform capabilities
+
+1. Prove physical-iPhone selection, authorization, shields, local expiration, and early exit. Record supported OS/duration constraints and distribution entitlement steps.
+2. Prove approved Windows link, file, and app launching on unlock/Ready, including replay and crash recovery. Confirm native toolchain prerequisites.
+3. Prove Chrome/Edge native messaging, tab grouping, site restrictions, and cleanup after reconnect/restart.
+
+These independent investigations establish feasibility before building the complete interface. A feasibility result must include reproducible evidence and limitations; it is not a public-ready feature.
+
+## Milestone 2: Connect the study flow
+
+4. Version the shared contracts and define compatibility and validation fixtures.
+5. Build authenticated durable synchronization with ownership policies and reconnect reconciliation.
+6. Build saved workspace authoring, local resource registration, preparation queue, and first-task display.
+7. Integrate foreground phone focus activation, observed device status, local expiration, and early exit.
+
+Exit gate: a manually selected saved setup works end to end on a physical iPhone and Windows computer, with truthful partial states and no AI dependency.
+
+## Milestone 3: Validate with students
+
+8. Add short push-to-talk preparation and ambiguity handling, preserving manual fallback.
+9. Add supported-browser short-form restrictions and regression coverage for educational videos.
+10. Finish onboarding, permission recovery, privacy/account deletion, and public distribution readiness; run the student beta before public release.
+
+## Student beta
+
+Recruit approximately 10–15 consenting students for a two-week comparison. Record their usual routine before introducing prepared workspaces. Use the same definition of start delay: returning to an unlocked computer to a self-reported first academic action. Capture the return marker locally with permission; use a simple manual marker if it cannot be measured reliably.
+
+Evaluate median within-student start delay, successful/partial resource launches, repeated voluntary use, early exits, and reports that setup felt helpful or distracting. Suggested beta goals are a 25% reduction in median start delay and at least 95% successful configured-resource launch attempts. These are hypotheses and release targets, not measured results or claims about grades.
+
+Avoid continuous surveillance to measure productivity. Report missing data, small sample size, and self-report limits. Fix critical blocking, expiry, ownership, and duplicate-launch failures before expansion even if aggregate targets look good.
+
+## Public release gate
+
+Require real-device reliability evidence, Apple entitlements and distribution approval, signed Windows distribution, supported browser listings, truthful onboarding and privacy disclosures, deletion verification, support instructions, and a supported platform matrix. Keep beta access free; billing and pricing require a later product decision.
+
+## GitHub execution index
+
+| Issue | Milestone |
+| --- | --- |
+| [#1 Prove iPhone shields, local expiration, and early exit](https://github.com/al1talq/lunlo/issues/1) | 1 |
+| [#2 Prove approved Windows resource launches and unlock recovery](https://github.com/al1talq/lunlo/issues/2) | 1 |
+| [#3 Prove Chrome and Edge native messaging and restrictions](https://github.com/al1talq/lunlo/issues/3) | 1 |
+| [#4 Version shared workspace, preparation, and session contracts](https://github.com/al1talq/lunlo/issues/4) | 2 |
+| [#5 Implement authenticated durable cross-device synchronization](https://github.com/al1talq/lunlo/issues/5) | 2 |
+| [#6 Build saved class setups and the preparation handoff](https://github.com/al1talq/lunlo/issues/6) | 2 |
+| [#7 Integrate coordinated focus, device status, and early exit](https://github.com/al1talq/lunlo/issues/7) | 2 |
+| [#8 Add brief voice preparation with manual fallback](https://github.com/al1talq/lunlo/issues/8) | 3 |
+| [#9 Add study-friendly short-form restrictions in supported browsers](https://github.com/al1talq/lunlo/issues/9) | 3 |
+| [#10 Prepare onboarding, student beta, and public release evidence](https://github.com/al1talq/lunlo/issues/10) | 3 |
+
+Repository follow-up: [#11 private branch protection support](https://github.com/al1talq/lunlo/issues/11).
