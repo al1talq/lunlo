@@ -4,7 +4,7 @@
 
 Lunlo is a planned study preparation companion for students using an iPhone and a Windows computer. Tell it what you intend to study, return to the right resources, and begin a focus session with selected distractions blocked.
 
-> **Status: planning foundation.** This repository contains specifications, architecture decisions, and a build backlog. There is no runnable app, working device integration, or deployed service yet.
+> **Status: product planning with a website design preview.** This repository contains specifications, architecture decisions, a build backlog, and the [runnable marketing website and editable canvas](website/README.md). Native apps, device integration, and a production signup service are not implemented.
 
 ## The experience
 

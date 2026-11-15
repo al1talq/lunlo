@@ -1,0 +1,5 @@
+Instrument Sans, variable weight 400-700, Latin subset.
+Source: https://github.com/Instrument/instrument-sans
+CSS: https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap
+Binary: https://fonts.gstatic.com/s/instrumentsans/v4/pxiTypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr0SZe1Q.woff2
+License: SIL Open Font License 1.1. Included as InstrumentSans-OFL.txt.

@@ -1,0 +1,2577 @@
+{
+  "version": "2.22",
+  "children": [
+    {
+      "type": "frame",
+      "id": "Ix2ov",
+      "x": 0,
+      "y": 0,
+      "name": "Lunlo · Main website",
+      "clip": true,
+      "width": 1440,
+      "height": 2932,
+      "fill": "$lunlo-paper",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "TBq8a",
+          "x": 0,
+          "y": 0,
+          "name": "Moon poster hero",
+          "width": 1440,
+          "height": 984,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "radial",
+            "enabled": true,
+            "rotation": 0,
+            "size": {
+              "width": 1.5,
+              "height": 1.5
+            },
+            "colors": [
+              {
+                "color": "#456486",
+                "position": 0
+              },
+              {
+                "color": "#243F64",
+                "position": 0.28
+              },
+              {
+                "color": "#122B4D",
+                "position": 0.6
+              },
+              {
+                "color": "#0B203D",
+                "position": 1
+              }
+            ],
+            "center": {
+              "x": 0.8,
+              "y": 0.52
+            }
+          },
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "meuSp",
+              "x": 0,
+              "y": 0,
+              "name": "Layered clouds along the meadow horizon",
+              "width": 1440,
+              "height": 984,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "public/horizon-clouds.png",
+                "mode": "stretch"
+              },
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "o1Xdwi",
+              "x": 950,
+              "y": 230,
+              "name": "Occasional shooting star preview",
+              "context": "Representative moment of the brief shooting star animation. Live browser previews show the occasional motion.",
+              "opacity": 0.78,
+              "rotation": 28,
+              "width": 125,
+              "height": 5,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "JX4xW",
+                  "x": 1.5,
+                  "y": 1.75,
+                  "name": "Shooting star fading trail",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": -90,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#F4FBFF",
+                        "position": 0
+                      },
+                      {
+                        "color": "#C4E5FF88",
+                        "position": 0.18
+                      },
+                      {
+                        "color": "#C4E5FF00",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "width": 123,
+                  "height": 1.5
+                },
+                {
+                  "type": "ellipse",
+                  "id": "O9VGA",
+                  "x": 0,
+                  "y": 1,
+                  "name": "Shooting star bright point",
+                  "fill": "#F4FBFF",
+                  "width": 3,
+                  "height": 3
+                }
+              ]
+            },
+            {
+              "type": "ellipse",
+              "id": "laSIv",
+              "x": 1029.8400000000001,
+              "y": 475.3813333333325,
+              "name": "Night sky star 35",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "egWDh",
+              "x": 492.5799999999981,
+              "y": 292.0293333333327,
+              "name": "Night sky star 34",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "ClehT",
+              "x": 1395.3199999999997,
+              "y": 108.67733333333294,
+              "name": "Night sky star 33",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "Z0moXa",
+              "x": 858.0600000000013,
+              "y": 646.9253333333331,
+              "name": "Night sky star 32",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "fpWAq",
+              "x": 320.7999999999993,
+              "y": 463.5733333333333,
+              "name": "Night sky star 31",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "YLeuk",
+              "x": 1223.539999999999,
+              "y": 280.22133333333255,
+              "name": "Night sky star 30",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "sGF22",
+              "x": 686.2799999999988,
+              "y": 96.86933333333275,
+              "name": "Night sky star 29",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "R5GqwX",
+              "x": 149.02000000000044,
+              "y": 635.1173333333329,
+              "name": "Night sky star 28",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "LYe69",
+              "x": 1051.7600000000002,
+              "y": 451.7653333333331,
+              "name": "Night sky star 27",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "Ok3Ib",
+              "x": 514.5,
+              "y": 268.41333333333336,
+              "name": "Night sky star 26",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "nQyYR",
+              "x": 1417.2399999999998,
+              "y": 85.06133333333304,
+              "name": "Night sky star 25",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "JY5qO",
+              "x": 879.9799999999996,
+              "y": 623.3093333333333,
+              "name": "Night sky star 24",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "H3u6dl",
+              "x": 342.71999999999935,
+              "y": 439.95733333333294,
+              "name": "Night sky star 23",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "PFUrv",
+              "x": 1245.4599999999991,
+              "y": 256.60533333333314,
+              "name": "Night sky star 22",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "wOPj7",
+              "x": 708.2000000000007,
+              "y": 73.25333333333333,
+              "name": "Night sky star 21",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "tpVe3",
+              "x": 170.9400000000005,
+              "y": 611.501333333333,
+              "name": "Night sky star 20",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "KWLDv",
+              "x": 1073.6800000000003,
+              "y": 428.14933333333323,
+              "name": "Night sky star 19",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "daReK",
+              "x": 536.4200000000001,
+              "y": 244.79733333333292,
+              "name": "Night sky star 18",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "tns6R",
+              "x": 1436,
+              "y": 61.44533333333313,
+              "name": "Night sky star 17",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "n2DVg",
+              "x": 901.8999999999996,
+              "y": 599.6933333333334,
+              "name": "Night sky star 16",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "kYSIR",
+              "x": 364.6399999999994,
+              "y": 416.341333333333,
+              "name": "Night sky star 15",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "lPQ4I",
+              "x": 1267.38,
+              "y": 232.98933333333324,
+              "name": "Night sky star 14",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "S2Qqf8",
+              "x": 730.1199999999999,
+              "y": 49.63733333333319,
+              "name": "Night sky star 13",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "eVw50",
+              "x": 192.85999999999967,
+              "y": 587.8853333333332,
+              "name": "Night sky star 12",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "qxc43",
+              "x": 1095.6000000000004,
+              "y": 404.53333333333336,
+              "name": "Night sky star 11",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "JuJBf",
+              "x": 558.3400000000001,
+              "y": 221.18133333333327,
+              "name": "Night sky star 10",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "S4i6Md",
+              "x": 21.079999999999927,
+              "y": 37.82933333333323,
+              "name": "Night sky star 9",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "RFGVU",
+              "x": 923.8199999999997,
+              "y": 576.0773333333332,
+              "name": "Night sky star 8",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "ghroY",
+              "x": 386.55999999999995,
+              "y": 392.72533333333325,
+              "name": "Night sky star 7",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "Z24YQu",
+              "x": 1289.3000000000002,
+              "y": 209.37333333333333,
+              "name": "Night sky star 6",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "A23qR",
+              "x": 752.04,
+              "y": 26.02133333333328,
+              "name": "Night sky star 5",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "X91tXp",
+              "x": 214.77999999999997,
+              "y": 564.2693333333332,
+              "name": "Night sky star 4",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "dEejX",
+              "x": 1117.52,
+              "y": 380.9173333333333,
+              "name": "Night sky star 3",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "emCUL",
+              "x": 580.26,
+              "y": 197.5653333333333,
+              "name": "Night sky star 2",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "ellipse",
+              "id": "aaQcd",
+              "x": 43,
+              "y": 14.213333333333333,
+              "name": "Night sky star 1",
+              "opacity": 0.45,
+              "fill": "#D8F4FF",
+              "width": 1.2,
+              "height": 1.2
+            },
+            {
+              "type": "frame",
+              "id": "mdcdt",
+              "x": 562,
+              "y": 432.96,
+              "name": "Dipper constellation",
+              "width": 150,
+              "height": 79,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "R6nm9x",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Dipper constellation connecting lines",
+                  "opacity": 0.3,
+                  "geometry": "M9 72l39-18 39 8 26-33 49 9 15 38-50 11-14-58",
+                  "viewBox": [
+                    0,
+                    0,
+                    210,
+                    110
+                  ],
+                  "width": 150,
+                  "height": 79,
+                  "stroke": "#B4CEE3",
+                  "strokeWidth": 0.8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "I8pnE2",
+                  "x": 4.728571428571429,
+                  "y": 50.00909090909091,
+                  "name": "Dipper constellation star 1",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "IlLAo",
+                  "x": 32.58571428571428,
+                  "y": 37.08181818181818,
+                  "name": "Dipper constellation star 2",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "dhKp9",
+                  "x": 60.44285714285714,
+                  "y": 42.82727272727272,
+                  "name": "Dipper constellation star 3",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "qe872",
+                  "x": 79.0142857142857,
+                  "y": 19.12727272727273,
+                  "name": "Dipper constellation star 4",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "t8aUXM",
+                  "x": 114.0142857142857,
+                  "y": 25.59090909090909,
+                  "name": "Dipper constellation star 5",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "leeUJ",
+                  "x": 124.72857142857143,
+                  "y": 52.881818181818176,
+                  "name": "Dipper constellation star 6",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "WwrwZ",
+                  "x": 89.0142857142857,
+                  "y": 60.78181818181818,
+                  "name": "Dipper constellation star 7",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "H36mHQ",
+                  "x": 79.0142857142857,
+                  "y": 19.12727272727273,
+                  "name": "Dipper constellation star 8",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Rczjo",
+              "x": 1080,
+              "y": 49.2,
+              "name": "Crown constellation",
+              "width": 190,
+              "height": 100,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "n4rvL",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Crown constellation connecting lines",
+                  "opacity": 0.3,
+                  "geometry": "M12 66l38-43 40 41 52-48 54 39",
+                  "viewBox": [
+                    0,
+                    0,
+                    210,
+                    110
+                  ],
+                  "width": 190,
+                  "height": 100,
+                  "stroke": "#B4CEE3",
+                  "strokeWidth": 0.8
+                },
+                {
+                  "type": "ellipse",
+                  "id": "G8vRP8",
+                  "x": 9.157142857142858,
+                  "y": 58.3,
+                  "name": "Crown constellation star 1",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "cbqV8",
+                  "x": 43.53809523809524,
+                  "y": 19.20909090909091,
+                  "name": "Crown constellation star 2",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "zxExU",
+                  "x": 79.72857142857143,
+                  "y": 56.48181818181818,
+                  "name": "Crown constellation star 3",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "yCNMw",
+                  "x": 126.77619047619048,
+                  "y": 12.845454545454546,
+                  "name": "Crown constellation star 4",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                },
+                {
+                  "type": "ellipse",
+                  "id": "XyT5N",
+                  "x": 175.63333333333335,
+                  "y": 48.3,
+                  "name": "Crown constellation star 5",
+                  "opacity": 0.82,
+                  "fill": "#E2EFFF",
+                  "width": 3.4,
+                  "height": 3.4
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Z2GyCs",
+              "x": 862,
+              "y": 274,
+              "name": "Decorative smooth moon",
+              "width": 570,
+              "height": 650,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "public/moon-smooth.png",
+                "mode": "cover"
+              },
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "K3fuA",
+              "x": 0,
+              "y": 484,
+              "name": "Continuous grass meadow",
+              "width": 1440,
+              "height": 500,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "public/cozy-meadow.png",
+                "mode": "stretch"
+              },
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "NGtmY",
+              "x": 60,
+              "y": 122,
+              "name": "Left headline",
+              "fill": "#F1F4F7",
+              "content": "Less drift.",
+              "lineHeight": 0.83,
+              "fontFamily": "Instrument Sans",
+              "fontSize": 190,
+              "fontWeight": "700",
+              "letterSpacing": -7.6
+            },
+            {
+              "type": "frame",
+              "id": "nTykl",
+              "x": 1066,
+              "y": 678,
+              "name": "Waitlist invitation border",
+              "enabled": false,
+              "width": 310,
+              "height": 125,
+              "fill": "#102D4DBF",
+              "stroke": "#DAE9F4A1",
+              "strokeWidth": 1,
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "CRkC5",
+              "x": 60,
+              "y": 280,
+              "name": "Right headline",
+              "fill": "#F1F4F7",
+              "content": "More orbit.",
+              "lineHeight": 0.83,
+              "fontFamily": "Instrument Sans",
+              "fontSize": 190,
+              "fontWeight": "700",
+              "letterSpacing": -7.6
+            },
+            {
+              "type": "text",
+              "id": "um3To",
+              "x": 60,
+              "y": 534,
+              "name": "Product promise",
+              "fill": "#F8F9FC",
+              "textGrowth": "fixed-width",
+              "width": 350,
+              "content": "A little space.\nA lot more focus.",
+              "lineHeight": 1.02,
+              "fontFamily": "Instrument Sans",
+              "fontSize": 36,
+              "fontWeight": "600",
+              "letterSpacing": -1.26
+            },
+            {
+              "type": "text",
+              "id": "kaorv",
+              "x": 60,
+              "y": 628,
+              "name": "Product introduction",
+              "fill": "#D2DFEB",
+              "textGrowth": "fixed-width",
+              "width": 330,
+              "content": "Your notes. Your tabs. Your next step.\nA study space that’s ready when you are.",
+              "lineHeight": 1.6,
+              "fontFamily": "Instrument Sans",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "PAxFV",
+              "x": 1140,
+              "y": 708,
+              "name": "Join waitlist with moonlit sheen",
+              "width": 240,
+              "height": 56,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": -110,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#CEE2F0",
+                    "position": 0
+                  },
+                  {
+                    "color": "#E9F4FB",
+                    "position": 0.44
+                  },
+                  {
+                    "color": "#D6E9F5",
+                    "position": 1
+                  }
+                ]
+              },
+              "gap": 42,
+              "padding": [
+                17,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "y9W4a",
+                  "name": "Join waitlist button label",
+                  "fill": "#102C48",
+                  "content": "Join waitlist",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "icon",
+                  "id": "HnGde",
+                  "name": "Waitlist arrow",
+                  "width": 19,
+                  "height": 19,
+                  "icon": "arrow-up-right",
+                  "library": "lucide",
+                  "fill": "#102C48"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "BNrLV",
+              "x": 1090,
+              "y": 767,
+              "name": "Platform availability",
+              "enabled": false,
+              "fill": "#D0DCE8",
+              "content": "iPhone + Windows · In development",
+              "fontFamily": "Instrument Sans",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "YFPEC",
+              "x": 1080,
+              "y": 847,
+              "name": "Moon control panel",
+              "enabled": false,
+              "width": 300,
+              "height": 48,
+              "fill": "#10294AE8",
+              "stroke": "#ADC5D34D",
+              "strokeWidth": 1,
+              "gap": 14,
+              "padding": [
+                3,
+                8
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bvs7u",
+                  "name": "Moon control Full",
+                  "fill": "#D0DFEB",
+                  "content": "Full",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "jukUi",
+                  "name": "Moon control Crescent",
+                  "fill": "#D0DFEB",
+                  "content": "Crescent",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon",
+                  "id": "MSzIn",
+                  "name": "Moon control pause",
+                  "width": 14,
+                  "height": 14,
+                  "icon": "pause",
+                  "library": "lucide",
+                  "fill": "#D0DFEB"
+                },
+                {
+                  "type": "icon",
+                  "id": "ga1LY",
+                  "name": "Moon control plus",
+                  "width": 14,
+                  "height": 14,
+                  "icon": "plus",
+                  "library": "lucide",
+                  "fill": "#D0DFEB"
+                },
+                {
+                  "type": "icon",
+                  "id": "i5MFpG",
+                  "name": "Moon control minus",
+                  "width": 14,
+                  "height": 14,
+                  "icon": "minus",
+                  "library": "lucide",
+                  "fill": "#D0DFEB"
+                },
+                {
+                  "type": "icon",
+                  "id": "kO9Zm",
+                  "name": "Moon control rotate-ccw",
+                  "width": 14,
+                  "height": 14,
+                  "icon": "rotate-ccw",
+                  "library": "lucide",
+                  "fill": "#D0DFEB"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H4wG1B",
+              "layoutPosition": "absolute",
+              "x": 60,
+              "y": 922,
+              "name": "Hero boundary",
+              "width": 1320,
+              "height": 62,
+              "stroke": "#D4E3EC52",
+              "strokeWidth": {
+                "top": 1
+              },
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pcbZt",
+                  "name": "A CALMER WAY TO BEGIN",
+                  "fill": "#D7E3EC",
+                  "content": "LESS SETUP. MORE HEADSPACE.",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "zQHEc",
+                  "name": "Prepare. Settle in. Focus.",
+                  "fill": "#D7E3EC",
+                  "content": "Discover your space ↓",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "eAQY7",
+                  "name": "Made for your next small step.",
+                  "fill": "#D7E3EC",
+                  "content": "LUNLO / YOUR NEXT CHAPTER",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k6XVl",
+              "x": 60,
+              "y": 118,
+              "name": "Left poster registration mark",
+              "enabled": false,
+              "width": 7,
+              "height": 7,
+              "fill": "$lunlo-blue"
+            },
+            {
+              "type": "frame",
+              "id": "u7x1j",
+              "x": 1373,
+              "y": 118,
+              "name": "Right poster registration mark",
+              "enabled": false,
+              "width": 7,
+              "height": 7,
+              "fill": "$lunlo-blue"
+            },
+            {
+              "type": "text",
+              "id": "OS9br",
+              "x": 1238,
+              "y": 287,
+              "name": "Moon exploration cue",
+              "enabled": false,
+              "fill": "#CDDCE9",
+              "content": "YOURS TO EXPLORE",
+              "fontFamily": "Instrument Sans",
+              "fontSize": 9,
+              "fontWeight": "normal",
+              "letterSpacing": 0.8
+            },
+            {
+              "type": "text",
+              "id": "YWFDR",
+              "x": 1270,
+              "y": 820,
+              "name": "Moon caption",
+              "enabled": false,
+              "fill": "#E1EBDF",
+              "content": "A little room\nto begin.",
+              "lineHeight": 1.4,
+              "fontFamily": "Instrument Sans",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GrPOx",
+          "x": 0,
+          "y": 984,
+          "name": "Download · Your next chapter",
+          "width": 1440,
+          "height": 502,
+          "fill": "$lunlo-paper",
+          "gap": 132,
+          "padding": [
+            116,
+            60,
+            100,
+            60
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BRQtv",
+              "name": "Download headline and promise",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OeZG4",
+                  "name": "Your next chapter",
+                  "fill": "$lunlo-ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Your next\nchapter.",
+                  "lineHeight": 0.95,
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 94,
+                  "fontWeight": "500",
+                  "letterSpacing": -3.76
+                },
+                {
+                  "type": "text",
+                  "id": "cdN92",
+                  "name": "Find your orbit",
+                  "fill": "$lunlo-grey",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Start small. Make room.\nFind your orbit.",
+                  "lineHeight": 1.45,
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YkIaV",
+              "name": "iPhone and Windows download options",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "P5Hraw",
+                  "name": "Release availability",
+                  "width": "fill_container",
+                  "height": 40,
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "DBzsH",
+                      "name": "Development status dot",
+                      "fill": "$lunlo-blue",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "J5J5G",
+                      "name": "Development status",
+                      "fill": "$lunlo-grey",
+                      "content": "In development. A little closer every day.",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AkTvJ",
+                  "name": "Lunlo for iPhone",
+                  "width": "fill_container",
+                  "height": 100,
+                  "stroke": "#CBD5DD",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 21,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "hCmIP",
+                      "name": "iPhone icon",
+                      "width": 30,
+                      "height": 30,
+                      "icon": "smartphone",
+                      "library": "lucide",
+                      "fill": "$lunlo-blue"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Rt8ml",
+                      "name": "iPhone platform copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "O4Kud",
+                          "name": "iPhone download heading",
+                          "fill": "$lunlo-ink",
+                          "content": "Lunlo for iPhone",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 21,
+                          "fontWeight": "500",
+                          "letterSpacing": -0.42
+                        },
+                        {
+                          "type": "text",
+                          "id": "gHKKg",
+                          "name": "iPhone download detail",
+                          "fill": "$lunlo-grey",
+                          "content": "Make space for focus.",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "C7ZwTd",
+                      "name": "iPhone coming soon",
+                      "fill": "$lunlo-grey",
+                      "content": "Coming soon",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "FxkRy",
+                      "name": "iPhone download icon",
+                      "width": 19,
+                      "height": 19,
+                      "icon": "download",
+                      "library": "lucide",
+                      "fill": "$lunlo-grey"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FfcBg",
+                  "name": "Lunlo for Windows",
+                  "width": "fill_container",
+                  "height": 100,
+                  "stroke": "#CBD5DD",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 21,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "X0SPB",
+                      "name": "Windows icon",
+                      "width": 30,
+                      "height": 30,
+                      "icon": "monitor",
+                      "library": "lucide",
+                      "fill": "$lunlo-blue"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vc0gT",
+                      "name": "Windows platform copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 7,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wmx1U",
+                          "name": "Windows download heading",
+                          "fill": "$lunlo-ink",
+                          "content": "Lunlo for Windows",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 21,
+                          "fontWeight": "500",
+                          "letterSpacing": -0.42
+                        },
+                        {
+                          "type": "text",
+                          "id": "KQYci",
+                          "name": "Windows download detail",
+                          "fill": "$lunlo-grey",
+                          "content": "Your desk, ready for you.",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "oyNSw",
+                      "name": "Windows coming soon",
+                      "fill": "$lunlo-grey",
+                      "content": "Coming soon",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "dmwkz",
+                      "name": "Windows download icon",
+                      "width": 19,
+                      "height": 19,
+                      "icon": "download",
+                      "library": "lucide",
+                      "fill": "$lunlo-grey"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P70Ib",
+                  "name": "Download release note",
+                  "width": "fill_container",
+                  "stroke": "#CBD5DD",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SUrGF",
+                      "name": "Native release availability",
+                      "fill": "$lunlo-grey",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Both companions are on their way. Downloads will appear here when they’re ready.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j2uE4j",
+          "x": 0,
+          "y": 1486,
+          "name": "Questions · A little clarity",
+          "width": 1440,
+          "height": 276,
+          "fill": "$lunlo-paper",
+          "gap": 132,
+          "padding": [
+            35,
+            60,
+            60,
+            60
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "USNzP",
+              "name": "A little clarity",
+              "fill": "$lunlo-ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "A little clarity.",
+              "fontFamily": "Instrument Sans",
+              "fontSize": 29,
+              "fontWeight": "500",
+              "letterSpacing": -0.58
+            },
+            {
+              "type": "frame",
+              "id": "Yqbpt",
+              "name": "Question disclosure rows",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "J3sEg",
+                  "name": "When can I download Lunlo?",
+                  "width": "fill_container",
+                  "height": 60,
+                  "stroke": "#CBD5DD",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WqtbL",
+                      "name": "When can I download Lunlo? label",
+                      "fill": "$lunlo-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "When can I download Lunlo?",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "BrNyZ",
+                      "name": "When can I download Lunlo? expand",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "plus",
+                      "library": "lucide",
+                      "fill": "$lunlo-ink"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MyZK8",
+                  "name": "Why iPhone and Windows?",
+                  "width": "fill_container",
+                  "height": 60,
+                  "stroke": "#CBD5DD",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZblAd",
+                      "name": "Why iPhone and Windows? label",
+                      "fill": "$lunlo-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Why iPhone and Windows?",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "sjl8J",
+                      "name": "Why iPhone and Windows? expand",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "plus",
+                      "library": "lucide",
+                      "fill": "$lunlo-ink"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qsOa2",
+                  "name": "Does preparing my space start phone blocking?",
+                  "width": "fill_container",
+                  "height": 60,
+                  "stroke": "#CBD5DD",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PJMnE",
+                      "name": "Does preparing my space start phone blocking? label",
+                      "fill": "$lunlo-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Does preparing my space start phone blocking?",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "ZiRvY",
+                      "name": "Does preparing my space start phone blocking? expand",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "plus",
+                      "library": "lucide",
+                      "fill": "$lunlo-ink"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FGlRZ",
+          "x": 0,
+          "y": 1762,
+          "name": "Lunlo · Poster signature",
+          "width": 1440,
+          "height": 402,
+          "fill": "#0B203D",
+          "layout": "vertical",
+          "padding": [
+            15,
+            60,
+            28,
+            60
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "LJWkO",
+              "layoutPosition": "absolute",
+              "x": 0,
+              "y": 0,
+              "name": "Quiet footer stars",
+              "clip": true,
+              "width": 1440,
+              "height": 402,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "pjROE",
+                  "x": 43.199999999999996,
+                  "y": 32.160000000000004,
+                  "name": "Footer star 1",
+                  "opacity": 0.019296000000000004,
+                  "fill": "#E0EFFF",
+                  "width": 2.2,
+                  "height": 2.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "edTN8",
+                  "x": 580.464,
+                  "y": 111.4746,
+                  "name": "Footer star 2",
+                  "opacity": 0.09846923,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "tqHtm",
+                  "x": 1117.728,
+                  "y": 190.78920000000002,
+                  "name": "Footer star 3",
+                  "opacity": 0.21,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "AzXpW",
+                  "x": 214.9920000000001,
+                  "y": 270.1038,
+                  "name": "Footer star 4",
+                  "opacity": 0.261,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "X1qzSA",
+                  "x": 752.2560000000001,
+                  "y": 349.41839999999996,
+                  "name": "Footer star 5",
+                  "opacity": 0.312,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "i3sjc",
+                  "x": 1289.5200000000002,
+                  "y": 50.85300000000002,
+                  "name": "Footer star 6",
+                  "opacity": 0.10255355000000005,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "tg3Y1",
+                  "x": 386.78400000000016,
+                  "y": 130.1676,
+                  "name": "Footer star 7",
+                  "opacity": 0.29938548,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "SqXFN",
+                  "x": 924.0480000000002,
+                  "y": 209.48220000000003,
+                  "name": "Footer star 8",
+                  "opacity": 0.108,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "y14I7",
+                  "x": 21.31200000000026,
+                  "y": 288.7968,
+                  "name": "Footer star 9",
+                  "opacity": 0.159,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "bClmJ",
+                  "x": 558.5760000000002,
+                  "y": 368.1114,
+                  "name": "Footer star 10",
+                  "opacity": 0.21,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "nPIaN",
+                  "x": 1095.8400000000004,
+                  "y": 69.54600000000005,
+                  "name": "Footer star 11",
+                  "opacity": 0.10084170000000006,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "N9ehn3",
+                  "x": 193.10400000000035,
+                  "y": 148.8606,
+                  "name": "Footer star 12",
+                  "opacity": 0.25802504,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "b7WtQW",
+                  "x": 730.3680000000005,
+                  "y": 228.17519999999996,
+                  "name": "Footer star 13",
+                  "opacity": 0.363,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "UqCqy",
+                  "x": 1267.6320000000005,
+                  "y": 307.48980000000006,
+                  "name": "Footer star 14",
+                  "opacity": 0.414,
+                  "fill": "#E0EFFF",
+                  "width": 2.2,
+                  "height": 2.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "xF2UG",
+                  "x": 364.8960000000004,
+                  "y": 8.924400000000109,
+                  "name": "Footer star 15",
+                  "opacity": 0.005354640000000065,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Jo8FS",
+                  "x": 902.1600000000013,
+                  "y": 88.23899999999996,
+                  "name": "Footer star 16",
+                  "opacity": 0.07794444999999997,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "m3fBR6",
+                  "x": 1438.8,
+                  "y": 167.55360000000002,
+                  "name": "Footer star 17",
+                  "opacity": 0.19547920000000002,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "eZgp4",
+                  "x": 536.6879999999998,
+                  "y": 246.8682000000001,
+                  "name": "Footer star 18",
+                  "opacity": 0.261,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "RcgVE",
+                  "x": 1073.9520000000007,
+                  "y": 326.1828,
+                  "name": "Footer star 19",
+                  "opacity": 0.312,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Tdo3H",
+                  "x": 171.21600000000146,
+                  "y": 27.617400000000014,
+                  "name": "Footer star 20",
+                  "opacity": 0.05569509000000002,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "fXQWv",
+                  "x": 708.4800000000006,
+                  "y": 106.9320000000001,
+                  "name": "Footer star 21",
+                  "opacity": 0.2459436000000002,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "g2J84",
+                  "x": 1245.744,
+                  "y": 186.24659999999992,
+                  "name": "Footer star 22",
+                  "opacity": 0.108,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "exxbe",
+                  "x": 343.0080000000007,
+                  "y": 265.56120000000004,
+                  "name": "Footer star 23",
+                  "opacity": 0.159,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "IKOjG",
+                  "x": 880.2720000000015,
+                  "y": 344.8758000000001,
+                  "name": "Footer star 24",
+                  "opacity": 0.21,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "jA7QC",
+                  "x": 1417.5360000000007,
+                  "y": 46.31039999999992,
+                  "name": "Footer star 25",
+                  "opacity": 0.06715007999999989,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "q183xN",
+                  "x": 514.8,
+                  "y": 125.625,
+                  "name": "Footer star 26",
+                  "opacity": 0.21775,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "wEuyU",
+                  "x": 1052.0640000000008,
+                  "y": 204.93960000000007,
+                  "name": "Footer star 27",
+                  "opacity": 0.363,
+                  "fill": "#E0EFFF",
+                  "width": 2.2,
+                  "height": 2.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "nGunt",
+                  "x": 149.3280000000017,
+                  "y": 284.25420000000014,
+                  "name": "Footer star 28",
+                  "opacity": 0.414,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "r6TSpV",
+                  "x": 686.5920000000009,
+                  "y": 363.56880000000024,
+                  "name": "Footer star 29",
+                  "opacity": 0.108,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "f1arB",
+                  "x": 1223.8560000000002,
+                  "y": 65.00339999999984,
+                  "name": "Footer star 30",
+                  "opacity": 0.05741966999999986,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "eCBio",
+                  "x": 321.1200000000026,
+                  "y": 144.3179999999999,
+                  "name": "Footer star 31",
+                  "opacity": 0.16837099999999988,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "YX5qh",
+                  "x": 858.3840000000018,
+                  "y": 223.63259999999997,
+                  "name": "Footer star 32",
+                  "opacity": 0.261,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "jYiUp",
+                  "x": 1395.648000000001,
+                  "y": 302.94720000000007,
+                  "name": "Footer star 33",
+                  "opacity": 0.312,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "MyPO9",
+                  "x": 492.9120000000002,
+                  "y": 4.381800000000128,
+                  "name": "Footer star 34",
+                  "opacity": 0.008836630000000258,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "azoph",
+                  "x": 1030.1759999999995,
+                  "y": 83.6964000000002,
+                  "name": "Footer star 35",
+                  "opacity": 0.19250172000000046,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "RIUtn",
+                  "x": 127.44000000000197,
+                  "y": 163.01100000000028,
+                  "name": "Footer star 36",
+                  "opacity": 0.09780660000000016,
+                  "fill": "#E0EFFF",
+                  "width": 1.2,
+                  "height": 1.2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "L5BTP",
+              "name": "Oversized Lunlo signature",
+              "fill": "$lunlo-blue",
+              "content": "lunlo.",
+              "lineHeight": 0.8,
+              "fontFamily": "Instrument Sans",
+              "fontSize": 345,
+              "fontWeight": "600",
+              "letterSpacing": -13.8
+            },
+            {
+              "type": "frame",
+              "id": "wLFcn",
+              "name": "Signature breathing room",
+              "width": 1,
+              "height": 45
+            },
+            {
+              "type": "frame",
+              "id": "cbydt",
+              "name": "Footer navigation",
+              "width": "fill_container",
+              "stroke": "$lunlo-ink",
+              "strokeWidth": {
+                "top": 1
+              },
+              "padding": [
+                22,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZJDqK",
+                  "name": "Your study space, ready.",
+                  "fill": "$lunlo-grey",
+                  "content": "Your study space, ready.",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "r2blE",
+                  "name": "iPhone + Windows",
+                  "fill": "$lunlo-grey",
+                  "content": "iPhone + Windows",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "ELhOO",
+                  "name": "Back to the beginning",
+                  "fill": "$lunlo-grey",
+                  "content": "Back to the beginning",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "m0sOKI",
+          "x": 0,
+          "y": 2164,
+          "name": "The idea · Make room",
+          "width": 1440,
+          "height": 768,
+          "fill": "#243F64",
+          "layout": "vertical",
+          "padding": [
+            84,
+            60,
+            28,
+            60
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "u5n6M",
+              "name": "Make room poster composition",
+              "width": "fill_container",
+              "height": 311,
+              "gap": 132,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e6MO2",
+                  "name": "Make room headline",
+                  "width": 620,
+                  "height": "fill_container",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jNFII",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Make",
+                      "fill": "$lunlo-paper",
+                      "content": "Make",
+                      "lineHeight": 0.83,
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 187,
+                      "fontWeight": "500",
+                      "letterSpacing": -7.48
+                    },
+                    {
+                      "type": "text",
+                      "id": "tUeMI",
+                      "x": 115,
+                      "y": 155,
+                      "name": "Room",
+                      "fill": "$lunlo-paper",
+                      "content": "room.",
+                      "lineHeight": 0.83,
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 187,
+                      "fontWeight": "500",
+                      "letterSpacing": -7.48
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Wl5Fi",
+                  "name": "Product story introduction",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "YUx1l",
+                      "name": "Make room directional arrow",
+                      "width": 106,
+                      "height": 106,
+                      "icon": "arrow-up-right",
+                      "library": "lucide",
+                      "fill": "$lunlo-paper"
+                    },
+                    {
+                      "type": "text",
+                      "id": "igYU6",
+                      "name": "For the thing you sat down to do",
+                      "fill": "$lunlo-paper",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "For the thing\nyou sat down to do.",
+                      "lineHeight": 1.08,
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 43,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.86
+                    },
+                    {
+                      "type": "text",
+                      "id": "YDfDX",
+                      "name": "The moment before starting",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Lunlo is being built for the moment between\nwanting to start and actually starting.",
+                      "lineHeight": 1.65,
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Vzvjw",
+              "name": "Story breathing space",
+              "width": 1,
+              "height": 94
+            },
+            {
+              "type": "frame",
+              "id": "A56mm",
+              "name": "Prepare settle focus sequence",
+              "width": "fill_container",
+              "height": 145,
+              "gap": 60,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jcYmS",
+                  "name": "Prepare. step",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "#83C1D5",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 26,
+                  "padding": [
+                    23,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hZoGX",
+                      "name": "Prepare. order",
+                      "fill": "#FFFFFF",
+                      "content": "01",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ER7G0",
+                      "name": "Prepare. copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pHwHU",
+                          "name": "Prepare. heading",
+                          "fill": "$lunlo-paper",
+                          "content": "Prepare.",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 30,
+                          "fontWeight": "500",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "fWdCK",
+                          "name": "Prepare. description",
+                          "fill": "#FFFFFF",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Save your class setup. Your notes, your resources, and one clear first step.",
+                          "lineHeight": 1.7,
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LHdBn",
+                  "name": "Settle in. step",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "#83C1D5",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 26,
+                  "padding": [
+                    23,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zUVxC",
+                      "name": "Settle in. order",
+                      "fill": "#FFFFFF",
+                      "content": "02",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rCTh5",
+                      "name": "Settle in. copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W7zrn5",
+                          "name": "Settle in. heading",
+                          "fill": "$lunlo-paper",
+                          "content": "Settle in.",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 30,
+                          "fontWeight": "500",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "by5JO",
+                          "name": "Settle in. description",
+                          "fill": "#FFFFFF",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Back at your Windows computer, choose Ready to open your approved study resources.",
+                          "lineHeight": 1.7,
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jVxmP",
+                  "name": "Focus. step",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "#83C1D5",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 26,
+                  "padding": [
+                    23,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Z93mia",
+                      "name": "Focus. order",
+                      "fill": "#FFFFFF",
+                      "content": "03",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M4W6F",
+                      "name": "Focus. copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "btf52",
+                          "name": "Focus. heading",
+                          "fill": "$lunlo-paper",
+                          "content": "Focus.",
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 30,
+                          "fontWeight": "500",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "JIgae",
+                          "name": "Focus. description",
+                          "fill": "#FFFFFF",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Start focus on your iPhone. Confirm your selected blocks, then put it away.",
+                          "lineHeight": 1.7,
+                          "fontFamily": "Instrument Sans",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "otE0w",
+              "name": "Sequence breathing space",
+              "width": 1,
+              "height": 66
+            },
+            {
+              "type": "frame",
+              "id": "y4X1L",
+              "name": "Story footnote",
+              "width": "fill_container",
+              "stroke": "#83C1D5",
+              "strokeWidth": {
+                "top": 1
+              },
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "aBbjc",
+                  "name": "One small ritual",
+                  "fill": "#FFFFFF",
+                  "content": "One small ritual. A clearer beginning.",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "fFPqV",
+                  "name": "Planned experience",
+                  "fill": "#FFFFFF",
+                  "content": "The planned Lunlo experience.",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jFAnc",
+          "x": 0,
+          "y": 0,
+          "name": "Navigation over sky",
+          "width": 1440,
+          "height": 84,
+          "fill": "#00000000",
+          "stroke": "#FFFFFF26",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "KC8WH",
+              "x": 60,
+              "y": 22,
+              "name": "Lunlo wordmark",
+              "fill": "#F8F9FC",
+              "content": "lunlo.",
+              "fontFamily": "Instrument Sans",
+              "fontSize": 40,
+              "fontWeight": "700",
+              "letterSpacing": -1.68
+            },
+            {
+              "type": "frame",
+              "id": "k6l89v",
+              "x": 240,
+              "y": 0,
+              "name": "Navigation links",
+              "width": 1140,
+              "height": 84,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j2RfR",
+                  "x": 0,
+                  "y": 36,
+                  "name": "The idea",
+                  "fill": "#C8D4E3",
+                  "content": "Your study space, ready.",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "QAuDv",
+                  "x": 919,
+                  "y": 0,
+                  "name": "Main page links",
+                  "height": 84,
+                  "gap": 30,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J3foln",
+                      "name": "How it works navigation",
+                      "fill": "#F1F4F7",
+                      "content": "How it works",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EVfVH",
+                      "name": "The idea navigation",
+                      "fill": "#F8F9FC",
+                      "content": "The idea",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "v38x3",
+                      "name": "FAQs navigation",
+                      "fill": "#F8F9FC",
+                      "content": "FAQs",
+                      "fontFamily": "Instrument Sans",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "P1Pom",
+              "x": 1226,
+              "y": 20,
+              "name": "Join waitlist navigation",
+              "enabled": false,
+              "fill": "#E3F2FA",
+              "stroke": "$lunlo-ink",
+              "gap": 28,
+              "padding": [
+                13,
+                18
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IEG1v",
+                  "name": "Join waitlist navigation label",
+                  "fill": "#102C48",
+                  "content": "Join waitlist",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "icon",
+                  "id": "GZBA5",
+                  "name": "Download navigation arrow",
+                  "width": 17,
+                  "height": 17,
+                  "icon": "arrow-up-right",
+                  "library": "lucide",
+                  "fill": "#102C48"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "browser",
+      "id": "j636J",
+      "x": 1540,
+      "y": 0,
+      "name": "Lunlo · Home · Desktop",
+      "width": 1440,
+      "height": 1000,
+      "url": "127.0.0.1:4173/?revision=meteor-motion-ready"
+    },
+    {
+      "type": "browser",
+      "id": "m17yiv",
+      "x": 3060,
+      "y": 0,
+      "name": "Lunlo · Home · Phone",
+      "width": 390,
+      "height": 1100,
+      "url": "127.0.0.1:4173/?revision=meteor-motion-ready",
+      "deviceId": "phone"
+    },
+    {
+      "type": "browser",
+      "id": "PLZnI",
+      "x": 3490,
+      "y": 0,
+      "name": "Lunlo · Waitlist preview",
+      "width": 1200,
+      "height": 1200,
+      "url": "127.0.0.1:4173/waitlist?revision=meteor-motion-ready"
+    },
+    {
+      "type": "path",
+      "id": "FVUQw",
+      "x": 3932,
+      "y": 1482,
+      "geometry": "M0 0",
+      "width": 0,
+      "height": 0,
+      "stroke": "#000000",
+      "strokeWidth": 1
+    }
+  ],
+  "variables": {
+    "lunlo-paper": {
+      "type": "color",
+      "value": "#132E50"
+    },
+    "lunlo-ink": {
+      "type": "color",
+      "value": "#F1F4F7"
+    },
+    "lunlo-blue": {
+      "type": "color",
+      "value": "#B6DEEF"
+    },
+    "lunlo-grey": {
+      "type": "color",
+      "value": "#C2CFDE"
+    },
+    "lunlo-font": {
+      "type": "string",
+      "value": "Instrument Sans"
+    }
+  },
+  "fileToken": "b8083450-ac40-46b2-a987-aca7457f1186"
+}
