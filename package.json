@@ -1,0 +1,14 @@
+{
+  "name": "lunlo-local-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "start:lan": "node src/server.js --lan",
+    "test": "node --test"
+  }
+}

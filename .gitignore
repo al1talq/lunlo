@@ -40,3 +40,7 @@ Thumbs.db
 Desktop.ini
 *.log
 *.tmp
+
+# Local prototype data and generated code graph
+.lunlo/
+graphify-out/
