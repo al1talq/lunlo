@@ -20,12 +20,11 @@ The product is an installed iPhone or Android app and an installed Windows compa
 
 ## App design skills
 
-Read the [product specification](docs/PRODUCT.md) and [design direction](docs/DESIGN.md) before designing or reviewing the installed apps.
+Use `apple-design` as the primary skill for every Lunlo UI and UX task across iPhone, Android, and Windows. Read its `SKILL.md` and the relevant references before planning, designing, implementing, or reviewing an interface. If the installed skill is unavailable, use the upstream copy. [Apple Design skill](https://github.com/dickwu/apple-design-skill/blob/main/SKILL.md)
 
-- Use `impeccable` for visual hierarchy, typography, layout, interaction polish, and accessibility reviews across the iPhone, Android, and Windows apps. [Impeccable](https://github.com/pbakaus/impeccable)
-- Use `apple-design` for iPhone design and review, including native navigation, controls, accessibility, and motion. Use the official Human Interface Guidelines directly if the skill is unavailable. [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+Apply the skill's design principles across the apps. Use the Apple Human Interface Guidelines for iPhone and follow Android and Windows conventions for their native controls and navigation. Read Lunlo's [product specification](docs/PRODUCT.md) and [design direction](docs/DESIGN.md) for project context. [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
 
-Follow each platform's conventions for its controls and navigation. If a skill is unavailable, report that in the design handoff and continue with the applicable platform guidance.
+Use `impeccable` as a supporting skill for targeted critique and polish. [Impeccable](https://github.com/pbakaus/impeccable)
 
 ## Implementation and verification
 
