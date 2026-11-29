@@ -1,12 +1,13 @@
 # Architecture decisions
 
-Status: intended design, not an implemented system.
+The local browser MVP pairs one phone with one Windows host on a trusted LAN. A dependency-free Node server on Windows persists the class, preparation, and timer state. An ephemeral pairing code grants phone access. **Ready** opens the first approved HTTPS resource in a browser tab. [Local MVP contract](LOCAL_MVP.md)
 
-## Components
+## Planned native components
 
 | Component | Responsibility | Technology |
 | --- | --- | --- |
 | iPhone app | Preparation, voice input, local selection, shields, local expiration | SwiftUI; Speech; Family Controls, Managed Settings, Device Activity |
+| Android app | Preparation, timer, and optional native protection after feasibility | Platform-specific implementation to be evaluated |
 | Windows companion | Workspace authoring, local resource registry, unlock detection, launch ledger, timer | Tauri, React/TypeScript, narrowly scoped Rust commands |
 | Browser extension | Tab grouping, navigation restrictions, study-video surfaces | Manifest V3; Chrome and Edge |
 | Shared service | Authentication, durable preparations/sessions, acknowledgments, reconciliation | Supabase Auth, Postgres, Realtime |
@@ -14,11 +15,11 @@ Status: intended design, not an implemented system.
 
 ```mermaid
 flowchart LR
-    Phone[iPhone app] <-->|Authenticated state| Cloud[Auth + durable session service]
+    Phone[iPhone or Android app] <-->|Authenticated state| Cloud[Auth + durable session service]
     Cloud <-->|Authenticated state| Desktop[Windows companion]
     Desktop <-->|Native messaging| Extension[Chrome / Edge extension]
     Desktop --> Resources[Approved apps and local files]
-    Phone --> Shields[Local Screen Time controls]
+    Phone --> Shields[Platform-specific phone controls]
     Extension --> Browser[Study tabs and website restrictions]
 ```
 
@@ -34,16 +35,16 @@ flowchart LR
 ## Primary flows
 
 1. Windows saves workspace metadata and URLs; local-only resource registrations are represented remotely by opaque IDs and labels.
-2. iPhone creates a confirmed preparation referencing a workspace revision and a selected computer.
+2. The phone creates a confirmed preparation referencing a workspace revision and a selected computer.
 3. Windows reconciles pending state on startup, reconnect, unlock, or Ready. It persists its execution ledger before launching resources and reports per-resource results.
-4. The foreground iPhone applies shields and schedules expiration, then creates/acknowledges the focus session. The companion applies browser policy and reports its own result.
+4. In the foreground, the phone applies supported protection and schedules expiration, then reports the observed session state. The companion applies browser policy and reports its own result.
 5. Each client expires its restrictions locally. Shared end/cancel events reconcile when connections return.
 
 See [contracts](CONTRACTS.md) for proposed state vocabulary and [reliability and privacy](RELIABILITY_AND_PRIVACY.md) for recovery rules.
 
 ## Decisions and remaining evidence
 
-- Use native SwiftUI for the Screen Time boundary rather than making the mobile app a web wrapper.
+- Use SwiftUI for the native iPhone Screen Time boundary. Evaluate Android permissions, cleanup, and distribution on physical Android devices before implementing app protection.
 - Use Tauri for the Windows UI with a small, allowlisted native surface.
 - Support Chrome and Edge first; use existing authenticated browser profiles instead of embedding a new browser.
 - Use Supabase for the shared service; build no live project in the documentation phase.

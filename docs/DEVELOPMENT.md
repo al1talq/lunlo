@@ -1,17 +1,33 @@
 # Development guide
 
-## Current state
+## Local browser MVP
 
-This repository is docs-only. There are no package manifests, dependencies, app entrypoints, CI builds, or services to start. Read the [product](PRODUCT.md), [architecture](ARCHITECTURE.md), and [roadmap](ROADMAP.md) before scaffolding.
+Use Node.js 24 and npm. There are no runtime or development packages to install for the local MVP. The marketing site in `website/` has its own package and commands.
 
 ```powershell
-git clone https://github.com/al1talq/lunlo.git
-cd lunlo
-git status
-git switch -c docs/your-change
+npm.cmd start
+npm.cmd test
 ```
 
-The current local checkout is expected at `C:\Users\alial\Projects\lunlo`. Open that folder in your editor or start your coding agent from it so repository instructions and relative paths apply. In PowerShell, use `npm.cmd` if execution policy prevents the npm PowerShell shim from running.
+Run the first command on Windows and open `http://127.0.0.1:4173`. Use **Open phone preview** from the pairing controls to exercise the phone view with the server bound to loopback. Copy the pairing code into that view. Run tests in a second terminal or after stopping the server.
+
+For a physical phone, stop the loopback server and run `npm.cmd run start:lan` on Windows. Open the LAN address shown in the Windows pairing panel in iPhone Safari or Android Chrome while connected to the same trusted Wi-Fi, then enter the desktop's pairing code. If the phone cannot connect, check Windows' private-network firewall setting and whether the Wi-Fi network isolates connected devices. Use the loopback preview if LAN access is unavailable. The LAN server uses HTTP and is intended for a trusted private network. Keep it off public networks.
+
+Class setups and session state are stored in `.lunlo/state.json`, which Git ignores. Set `LUNLO_PORT` if the default port is occupied or `LUNLO_DATA_DIR` to use a separate data directory. A server restart generates a new pairing code. The PC must remain running for the phone and desktop to stay in sync.
+
+The end-to-end walkthrough is to save a class and an HTTPS resource on Windows, queue it from the phone, choose **Ready** on the PC, then start and end a timer from the phone. Check that the first task and unchanged Windows tabs are visible, a second Ready cannot consume the same preparation, and the timer converges on both views. Save a resume note and confirm it survives a restart. Run the same walkthrough separately on physical iPhone and Android devices before claiming real-device verification.
+
+## Graphify
+
+Generate a local source graph after structural changes. Code-only extraction uses AST analysis and zero model calls. Generated graph files stay local.
+
+```powershell
+$env:GRAPHIFY_NO_AUTO_REFRESH = '1'
+uv run --no-project --with graphifyy==0.9.123 graphify extract . --code-only
+uv run --no-project --with graphifyy==0.9.123 graphify cluster-only . --no-label
+uv run --no-project --with graphifyy==0.9.123 graphify query "How does the Ready action open the saved study link?"
+```
+
 
 ## Windows prerequisites for future app work
 
@@ -31,7 +47,7 @@ At planning time Node and npm were available; Rust and Cargo were not available 
 
 Choose minimum OS versions and exact tool versions during platform feasibility, then record and pin the supported matrix. Do not introduce a dependency on the latest iOS speech API without checking the intended minimum OS.
 
-## Future monorepo layout
+## Future native application layout
 
 This is a map for later scaffolding; these application directories do not exist yet.
 
@@ -39,6 +55,7 @@ This is a map for later scaffolding; these application directories do not exist 
 apps/desktop/       Tauri, React/TypeScript, native commands
 apps/extension/     Manifest V3 Chrome/Edge extension
 apps/ios/           SwiftUI app and Screen Time extensions
+apps/android/       Planned Android client
 packages/contracts/ Versioned schemas and TypeScript contracts
 supabase/           Reviewed migrations and server endpoints
 docs/               Product, architecture, reliability, and decisions

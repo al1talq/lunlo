@@ -1,6 +1,6 @@
 # Proposed shared contracts
 
-Status: design vocabulary for implementation. These are not deployed APIs, generated types, or a finalized database migration. The contracts issue must turn them into versioned schemas before client integration.
+Status: design vocabulary for native implementation. See the [local MVP contract](LOCAL_MVP.md) for the implemented browser API. These are not deployed APIs, generated types, or a finalized database migration. The contracts issue must turn them into versioned schemas before client integration.
 
 ## Entities
 

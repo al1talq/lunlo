@@ -1,12 +1,17 @@
 # Roadmap
 
-Status: planning foundation. GitHub issues are the execution queue; this document explains ordering and release gates.
+GitHub issues are the execution queue. This roadmap tracks the local MVP and the planned native release gates.
+
+## Local MVP
+
+Start with the [manual browser handoff](LOCAL_MVP.md) for Windows paired with iPhone or Android on the same network. Validate class setup, Prepare, Ready, timer, and notes before adding native restrictions or cloud sync. This tests the central flow in [issue #6](https://github.com/al1talq/lunlo/issues/6) and the timer portion of [issue #7](https://github.com/al1talq/lunlo/issues/7).
 
 ## Milestone 1: Prove platform capabilities
 
 1. Prove physical-iPhone selection, authorization, shields, local expiration, and early exit. Record supported OS/duration constraints and distribution entitlement steps.
 2. Prove approved Windows link, file, and app launching on unlock/Ready, including replay and crash recovery. Confirm native toolchain prerequisites.
 3. Prove Chrome/Edge native messaging, tab grouping, site restrictions, and cleanup after reconnect/restart.
+Evaluate Android app protection, permission recovery, offline expiry, and early exit on a physical Android device. Check current distribution requirements before choosing an enforcement approach.
 
 These independent investigations establish feasibility before building the complete interface. A feasibility result must include reproducible evidence and limitations; it is not a public-ready feature.
 
@@ -17,7 +22,7 @@ These independent investigations establish feasibility before building the compl
 6. Build saved workspace authoring, local resource registration, preparation queue, and first-task display.
 7. Integrate foreground phone focus activation, observed device status, local expiration, and early exit.
 
-Exit gate: a manually selected saved setup works end to end on a physical iPhone and Windows computer, with truthful partial states and no AI dependency.
+Exit gate for native integration: a manually selected saved setup works end to end on physical iPhone and Android devices paired with Windows, with truthful partial states and no AI dependency.
 
 ## Milestone 3: Validate with students
 
