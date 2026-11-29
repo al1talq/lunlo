@@ -18,6 +18,15 @@ The product is an installed iPhone or Android app and an installed Windows compa
 - Windows v1 website restrictions apply to supported browser profiles, not the whole operating system.
 - Keep essential communication accessible and provide a deliberate early exit.
 
+## App design skills
+
+Read the [product specification](docs/PRODUCT.md) and [design direction](docs/DESIGN.md) before designing or reviewing the installed apps.
+
+- Use `impeccable` for visual hierarchy, typography, layout, interaction polish, and accessibility reviews across the iPhone, Android, and Windows apps. [Impeccable](https://github.com/pbakaus/impeccable)
+- Use `apple-design` for iPhone design and review, including native navigation, controls, accessibility, and motion. Use the official Human Interface Guidelines directly if the skill is unavailable. [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+
+Follow each platform's conventions for its controls and navigation. If a skill is unavailable, report that in the design handoff and continue with the applicable platform guidance.
+
 ## Implementation and verification
 
 - Follow issue dependencies; prove manual flows before AI and voice.
