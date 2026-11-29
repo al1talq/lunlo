@@ -4,13 +4,13 @@
 
 Read README.md and docs/PRODUCT.md first. Then consult docs/ARCHITECTURE.md, docs/CONTRACTS.md, docs/RELIABILITY_AND_PRIVACY.md, and the linked issue. docs/ROADMAP.md defines implementation order.
 
-The local browser MVP is the first implementation. Read [its contract](docs/LOCAL_MVP.md) before changing it. Keep MVP work dependency-free and local unless an authorized task changes that boundary.
+The product is an installed iPhone or Android app and an installed Windows companion. Approve the device pair once through the shared account. Keep the pairing across restarts and reconnects. The [browser prototype](docs/BROWSER_PROTOTYPE.md) is a development tool for the manual flow.
 
 ## Product constraints
 
 - Use the name Lunlo and tagline “Your study space, ready.”
 - Build for self-directed students on iPhone and Android phones with personal Windows computers. Verify mobile behavior separately on iPhone and Android.
-- Preparation must not activate phone blocking. Focus begins with a foreground phone action by default. The browser MVP provides a timer; native controls require platform-specific verification.
+- Preparation must not activate phone blocking. Focus begins with a foreground phone action by default. Native controls require platform-specific verification.
 - Open approved saved resources; never let a language model generate executable commands or local file paths.
 - Show device acknowledgments and partial failures honestly. A queued command is not an applied block.
 - Preserve existing windows and unsaved work. Never close unrelated tabs or kill apps to prepare a workspace.

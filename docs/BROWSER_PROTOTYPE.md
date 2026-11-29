@@ -1,6 +1,6 @@
-# Lunlo local MVP contract
+# Lunlo browser prototype contract
 
-The Windows machine runs a dependency-free Node 24 server. The desktop and phone use the same responsive browser app. The phone is a browser client on iPhone or Android. The prototype opens saved HTTPS study links and coordinates a timer. Preparation, **Ready**, and **Start focus** are distinct actions.
+This developer prototype runs a dependency-free Node 24 server on Windows and uses the browser to test the manual study flow. It opens saved HTTPS study links and coordinates a timer. Preparation, **Ready**, and **Start focus** are distinct actions. Installed clients use the persistent device pairing in the [product specification](PRODUCT.md).
 
 ## Run and access
 

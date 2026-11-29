@@ -1,6 +1,6 @@
 # Architecture decisions
 
-The local browser MVP pairs one phone with one Windows host on a trusted LAN. A dependency-free Node server on Windows persists the class, preparation, and timer state. An ephemeral pairing code grants phone access. **Ready** opens the first approved HTTPS resource in a browser tab. [Local MVP contract](LOCAL_MVP.md)
+The installed phone app and Windows companion communicate through an authenticated shared service. The [browser prototype](BROWSER_PROTOTYPE.md) exercises the study flow in development.
 
 ## Planned native components
 
@@ -10,7 +10,7 @@ The local browser MVP pairs one phone with one Windows host on a trusted LAN. A 
 | Android app | Preparation, timer, and optional native protection after feasibility | Platform-specific implementation to be evaluated |
 | Windows companion | Workspace authoring, local resource registry, unlock detection, launch ledger, timer | Tauri, React/TypeScript, narrowly scoped Rust commands |
 | Browser extension | Tab grouping, navigation restrictions, study-video surfaces | Manifest V3; Chrome and Edge |
-| Shared service | Authentication, durable preparations/sessions, acknowledgments, reconciliation | Supabase Auth, Postgres, Realtime |
+| Shared service | Authentication, persistent pairing, durable preparations and sessions, acknowledgments, reconciliation | Supabase Auth, Postgres, Realtime |
 | Intent endpoint | Convert a transcript into a validated draft referencing saved workspace IDs | Server-side model adapter; provider/model selected in its implementation issue |
 
 ```mermaid
@@ -30,7 +30,13 @@ flowchart LR
 - Windows owns local launch mappings. The browser extension receives approved URL resources and focus policy through a registered native messaging host. Restrict its allowed extension origins and validate messages in the extension worker and native host.
 - The phone owns opaque Screen Time selections. Do not serialize these selections to Windows or interpret them on the server.
 - The companion's native bridge exposes specific operations, not a generic shell. Remote resource IDs resolve only through a local, user-created registry.
-- Start with email-code authentication on each client. Use platform credential storage. Authorize all shared rows by account ownership; device selection alone is not authorization.
+- Authenticate each installed client and use platform credential storage. Require both account ownership and an active, approved device pair before accepting device-targeted actions.
+
+## Persistent device pairing
+
+Each installation registers an opaque device ID. The phone displays eligible Windows devices on the same authenticated account. Approving the named PC stores a pairing in the service. The installed apps reuse that association until it is removed, and refresh their session and current state when connectivity returns.
+
+Treat pairing and connectivity as separate state. Submit preparations durably so the phone can go offline after the request is acknowledged. On startup or reconnect, the Windows companion checks that the pairing remains active, fetches the current preparation, and applies only eligible work. Unpairing cancels undelivered work for that relationship and prevents a stale installation from executing it on reconnect.
 
 ## Primary flows
 

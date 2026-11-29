@@ -1,8 +1,8 @@
 # Development guide
 
-## Local browser MVP
+## Local browser prototype
 
-Use Node.js 24 and npm. There are no runtime or development packages to install for the local MVP. The marketing site in `website/` has its own package and commands.
+Use Node.js 24 and npm to exercise the prototype. It has no runtime or development packages. The marketing site in `website/` has its own package and commands. Native testing uses installed clients and persistent pairing. [Native product requirements](PRODUCT.md)
 
 ```powershell
 npm.cmd start

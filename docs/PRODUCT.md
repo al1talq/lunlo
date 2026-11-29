@@ -1,6 +1,6 @@
 # Product specification
 
-The local browser MVP implements the manual study handoff and focus timer. The native v1 journey below is the target.
+Lunlo is an installed app on iPhone and Android with an installed Windows companion. The browser prototype exercises the manual handoff ahead of native implementation. [Browser prototype](BROWSER_PROTOTYPE.md)
 
 ## Audience and purpose
 
@@ -8,15 +8,17 @@ Self-directed high-school and college students with an iPhone or Android phone, 
 
 Promise: tell Lunlo what you plan to study, then sit down ready to begin. Focus on the transition into studying and the first academic action. Do not treat app engagement, timer minutes, or reduced scrolling as proof of better grades.
 
-## Local MVP
+## Installed app MVP
 
-On a trusted LAN, a Windows browser creates and edits class setups with saved HTTPS links and a first task. The student pairs the browser on their iPhone or Android phone with a code, queues a class, and chooses **Ready** on Windows. Ready opens the first approved link, and the remaining links can be opened individually. The student starts and ends a shared timer from the phone and can save a resume note. Native controls, voice, cross-network handoff, and local app or file launches are future work. [Local MVP contract](LOCAL_MVP.md)
+Pair the two installed apps once, save a class setup, choose **Prepare** from the phone, and choose **Ready** in the Windows companion. Show the first task beside the saved resources. Keep the focus timer and resume note accessible from the apps. Start with one phone and one Windows PC per account, and verify the same handoff separately on iPhone and Android.
 
 ## Planned native journey
 
 ### Set up once
 
-Sign in on both devices using email one-time codes. On Windows, create a named class workspace, choose a supported browser profile, save resource links, register app/file launch targets locally, and write a first task. On iPhone, request microphone/speech permissions only when voice is used and request individual Screen Time authorization when enabling phone protection. On Android, evaluate a separate, user-authorized native approach and verify its device and distribution constraints before enabling app restrictions. Select distracting apps on the phone when protection is available.
+Install both apps, sign in to the same Lunlo account, and approve the named Windows PC in the phone app. Pairing requires no code. Both apps retain the association across restarts and reconnect automatically when they regain connectivity, including across different networks. Show whether a paired PC is online or offline. Let the student remove the pair from either app.
+
+On Windows, create a named class workspace, choose a supported browser profile, save resource links, register app/file launch targets locally, and write a first task. On iPhone, request microphone/speech permissions only when voice is used and request individual Screen Time authorization when enabling phone protection. On Android, evaluate a separate, user-authorized native approach and verify its device and distribution constraints before enabling app restrictions. Select distracting apps on the phone when protection is available.
 
 ### Prepare
 
@@ -26,7 +28,7 @@ Preparation does not block anything. Keep at most one pending preparation per se
 
 ### Return
 
-With opt-in unlock preparation enabled, launch the pending workspace once after Windows unlocks. A Ready button launches while already unlocked. A sleeping or disconnected computer waits until it reconnects; Lunlo does not wake the PC remotely. Group study links in the registered browser profile, launch approved native resources, and show the first task and per-resource results. Leave unrelated windows and tabs alone.
+With opt-in unlock preparation enabled, launch the pending workspace once after Windows unlocks. A Ready button launches while already unlocked. If the PC sleeps or goes offline, keep the preparation queued until the companion reconnects. Show the last observed status and expire stale requests. Group study links in the registered browser profile, launch approved native resources, and show the first task and per-resource results. Leave unrelated windows and tabs alone.
 
 Opening a link does not guarantee successful login or access to its content. An installed app's behavior may differ from another app's; report unsupported launch behavior rather than promising every application.
 
@@ -52,6 +54,8 @@ Defer assignment imports, autonomous resource discovery, tutoring, grading, soci
 
 ## Acceptance
 
+- A student can pair the installed apps without entering a pairing code. Launching either app again after a restart or network change reuses the approved pairing.
+- Removing a device prevents it from submitting or applying further preparations. Queued work from a revoked pairing is ineligible on reconnect.
 - A saved class setup can be requested remotely and launched exactly once during normal operation without duplicate side effects on message replay.
 - The student can immediately identify the first task and any resources that failed to open.
 - Preparation works without voice or phone-blocking permission.

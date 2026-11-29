@@ -1,10 +1,10 @@
 # Roadmap
 
-GitHub issues are the execution queue. This roadmap tracks the local MVP and the planned native release gates.
+GitHub issues are the execution queue. This roadmap tracks the browser prototype and the installed app release gates.
 
-## Local MVP
+## Browser prototype
 
-Start with the [manual browser handoff](LOCAL_MVP.md) for Windows paired with iPhone or Android on the same network. Validate class setup, Prepare, Ready, timer, and notes before adding native restrictions or cloud sync. This tests the central flow in [issue #6](https://github.com/al1talq/lunlo/issues/6) and the timer portion of [issue #7](https://github.com/al1talq/lunlo/issues/7).
+The [browser prototype](BROWSER_PROTOTYPE.md) exercises class setup, Prepare, Ready, timer, and notes. The installed app milestone starts with persistent device pairing and carries those flows into the apps. [Handoff issue](https://github.com/al1talq/lunlo/issues/6)
 
 ## Milestone 1: Prove platform capabilities
 
@@ -18,7 +18,7 @@ These independent investigations establish feasibility before building the compl
 ## Milestone 2: Connect the study flow
 
 4. Version the shared contracts and define compatibility and validation fixtures.
-5. Build authenticated durable synchronization with ownership policies and reconnect reconciliation.
+5. Build authenticated device registration, one-time approval without a pairing code, durable synchronization, and reconnect reconciliation. Verify pairing persistence and revocation using installed clients. [Synchronization issue](https://github.com/al1talq/lunlo/issues/5)
 6. Build saved workspace authoring, local resource registration, preparation queue, and first-task display.
 7. Integrate foreground phone focus activation, observed device status, local expiration, and early exit.
 
