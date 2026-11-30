@@ -10,7 +10,7 @@ Promise: tell Lunlo what you plan to study, then sit down ready to begin. Focus 
 
 ## Installed app MVP
 
-Pair the two installed apps once. Create or choose study spaces on the phone, arrange timed sessions and optional breaks, and send the whole routine to the paired PC. Start with **Ready** in Windows and continue from there with **Next session**. Keep the current task, resources, timer, and optional resume note on the PC. Verify the flow separately on iPhone and Android. [Study routine specification](STUDY_ROUTINES.md)
+Pair the two installed apps once. Create or choose study spaces on the phone, arrange timed sessions and optional breaks, and let the plan sync to the paired PC. Start with **Ready** on either device and continue on Windows with **Next session**. Keep the current task, resources, timer, and optional resume note on the PC. Verify the flow separately on iPhone and Android. [Connected study specification](CONNECTED_STUDY.md)
 
 ## Planned native journey
 
@@ -22,19 +22,19 @@ On the phone, create a named study space, add study links, and write a first tas
 
 ### Prepare
 
-Build an ordered routine on the phone. For each study session, choose or create a space, confirm a first task, and select a duration. Suggest 25 minutes and let the student change it. Show optional breaks, total duration, and estimated clock ranges if the student sets a planned start. Summarize the plan before sending it once to the paired PC. Native protection duration has a separate feasibility gate.
+Build an ordered routine on the phone. For each study session, choose or create a space, confirm a first task, and select a duration. Suggest 25 minutes and let the student change it. Show optional breaks, total duration, and estimated clock ranges if the student sets a planned start. Save as the student plans and sync complete revisions automatically. Let the student opt into a phone reminder at the planned start and five minutes before it.
 
-Preparation does not block anything. Keep one waiting plan per selected PC and require an explicit replacement. Store an absolute expiry at the end of the local study day at Send. Retain a local draft when the phone is offline and distinguish it from an acknowledged send.
+Keep one synced plan per PC and retain offline edits on the phone. Show which revision the PC has acknowledged. Drafts and reminders leave resource launches and protections idle.
 
 ### Return
 
-In the installed MVP, **Ready** on Windows opens the first session's approved resources. If the PC sleeps or goes offline, keep the routine queued until the companion reconnects. Show per-resource results. Let the student start the next session or break from the PC when ready. Leave unrelated windows and tabs alone. Test opt-in unlock preparation after the manual routine works.
+In the installed MVP, **Ready** on either device opens the first session’s approved resources on the paired PC. If the PC is asleep or offline, keep the plan available and expire the start request so the student can retry when ready. Show per-resource results. Let the student start the next session or break from the PC when ready. Leave unrelated windows and tabs alone. Test opt-in unlock preparation after the manual routine works.
 
 Opening a link does not guarantee successful login or access to its content. An installed app's behavior may differ from another app's; report unsupported launch behavior rather than promising every application.
 
 ### Focus
 
-After preparation, students can choose phone protection once in the foreground app. Apply supported protection and register local expiration before acknowledging success. The Windows routine and per-session timer can run without that permission. If the student requests phone protection from Windows, show it as pending until the phone acknowledges it.
+Students can opt into pausing selected phone apps for the routine. **Ready** on Windows requests the selected protection. Show **Confirm on phone** if foreground confirmation is required, and report success after the phone applies protection and arms local expiry. The Windows routine can run while phone protection is pending or unavailable.
 
 If a device cannot join, offer a clearly labeled single-device session rather than silently reporting full protection. Once acknowledged, each device uses the same absolute end time. Do not extend focus due to reconnects.
 
@@ -48,7 +48,7 @@ Keep a short optional resume note. During a session, keep the task and timer vis
 
 Include saved study spaces, multi-session routines, approved launches, synchronized session state, phone app shields, supported-browser website restrictions, voice preparation, and resume notes. Begin with the manual routine flow before introducing voice or restriction controls.
 
-On desktop, deny YouTube Shorts routes and hide feed/recommendation surfaces while permitting saved study videos. Test client-side navigation and treat feed hiding as maintained presentation behavior. iPhone v1 shields selected apps as units; do not promise selective blocking of Reels within Instagram or Shorts within the native YouTube app.
+On desktop, deny YouTube Shorts routes and hide feed/recommendation surfaces while permitting saved study videos. Test client-side navigation and treat feed hiding as maintained presentation behavior. Evaluate a separate Instagram Reels filter for supported Windows browser profiles. Phone app shields act on selected whole apps where supported. [Platform feasibility](FOCUS_FEASIBILITY.md)
 
 Defer assignment imports, autonomous resource discovery, tutoring, grading, social feeds, leaderboards, billing, a Mac client, system-wide Windows app blocking, automatic phone-down detection, and arbitrary window arrangement.
 
@@ -56,7 +56,7 @@ Defer assignment imports, autonomous resource discovery, tutoring, grading, soci
 
 - A student can pair the installed apps without entering a pairing code. Launching either app again after a restart or network change reuses the approved pairing.
 - Removing a device prevents it from submitting or applying further preparations. Queued work from a revoked pairing is ineligible on reconnect.
-- A student can create a study space on the phone, put several subjects into a timed routine, send it once, and advance the blocks from Windows. Each eligible block launches at most once during normal operation and replay.
+- A student can create a study space on the phone, put several subjects into a timed routine, start it from either device, and advance the blocks from Windows. Each eligible block launches at most once during normal operation and replay.
 - The student can immediately identify the first task and any resources that failed to open.
 - Preparation works without voice or phone-blocking permission.
 - Every device shows requested versus confirmed protection truthfully.

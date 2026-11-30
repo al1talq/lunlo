@@ -16,7 +16,7 @@ Plan the whole study period on the phone, then work through it from Windows. The
 2. Pick an existing study space or choose **New study space** from the same picker. Enter a name, first task, and any HTTPS links. **Save and add** saves the space for future routines and returns it to the current editor with a suggested duration. Local files and applications are registered from Windows.
 3. Add the other subjects, edit durations, add a break if wanted, and reorder the list. Keep a direct way to move a session earlier or later alongside drag handles. Show the next action on the row and let per-session task edits stay with that routine. Saved spaces retain their defaults.
 4. Choose a planned start if clock ranges would help. With no start selected, show minutes and the total. Keep clock times labeled as estimates and update them when the order or durations change.
-5. Press **Send routine to PC** once. Label an unsent offline draft **Saved on this phone**. When the student has pressed Send offline, show **Pending send** and retry on reconnect. Show **Waiting for PC** after the service accepts the plan and **Received on PC** after Windows acknowledges it. Restore the draft or pending send after an app restart.
+5. Let the app save and sync complete revisions as the student edits. Show **Saved on this phone** offline, **Waiting for PC** after the service accepts the latest revision, and **Synced to [PC]** when Windows acknowledges it. Offer phone reminders at the planned start and five minutes before. [Connected study specification](CONNECTED_STUDY.md)
 
 | Example when planning to start at 5:00 PM | Time | First action |
 | --- | --- | --- |
@@ -29,15 +29,15 @@ That routine is 1 hour 25 minutes including the break. The clock ranges help the
 
 ## Work through the plan on Windows
 
-Open Lunlo on the paired PC and select **Ready** to start the first block. A study block opens its approved resources and shows the first task. Put the current timer and upcoming session next to the task. When a timer ends, show **Next session** or **Start break** on Windows. A student can stay with the current task or deliberately advance. Preserve unrelated tabs and open work. Show failed and uncertain launch results on the affected session.
+Select **Ready** on the phone or the paired PC to start the first block on Windows. A study block opens its approved resources and shows the first task. Put the current timer and upcoming session next to the task. When a timer ends, show **Next session** or **Start break** on Windows. A student can stay with the current task or deliberately advance. Preserve unrelated tabs and open work. Show failed and uncertain launch results on the affected session.
 
-Treat a sent routine as a snapshot. The student can explicitly replace a waiting plan before it starts. Editing a draft while a routine is running leaves the running order and its resources stable. If the PC slept through a planned time, show the queued plan when it reconnects and wait for the student's **Ready** action.
+Treat a running routine as a snapshot. Edits before Ready sync a newer plan revision. Editing a draft while a routine is running leaves the running order and its resources stable. If the PC slept through a planned time, show the synced plan when it reconnects and wait for the student’s **Ready** action.
 
-The first build works as a shared timer after device pairing. Optional phone protection starts through a separate foreground phone action and keeps an independent end time. Advancing study sessions from Windows leaves the phone protection end time in place.
+The first build works as a shared timer after device pairing. Optional phone protection can require one foreground phone confirmation and keeps a fixed end time while the student advances study sessions from Windows.
 
 ## Review the phone concept
 
-The clickable walkthrough shows sample data for the native app screens. Open the [clickable phone walkthrough](../design/study-routine/review.html) or the [editable Pencil canvas](../design/study-routine/study-routine.pen).
+The first routine walkthrough shows sample data and the earlier manual delivery flow. The connected study specification defines automatic sync and Ready on both devices. Open the [clickable phone walkthrough](../design/study-routine/review.html) or the [editable Pencil canvas](../design/study-routine/study-routine.pen).
 
 - [Routine home, composer, and new study space](../design/study-routine/home-composer-new-space.png)
 - [Add a block, adjust timing and order, and confirm PC receipt](../design/study-routine/add-edit-and-received.png)
@@ -46,7 +46,7 @@ The clickable walkthrough shows sample data for the native app screens. Open the
 ## What to build and verify first
 
 - Build the phone composer end to end with local draft save, session editing, and inline creation of a new study space.
-- Connect one persistent phone–PC pair and send one routine snapshot. Prove durable acknowledgment, reconnect, duplicate handling, and revocation.
+- Connect one persistent phone–PC pair and sync one routine revision. Prove durable acknowledgment, reconnect, duplicate handling, and revocation.
 - Verify **Ready** and **Next session** for two different workspaces with approved resources. Add the break and test the full three-subject walkthrough on both phone platforms.
 - Prove native restriction expiry and escape on physical devices as a separate capability.
 
