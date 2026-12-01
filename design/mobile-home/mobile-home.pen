@@ -1,0 +1,1622 @@
+{
+  "version": "2.22",
+  "children": [
+    {
+      "type": "frame",
+      "id": "lun02r",
+      "name": "Lunlo Mobile Home",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#101426",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "lun001",
+          "name": "Night sky",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "center": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "rotation": 180,
+            "colors": [
+              {
+                "color": "#0C1025",
+                "position": 0
+              },
+              {
+                "color": "#15132C",
+                "position": 0.5
+              },
+              {
+                "color": "#101426",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 0
+        },
+        {
+          "type": "ellipse",
+          "id": "lun002",
+          "name": "Blue haze",
+          "x": 130,
+          "y": -146,
+          "width": 438,
+          "height": 470,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "radial",
+            "enabled": true,
+            "center": {
+              "x": 0.54,
+              "y": 0.5
+            },
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "rotation": 0,
+            "colors": [
+              {
+                "color": "#43467B98",
+                "position": 0
+              },
+              {
+                "color": "#1D234C48",
+                "position": 0.54
+              },
+              {
+                "color": "#1E234C00",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "ellipse",
+          "id": "lun003",
+          "name": "Warm lower haze",
+          "x": -200,
+          "y": 457,
+          "width": 478,
+          "height": 402,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "radial",
+            "enabled": true,
+            "center": {
+              "x": 0.45,
+              "y": 0.56
+            },
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "rotation": 0,
+            "colors": [
+              {
+                "color": "#69496837",
+                "position": 0
+              },
+              {
+                "color": "#3A315300",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "ellipse",
+          "id": "lun004",
+          "name": "Background star",
+          "x": 17.394661758095026,
+          "y": 305.80994903389364,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#C7C5FFFF"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun005",
+          "name": "Background star",
+          "x": 323.68439901433885,
+          "y": 96.57376595307142,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun006",
+          "name": "Background star",
+          "x": 319.25844795815647,
+          "y": 654.9505071090534,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun007",
+          "name": "Background star",
+          "x": 297.82701967842877,
+          "y": 268.15478461701423,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun008",
+          "name": "Background star",
+          "x": 299.68143885117024,
+          "y": 185.70934475492686,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#C7C5FFFF"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun009",
+          "name": "Background star",
+          "x": 308.2788136648014,
+          "y": 117.73756409343332,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00a",
+          "name": "Background star",
+          "x": 288.0365126049146,
+          "y": 219.33644157927483,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00b",
+          "name": "Background star",
+          "x": 278.87629118561745,
+          "y": 258.76500576827675,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00c",
+          "name": "Background star",
+          "x": 350.0951237110421,
+          "y": 151.96160040330142,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#C7C5FFFF"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00d",
+          "name": "Background star",
+          "x": 341.177133128047,
+          "y": 706.6604906627908,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00e",
+          "name": "Background star",
+          "x": 169.2855012556538,
+          "y": 712.7351774154231,
+          "width": 2,
+          "height": 2,
+          "fill": "#C7C5FFFF"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00f",
+          "name": "Background star",
+          "x": 352.1850826954469,
+          "y": 97.45976734440774,
+          "width": 2,
+          "height": 2,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00g",
+          "name": "Background star",
+          "x": 66.2898161066696,
+          "y": 648.0413050008938,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#C7C5FFFF"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00h",
+          "name": "Background star",
+          "x": 65.1456820787862,
+          "y": 86.37114744540304,
+          "width": 2,
+          "height": 2,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00i",
+          "name": "Background star",
+          "x": 334.46685213409364,
+          "y": 210.3846655683592,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00j",
+          "name": "Background star",
+          "x": 205.15808307100087,
+          "y": 704.383180773817,
+          "width": 1.25,
+          "height": 1.25,
+          "fill": "#A0ACC17A"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00k",
+          "name": "Greeting planet halo",
+          "x": 281,
+          "y": 100,
+          "width": 119,
+          "height": 139,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "radial",
+            "enabled": true,
+            "center": {
+              "x": 0.52,
+              "y": 0.56
+            },
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "rotation": 0,
+            "colors": [
+              {
+                "color": "#8565CE2F",
+                "position": 0
+              },
+              {
+                "color": "#8565CE00",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "path",
+          "id": "lun00l",
+          "name": "Greeting bright star",
+          "x": 324,
+          "y": 114,
+          "width": 24,
+          "height": 24,
+          "geometry": "M 12 0 Q 13.440000000000001 10.8 24 12 Q 13.440000000000001 13.200000000000001 12 24 Q 10.56 13.200000000000001 0 12 Q 10.56 10.8 12 0 Z",
+          "viewBox": [
+            0,
+            0,
+            24,
+            24
+          ],
+          "fill": "#E2CAFFDA",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "lun00m",
+          "name": "Greeting small star",
+          "x": 350,
+          "y": 144,
+          "width": 12,
+          "height": 12,
+          "geometry": "M 6 0 Q 6.720000000000001 5.4 12 6 Q 6.720000000000001 6.6000000000000005 6 12 Q 5.28 6.6000000000000005 0 6 Q 5.28 5.4 6 0 Z",
+          "viewBox": [
+            0,
+            0,
+            12,
+            12
+          ],
+          "fill": "#BFD0FFD9",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "lun00n",
+          "name": "Greeting pin star",
+          "x": 303,
+          "y": 155,
+          "width": 7,
+          "height": 7,
+          "geometry": "M 3.5 0 Q 3.9200000000000004 3.15 7 3.5 Q 3.9200000000000004 3.8500000000000005 3.5 7 Q 3.08 3.8500000000000005 0 3.5 Q 3.08 3.15 3.5 0 Z",
+          "viewBox": [
+            0,
+            0,
+            7,
+            7
+          ],
+          "fill": "#C9D8FFB0",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "ellipse",
+          "id": "lun00o",
+          "name": "Greeting dot",
+          "x": 365,
+          "y": 118,
+          "width": 2.4,
+          "height": 2.4,
+          "fill": "#F1E6FAA8"
+        },
+        {
+          "type": "text",
+          "id": "lun00p",
+          "name": "Status time",
+          "x": 32,
+          "y": 19,
+          "content": "9:41",
+          "fontSize": 15,
+          "fontFamily": "Segoe UI",
+          "fontWeight": "600",
+          "fill": "#F0ECFA",
+          "textGrowth": "auto"
+        },
+        {
+          "type": "rectangle",
+          "id": "lun00q",
+          "name": "Camera island",
+          "x": 152,
+          "y": 16,
+          "width": 86,
+          "height": 22,
+          "fill": "#070A15",
+          "cornerRadius": 11
+        },
+        {
+          "type": "path",
+          "id": "lun00r",
+          "name": "Signal bars",
+          "x": 307,
+          "y": 23,
+          "width": 17,
+          "height": 11,
+          "geometry": "M0 8 H3 V11 H0Z M4.8 6 H7.8 V11 H4.8Z M9.6 3 H12.6 V11 H9.6Z M14 0 H17 V11 H14Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            11
+          ],
+          "fill": "#E9E8F7",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "lun00s",
+          "name": "Wi-Fi",
+          "x": 329,
+          "y": 23,
+          "width": 15,
+          "height": 12,
+          "geometry": "M0 2.5 Q7.5 -2.5 15 2.5 L14 3.6 Q7.5 -0.2 1 3.6Z M2.8 5.4 Q7.5 1.7 12.2 5.4 L11.1 6.5 Q7.5 3.6 3.9 6.5Z M5.1 8 Q7.5 6 9.9 8 L7.5 10.7Z",
+          "viewBox": [
+            0,
+            0,
+            15,
+            12
+          ],
+          "fill": "#E9E8F7",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "lun00t",
+          "name": "Battery frame",
+          "x": 349,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#8B8BA7",
+          "cornerRadius": 3
+        },
+        {
+          "type": "rectangle",
+          "id": "lun00u",
+          "name": "Battery well",
+          "x": 350,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#171B32",
+          "cornerRadius": 2
+        },
+        {
+          "type": "rectangle",
+          "id": "lun00v",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 26,
+          "width": 13,
+          "height": 4,
+          "fill": "#E9EBFD",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "lun00w",
+          "name": "Battery terminal",
+          "x": 368.8,
+          "y": 26,
+          "width": 1.3,
+          "height": 4,
+          "fill": "#9795AF",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "lun00x",
+          "name": "Lunlo mark background",
+          "x": 24,
+          "y": 67,
+          "width": 32,
+          "height": 32,
+          "fill": "#3E345D",
+          "cornerRadius": 11
+        },
+        {
+          "type": "path",
+          "id": "lun00y",
+          "name": "Lunlo crescent",
+          "x": 32,
+          "y": 74,
+          "width": 17,
+          "height": 18,
+          "geometry": "M12 0 C5.2 -1 0 3.2 0 9.2 C0 14.4 4.5 18 9.4 18 C13.2 18 16 16.5 17 13 C7 16.2 2.8 4.7 12 0Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            18
+          ],
+          "fill": "#E4CEFF",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "lun00z",
+          "name": "Lunlo mark star",
+          "x": 45,
+          "y": 74,
+          "width": 6,
+          "height": 6,
+          "geometry": "M 3 0 Q 3.3600000000000003 2.7 6 3 Q 3.3600000000000003 3.3000000000000003 3 6 Q 2.64 3.3000000000000003 0 3 Q 2.64 2.7 3 0 Z",
+          "viewBox": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "fill": "#F3D8FF",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "lun010",
+          "name": "Lunlo wordmark",
+          "x": 66,
+          "y": 69,
+          "content": "Lunlo",
+          "fontSize": 23,
+          "fontFamily": "Comic Sans MS",
+          "fontWeight": "700",
+          "fill": "#F7F2FF",
+          "textGrowth": "auto"
+        },
+        {
+          "type": "frame",
+          "id": "lun014",
+          "name": "Paired PC status",
+          "x": 265,
+          "y": 69,
+          "width": 101,
+          "height": 28,
+          "fill": "#4B4265",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "lun011",
+              "name": "PC pill surface",
+              "x": 1,
+              "y": 1,
+              "width": 99,
+              "height": 26,
+              "fill": "#201F37",
+              "cornerRadius": 13
+            },
+            {
+              "type": "ellipse",
+              "id": "lun012",
+              "name": "Online status dot",
+              "x": 12,
+              "y": 10,
+              "width": 8,
+              "height": 8,
+              "fill": "#9FE9CB"
+            },
+            {
+              "type": "text",
+              "id": "lun013",
+              "name": "PC status",
+              "x": 27,
+              "y": 5,
+              "content": "PC online",
+              "fontSize": 13,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "700",
+              "fill": "#EAE9F6",
+              "textGrowth": "auto"
+            }
+          ],
+          "cornerRadius": 14,
+          "clip": true,
+          "layout": "none"
+        },
+        {
+          "type": "text",
+          "id": "lun015",
+          "name": "Welcome greeting",
+          "x": 24,
+          "y": 144,
+          "content": "Welcome back",
+          "fontSize": 37,
+          "fontFamily": "Comic Sans MS",
+          "fontWeight": "700",
+          "fill": "#FFF5FD",
+          "textGrowth": "auto"
+        },
+        {
+          "type": "text",
+          "id": "lun016",
+          "name": "Welcome action hint",
+          "x": 26,
+          "y": 198,
+          "content": "Pick a class to get ready.",
+          "fontSize": 17,
+          "fontFamily": "Comic Sans MS",
+          "fontWeight": "400",
+          "fill": "#DBD1ED",
+          "textGrowth": "auto"
+        },
+        {
+          "type": "text",
+          "id": "lun017",
+          "name": "Workspace section heading",
+          "x": 24,
+          "y": 257,
+          "content": "Study spaces",
+          "fontSize": 20,
+          "fontFamily": "Comic Sans MS",
+          "fontWeight": "700",
+          "fill": "#F9F1FE",
+          "textGrowth": "auto"
+        },
+        {
+          "type": "frame",
+          "id": "lun01l",
+          "name": "Chemistry workspace",
+          "x": 24,
+          "y": 300,
+          "width": 342,
+          "height": 101,
+          "fill": "#413657",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "lun018",
+              "name": "Card surface",
+              "x": 1,
+              "y": 1,
+              "width": 340,
+              "height": 99,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 270,
+                "colors": [
+                  {
+                    "color": "#211D3B",
+                    "position": 0
+                  },
+                  {
+                    "color": "#342751",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 19
+            },
+            {
+              "type": "ellipse",
+              "id": "lun019",
+              "name": "Saturn ambient light",
+              "x": 203,
+              "y": 0,
+              "width": 124,
+              "height": 105,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.51,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#C5B6FF33",
+                    "position": 0
+                  },
+                  {
+                    "color": "#C5B6FF00",
+                    "position": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "path",
+              "id": "lun01a",
+              "name": "Planet trail star",
+              "x": 298,
+              "y": 17,
+              "width": 10,
+              "height": 10,
+              "geometry": "M 5 0 Q 5.6000000000000005 4.5 10 5 Q 5.6000000000000005 5.5 5 10 Q 4.4 5.5 0 5 Q 4.4 4.5 5 0 Z",
+              "viewBox": [
+                0,
+                0,
+                10,
+                10
+              ],
+              "fill": "#C5B6FFC5",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun01b",
+              "name": "Distant planet star",
+              "x": 217,
+              "y": 22,
+              "width": 3,
+              "height": 3,
+              "fill": "#C5B6FFAA"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun01c",
+              "name": "Distant planet star",
+              "x": 290,
+              "y": 82,
+              "width": 2,
+              "height": 2,
+              "fill": "#C5B6FFBB"
+            },
+            {
+              "type": "path",
+              "id": "lun01d",
+              "name": "Saturn rear rings",
+              "x": 216,
+              "y": 35,
+              "width": 90,
+              "height": 44,
+              "geometry": "M1 28 C6 18 18 12 40 7 C62 2 85 2 89 9 C93 16 79 25 64 31 C43 40 14 43 4 37 C0 35 0 33 1 28Z M6 28 C2 35 9 37 20 37 C39 36 61 29 76 21 C91 13 90 7 77 7 C62 7 44 11 29 16 C18 20 9 24 6 28Z",
+              "viewBox": [
+                0,
+                0,
+                90,
+                44
+              ],
+              "fill": "#CFB5F3A8",
+              "fillRule": "evenodd"
+            },
+            {
+              "type": "frame",
+              "id": "lun01g",
+              "name": "Saturn illustrated planet",
+              "x": 232,
+              "y": 22,
+              "width": 60,
+              "height": 60,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.3,
+                  "y": 0.24
+                },
+                "size": {
+                  "width": 1.65,
+                  "height": 1.65
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#F2D8FF",
+                    "position": 0
+                  },
+                  {
+                    "color": "#AF88ED",
+                    "position": 0.47
+                  },
+                  {
+                    "color": "#51417D",
+                    "position": 1
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "type": "path",
+                  "id": "lun01e",
+                  "name": "Saturn clouds",
+                  "x": 0,
+                  "y": 11,
+                  "width": 60,
+                  "height": 43,
+                  "geometry": "M0 20 Q30 26 60 5 L60 11 Q30 31 0 25 Z M0 33 Q26 39 60 19 L60 22 Q31 45 0 38Z",
+                  "viewBox": [
+                    0,
+                    0,
+                    60,
+                    43
+                  ],
+                  "fill": "#F2CAFE46",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "lun01f",
+                  "name": "Saturn dark band",
+                  "x": 0,
+                  "y": 12,
+                  "width": 60,
+                  "height": 39,
+                  "geometry": "M0 30 Q30 36 60 13 L60 17 Q30 40 0 34Z",
+                  "viewBox": [
+                    0,
+                    0,
+                    60,
+                    39
+                  ],
+                  "fill": "#5D418438",
+                  "fillRule": "nonzero"
+                }
+              ],
+              "cornerRadius": 30,
+              "clip": true,
+              "layout": "none"
+            },
+            {
+              "type": "path",
+              "id": "lun01h",
+              "name": "Saturn foreground ring",
+              "x": 216,
+              "y": 35,
+              "width": 90,
+              "height": 44,
+              "geometry": "M1 28 C-5 45 36 45 65 33 C76 28 87 21 89 16 C83 23 70 27 62 30 C35 40 1 43 4 32Z",
+              "viewBox": [
+                0,
+                0,
+                90,
+                44
+              ],
+              "fill": "#ECD1FFDA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "text",
+              "id": "lun01i",
+              "name": "Class name",
+              "x": 22,
+              "y": 25,
+              "content": "Chemistry",
+              "fontSize": 23,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "700",
+              "fill": "#FCF7FE",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "text",
+              "id": "lun01j",
+              "name": "First task",
+              "x": 22,
+              "y": 57,
+              "content": "Review chapter six",
+              "fontSize": 14.5,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "400",
+              "fill": "#E4DBEF",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "path",
+              "id": "lun01k",
+              "name": "Open class",
+              "x": 317,
+              "y": 45,
+              "width": 8,
+              "height": 13,
+              "geometry": "M1 0.6 L7.2 5.8 Q7.9 6.5 7.2 7.2 L1 12.4 Q0 12.9 0 11.5 L5.2 6.5 L0 1.5 Q0 0.1 1 0.6Z",
+              "viewBox": [
+                0,
+                0,
+                8,
+                13
+              ],
+              "fill": "#C5B6FF",
+              "fillRule": "nonzero"
+            }
+          ],
+          "cornerRadius": 20,
+          "clip": true,
+          "layout": "none"
+        },
+        {
+          "type": "frame",
+          "id": "lun023",
+          "name": "History workspace",
+          "x": 24,
+          "y": 414,
+          "width": 342,
+          "height": 101,
+          "fill": "#4B334F",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "lun01m",
+              "name": "Card surface",
+              "x": 1,
+              "y": 1,
+              "width": 340,
+              "height": 99,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 270,
+                "colors": [
+                  {
+                    "color": "#2A1E38",
+                    "position": 0
+                  },
+                  {
+                    "color": "#47293D",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 19
+            },
+            {
+              "type": "ellipse",
+              "id": "lun01n",
+              "name": "Mars ambient light",
+              "x": 203,
+              "y": 0,
+              "width": 124,
+              "height": 105,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.51,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#F7B8BC33",
+                    "position": 0
+                  },
+                  {
+                    "color": "#F7B8BC00",
+                    "position": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "path",
+              "id": "lun01o",
+              "name": "Planet trail star",
+              "x": 298,
+              "y": 17,
+              "width": 10,
+              "height": 10,
+              "geometry": "M 5 0 Q 5.6000000000000005 4.5 10 5 Q 5.6000000000000005 5.5 5 10 Q 4.4 5.5 0 5 Q 4.4 4.5 5 0 Z",
+              "viewBox": [
+                0,
+                0,
+                10,
+                10
+              ],
+              "fill": "#F7B8BCC5",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun01p",
+              "name": "Distant planet star",
+              "x": 217,
+              "y": 22,
+              "width": 3,
+              "height": 3,
+              "fill": "#F7B8BCAA"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun01q",
+              "name": "Distant planet star",
+              "x": 290,
+              "y": 82,
+              "width": 2,
+              "height": 2,
+              "fill": "#F7B8BCBB"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun01r",
+              "name": "Mars small moon",
+              "x": 222,
+              "y": 28,
+              "width": 8,
+              "height": 8,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.32,
+                  "y": 0.27
+                },
+                "size": {
+                  "width": 1.45,
+                  "height": 1.45
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#F7CBB8",
+                    "position": 0
+                  },
+                  {
+                    "color": "#875775",
+                    "position": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "frame",
+              "id": "lun01z",
+              "name": "Mars illustrated planet",
+              "x": 232,
+              "y": 22,
+              "width": 60,
+              "height": 60,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.3,
+                  "y": 0.24
+                },
+                "size": {
+                  "width": 1.65,
+                  "height": 1.65
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#FFE0BA",
+                    "position": 0
+                  },
+                  {
+                    "color": "#F79685",
+                    "position": 0.47
+                  },
+                  {
+                    "color": "#864359",
+                    "position": 1
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "lun01s",
+                  "name": "Mars upper crater",
+                  "x": 11,
+                  "y": 11,
+                  "width": 17,
+                  "height": 9,
+                  "fill": "#A7536649"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun01t",
+                  "name": "Mars shadow crater",
+                  "x": 17,
+                  "y": 14,
+                  "width": 10,
+                  "height": 5,
+                  "fill": "#7A3E555F"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun01u",
+                  "name": "Mars low crater",
+                  "x": 34,
+                  "y": 33,
+                  "width": 20,
+                  "height": 12,
+                  "fill": "#A85B784F"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun01v",
+                  "name": "Mars low crater core",
+                  "x": 38,
+                  "y": 36,
+                  "width": 11,
+                  "height": 6,
+                  "fill": "#81405F55"
+                },
+                {
+                  "type": "path",
+                  "id": "lun01w",
+                  "name": "Mars dark ridge",
+                  "x": 0,
+                  "y": 24,
+                  "width": 60,
+                  "height": 29,
+                  "geometry": "M0 10 C13 4 30 20 44 14 C55 10 57 4 60 2 L60 10 C45 24 36 24 21 18 C12 15 5 17 0 19Z",
+                  "viewBox": [
+                    0,
+                    0,
+                    60,
+                    29
+                  ],
+                  "fill": "#A851654A",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun01x",
+                  "name": "Mars highlight crater",
+                  "x": 32,
+                  "y": 6,
+                  "width": 11,
+                  "height": 8,
+                  "fill": "#FCD09B64"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun01y",
+                  "name": "Mars tiny crater",
+                  "x": 9,
+                  "y": 38,
+                  "width": 9,
+                  "height": 5,
+                  "fill": "#A8586148"
+                }
+              ],
+              "cornerRadius": 30,
+              "clip": true,
+              "layout": "none"
+            },
+            {
+              "type": "text",
+              "id": "lun020",
+              "name": "Class name",
+              "x": 22,
+              "y": 25,
+              "content": "History",
+              "fontSize": 23,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "700",
+              "fill": "#FCF7FE",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "text",
+              "id": "lun021",
+              "name": "First task",
+              "x": 22,
+              "y": 57,
+              "content": "Outline the causes",
+              "fontSize": 14.5,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "400",
+              "fill": "#E4DBEF",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "path",
+              "id": "lun022",
+              "name": "Open class",
+              "x": 317,
+              "y": 45,
+              "width": 8,
+              "height": 13,
+              "geometry": "M1 0.6 L7.2 5.8 Q7.9 6.5 7.2 7.2 L1 12.4 Q0 12.9 0 11.5 L5.2 6.5 L0 1.5 Q0 0.1 1 0.6Z",
+              "viewBox": [
+                0,
+                0,
+                8,
+                13
+              ],
+              "fill": "#F7B8BC",
+              "fillRule": "nonzero"
+            }
+          ],
+          "cornerRadius": 20,
+          "clip": true,
+          "layout": "none"
+        },
+        {
+          "type": "frame",
+          "id": "lun02i",
+          "name": "Calculus workspace",
+          "x": 24,
+          "y": 528,
+          "width": 342,
+          "height": 101,
+          "fill": "#2F475D",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "lun024",
+              "name": "Card surface",
+              "x": 1,
+              "y": 1,
+              "width": 340,
+              "height": 99,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 270,
+                "colors": [
+                  {
+                    "color": "#192839",
+                    "position": 0
+                  },
+                  {
+                    "color": "#20394D",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 19
+            },
+            {
+              "type": "ellipse",
+              "id": "lun025",
+              "name": "Neptune ambient light",
+              "x": 203,
+              "y": 0,
+              "width": 124,
+              "height": 105,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.51,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#A5DFE233",
+                    "position": 0
+                  },
+                  {
+                    "color": "#A5DFE200",
+                    "position": 1
+                  }
+                ]
+              }
+            },
+            {
+              "type": "path",
+              "id": "lun026",
+              "name": "Planet trail star",
+              "x": 298,
+              "y": 17,
+              "width": 10,
+              "height": 10,
+              "geometry": "M 5 0 Q 5.6000000000000005 4.5 10 5 Q 5.6000000000000005 5.5 5 10 Q 4.4 5.5 0 5 Q 4.4 4.5 5 0 Z",
+              "viewBox": [
+                0,
+                0,
+                10,
+                10
+              ],
+              "fill": "#A5DFE2C5",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun027",
+              "name": "Distant planet star",
+              "x": 217,
+              "y": 22,
+              "width": 3,
+              "height": 3,
+              "fill": "#A5DFE2AA"
+            },
+            {
+              "type": "ellipse",
+              "id": "lun028",
+              "name": "Distant planet star",
+              "x": 290,
+              "y": 82,
+              "width": 2,
+              "height": 2,
+              "fill": "#A5DFE2BB"
+            },
+            {
+              "type": "frame",
+              "id": "lun02d",
+              "name": "Neptune illustrated planet",
+              "x": 232,
+              "y": 22,
+              "width": 60,
+              "height": 60,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "center": {
+                  "x": 0.3,
+                  "y": 0.24
+                },
+                "size": {
+                  "width": 1.65,
+                  "height": 1.65
+                },
+                "rotation": 0,
+                "colors": [
+                  {
+                    "color": "#DAFCF2",
+                    "position": 0
+                  },
+                  {
+                    "color": "#74BDCF",
+                    "position": 0.47
+                  },
+                  {
+                    "color": "#325984",
+                    "position": 1
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "type": "path",
+                  "id": "lun029",
+                  "name": "Neptune upper currents",
+                  "x": 0,
+                  "y": 0,
+                  "width": 60,
+                  "height": 60,
+                  "geometry": "M0 20 C18 2 35 34 60 13 L60 19 C37 40 17 11 0 27Z M0 35 C21 17 24 51 60 27 L60 31 C37 53 19 31 0 43Z",
+                  "viewBox": [
+                    0,
+                    0,
+                    60,
+                    60
+                  ],
+                  "fill": "#CEF9E56F",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "lun02a",
+                  "name": "Neptune deep currents",
+                  "x": 0,
+                  "y": 0,
+                  "width": 60,
+                  "height": 60,
+                  "geometry": "M0 45 C22 29 36 57 60 39 L60 46 C38 63 25 42 0 52Z M0 27 C20 11 43 43 60 23 L60 26 C40 44 18 14 0 32Z",
+                  "viewBox": [
+                    0,
+                    0,
+                    60,
+                    60
+                  ],
+                  "fill": "#20598566",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun02b",
+                  "name": "Neptune storm",
+                  "x": 30,
+                  "y": 32,
+                  "width": 13,
+                  "height": 6,
+                  "fill": "#E1FBEC8A"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lun02c",
+                  "name": "Neptune storm eye",
+                  "x": 33,
+                  "y": 34,
+                  "width": 7,
+                  "height": 2,
+                  "fill": "#5F9FA888"
+                }
+              ],
+              "cornerRadius": 30,
+              "clip": true,
+              "layout": "none"
+            },
+            {
+              "type": "path",
+              "id": "lun02e",
+              "name": "Neptune near star",
+              "x": 221,
+              "y": 72,
+              "width": 9,
+              "height": 9,
+              "geometry": "M 4.5 0 Q 5.040000000000001 4.05 9 4.5 Q 5.040000000000001 4.95 4.5 9 Q 3.96 4.95 0 4.5 Q 3.96 4.05 4.5 0 Z",
+              "viewBox": [
+                0,
+                0,
+                9,
+                9
+              ],
+              "fill": "#C1F6E3D9",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "text",
+              "id": "lun02f",
+              "name": "Class name",
+              "x": 22,
+              "y": 25,
+              "content": "Calculus",
+              "fontSize": 23,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "700",
+              "fill": "#FCF7FE",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "text",
+              "id": "lun02g",
+              "name": "First task",
+              "x": 22,
+              "y": 57,
+              "content": "Solve practice problems",
+              "fontSize": 14.5,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "400",
+              "fill": "#E4DBEF",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "path",
+              "id": "lun02h",
+              "name": "Open class",
+              "x": 317,
+              "y": 45,
+              "width": 8,
+              "height": 13,
+              "geometry": "M1 0.6 L7.2 5.8 Q7.9 6.5 7.2 7.2 L1 12.4 Q0 12.9 0 11.5 L5.2 6.5 L0 1.5 Q0 0.1 1 0.6Z",
+              "viewBox": [
+                0,
+                0,
+                8,
+                13
+              ],
+              "fill": "#A5DFE2",
+              "fillRule": "nonzero"
+            }
+          ],
+          "cornerRadius": 20,
+          "clip": true,
+          "layout": "none"
+        },
+        {
+          "type": "frame",
+          "id": "lun02q",
+          "name": "Tab area",
+          "x": 0,
+          "y": 729,
+          "width": 390,
+          "height": 115,
+          "fill": "#101326",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "lun02j",
+              "name": "Tab divider",
+              "x": 24,
+              "y": 0,
+              "width": 342,
+              "height": 1,
+              "fill": "#3C354D",
+              "cornerRadius": 0
+            },
+            {
+              "type": "rectangle",
+              "id": "lun02k",
+              "name": "Selected study tab background",
+              "x": 70,
+              "y": 16,
+              "width": 56,
+              "height": 30,
+              "fill": "#3D3158",
+              "cornerRadius": 15
+            },
+            {
+              "type": "path",
+              "id": "lun02l",
+              "name": "Study tab icon",
+              "x": 88,
+              "y": 21,
+              "width": 20,
+              "height": 19,
+              "geometry": "M1 1 C8 1 10 4 10 5 C11 4 14 1 19 1 V16 C15 16 12 17 10 19 C8 17 4 16 1 16Z M3 3.3 V14 C6.4 14.3 8.1 15 9 16 V6.1 C8 4.9 6 3.6 3 3.3Z M11 6.1 V16 C12.5 14.8 15 14.2 17 14 V3.3 C14.5 3.6 12 4.9 11 6.1Z",
+              "viewBox": [
+                0,
+                0,
+                20,
+                19
+              ],
+              "fill": "#ECD9FF",
+              "fillRule": "evenodd"
+            },
+            {
+              "type": "text",
+              "id": "lun02m",
+              "name": "Study tab label",
+              "x": 79,
+              "y": 52,
+              "content": "Study",
+              "fontSize": 14,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "700",
+              "fill": "#EDDFFF",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "path",
+              "id": "lun02n",
+              "name": "Devices tab icon",
+              "x": 282,
+              "y": 21,
+              "width": 24,
+              "height": 18,
+              "geometry": "M0 0 H18 V13 H0Z M2 2 V11 H16 V2Z M4 15 H14 V17 H4Z M17 6 H24 V18 H17Z M18.5 7.5 V16.5 H22.5 V7.5Z",
+              "viewBox": [
+                0,
+                0,
+                24,
+                18
+              ],
+              "fill": "#C4BDD8",
+              "fillRule": "evenodd"
+            },
+            {
+              "type": "text",
+              "id": "lun02o",
+              "name": "Devices tab label",
+              "x": 267,
+              "y": 52,
+              "content": "Devices",
+              "fontSize": 14,
+              "fontFamily": "Comic Sans MS",
+              "fontWeight": "700",
+              "fill": "#CAC3DE",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "rectangle",
+              "id": "lun02p",
+              "name": "Home indicator",
+              "x": 133,
+              "y": 100,
+              "width": 124,
+              "height": 5,
+              "fill": "#F0EAF7",
+              "cornerRadius": 3
+            }
+          ],
+          "cornerRadius": 0,
+          "clip": false,
+          "layout": "none"
+        }
+      ],
+      "cornerRadius": 0,
+      "clip": true,
+      "layout": "none"
+    }
+  ]
+}
