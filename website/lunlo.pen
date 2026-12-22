@@ -3547,17 +3547,17 @@
                   "id": "aHWxo",
                   "type": "ref",
                   "ref": "bRsYe",
-                  "name": "Devices tab",
+                  "name": "Settings tab",
                   "variant": {
                     "State": "Default"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "f1Lmi7": {
-                      "icon": "monitor"
+                      "icon": "settings"
                     },
                     "c6qxy": {
-                      "content": "Devices"
+                      "content": "Settings"
                     }
                   }
                 }
@@ -5990,17 +5990,17 @@
                   "id": "sLROg",
                   "type": "ref",
                   "ref": "bRsYe",
-                  "name": "Devices tab",
+                  "name": "Settings tab",
                   "width": "fill_container",
                   "variant": {
                     "State": "Default"
                   },
                   "descendants": {
                     "f1Lmi7": {
-                      "icon": "monitor"
+                      "icon": "settings"
                     },
                     "c6qxy": {
-                      "content": "Devices"
+                      "content": "Settings"
                     }
                   }
                 }
@@ -7241,6 +7241,18 @@
               ]
             },
             {
+              "type": "icon",
+              "id": "edFgT",
+              "x": 21,
+              "y": 147,
+              "name": "Back",
+              "width": 26,
+              "height": 26,
+              "library": "lucide",
+              "icon": "chevron-left",
+              "fill": "#F1F4F7"
+            },
+            {
               "type": "frame",
               "id": "UpZBX",
               "x": 308,
@@ -7411,17 +7423,17 @@
                   "id": "MoejJ",
                   "type": "ref",
                   "ref": "bRsYe",
-                  "name": "Devices tab",
+                  "name": "Settings tab",
                   "width": "fill_container",
                   "variant": {
                     "State": "Selected"
                   },
                   "descendants": {
                     "bd6VD": {
-                      "icon": "monitor"
+                      "icon": "settings"
                     },
                     "hhxrk": {
-                      "content": "Devices"
+                      "content": "Settings"
                     }
                   }
                 }
@@ -7430,8 +7442,8 @@
             {
               "type": "text",
               "id": "f05OtT",
-              "x": 24,
-              "y": 138,
+              "x": 62,
+              "y": 140,
               "name": "Devices heading",
               "fill": "#F1F4F7",
               "fontFamily": "Instrument Sans",
@@ -8062,17 +8074,17 @@
                   "id": "pJno0",
                   "type": "ref",
                   "ref": "bRsYe",
-                  "name": "Devices tab",
+                  "name": "Settings tab",
                   "width": "fill_container",
                   "variant": {
                     "State": "Default"
                   },
                   "descendants": {
                     "f1Lmi7": {
-                      "icon": "monitor"
+                      "icon": "settings"
                     },
                     "c6qxy": {
-                      "content": "Devices"
+                      "content": "Settings"
                     }
                   }
                 }
@@ -8781,6 +8793,18 @@
               ]
             },
             {
+              "type": "icon",
+              "id": "QKOut",
+              "x": 21,
+              "y": 147,
+              "name": "Back",
+              "width": 26,
+              "height": 26,
+              "library": "lucide",
+              "icon": "chevron-left",
+              "fill": "#F1F4F7"
+            },
+            {
               "type": "frame",
               "id": "Mhljv",
               "x": 308,
@@ -8951,17 +8975,17 @@
                   "id": "zb63w",
                   "type": "ref",
                   "ref": "bRsYe",
-                  "name": "Devices tab",
+                  "name": "Settings tab",
                   "width": "fill_container",
                   "variant": {
                     "State": "Selected"
                   },
                   "descendants": {
                     "bd6VD": {
-                      "icon": "monitor"
+                      "icon": "settings"
                     },
                     "hhxrk": {
-                      "content": "Devices"
+                      "content": "Settings"
                     }
                   }
                 }
@@ -8970,8 +8994,8 @@
             {
               "type": "text",
               "id": "TAF6P",
-              "x": 24,
-              "y": 138,
+              "x": 62,
+              "y": 140,
               "name": "Devices heading",
               "fill": "#F1F4F7",
               "fontFamily": "Instrument Sans",
@@ -9676,6 +9700,18 @@
               ]
             },
             {
+              "type": "icon",
+              "id": "dLg2N",
+              "x": 21,
+              "y": 147,
+              "name": "Back",
+              "width": 26,
+              "height": 26,
+              "library": "lucide",
+              "icon": "chevron-left",
+              "fill": "#F1F4F7"
+            },
+            {
               "type": "frame",
               "id": "fGicI",
               "x": 308,
@@ -9846,17 +9882,17 @@
                   "id": "URIxB",
                   "type": "ref",
                   "ref": "bRsYe",
-                  "name": "Devices tab",
+                  "name": "Settings tab",
                   "width": "fill_container",
                   "variant": {
                     "State": "Selected"
                   },
                   "descendants": {
                     "bd6VD": {
-                      "icon": "monitor"
+                      "icon": "settings"
                     },
                     "hhxrk": {
-                      "content": "Devices"
+                      "content": "Settings"
                     }
                   }
                 }
@@ -9865,8 +9901,8 @@
             {
               "type": "text",
               "id": "P9RDi",
-              "x": 24,
-              "y": 138,
+              "x": 62,
+              "y": 140,
               "name": "Devices heading",
               "fill": "#F1F4F7",
               "fontFamily": "Instrument Sans",
@@ -10144,6 +10180,1609 @@
                   "textAlign": "center",
                   "content": "Disconnect device",
                   "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Yzeca",
+          "x": 7441,
+          "y": 0,
+          "name": "Lunlo · Settings",
+          "width": 390,
+          "height": 844,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#06090F",
+                "position": 0
+              },
+              {
+                "color": "#080F1C",
+                "position": 0.35
+              },
+              {
+                "color": "#0B182C",
+                "position": 0.72
+              },
+              {
+                "color": "#0B203D",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "L1uXp",
+              "x": 0,
+              "y": 0,
+              "name": "Night sky",
+              "width": 390,
+              "height": 844,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "tcJlm",
+                  "x": 31,
+                  "y": 24,
+                  "name": "Star 1",
+                  "opacity": 0.46,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "V6AiGf",
+                  "x": 112,
+                  "y": 38,
+                  "name": "Star 2",
+                  "opacity": 0.34,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "sy0rw",
+                  "x": 233,
+                  "y": 25,
+                  "name": "Star 3",
+                  "opacity": 0.66,
+                  "width": 1.4,
+                  "height": 1.4,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Jp8Io",
+                  "x": 354,
+                  "y": 31,
+                  "name": "Star 4",
+                  "opacity": 0.42,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "W5FAG",
+                  "x": 194,
+                  "y": 76,
+                  "name": "Star 5",
+                  "opacity": 0.29,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "lMnJz",
+                  "x": 32,
+                  "y": 141,
+                  "name": "Star 6",
+                  "opacity": 0.53,
+                  "width": 1.2,
+                  "height": 1.2,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "h45Kl",
+                  "x": 86,
+                  "y": 177,
+                  "name": "Star 7",
+                  "opacity": 0.42,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "IVPxg",
+                  "x": 315,
+                  "y": 141,
+                  "name": "Star 8",
+                  "opacity": 0.76,
+                  "width": 1.6,
+                  "height": 1.6,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "XjbIk",
+                  "x": 345,
+                  "y": 190,
+                  "name": "Star 9",
+                  "opacity": 0.32,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "M3MUAF",
+                  "x": 55,
+                  "y": 297,
+                  "name": "Star 10",
+                  "opacity": 0.57,
+                  "width": 1.4,
+                  "height": 1.4,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "P7Ys3",
+                  "x": 20,
+                  "y": 248,
+                  "name": "Star 11",
+                  "opacity": 0.37,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "FUbdN",
+                  "x": 371,
+                  "y": 279,
+                  "name": "Star 12",
+                  "opacity": 0.65,
+                  "width": 1.3,
+                  "height": 1.3,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "t57fF",
+                  "x": 317,
+                  "y": 323,
+                  "name": "Star 13",
+                  "opacity": 0.46,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "y5KpPW",
+                  "x": 95,
+                  "y": 331,
+                  "name": "Star 14",
+                  "opacity": 0.32,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "V1rnED",
+                  "x": 350,
+                  "y": 352,
+                  "name": "Star 15",
+                  "opacity": 0.34,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "bZ5ue",
+                  "x": 10,
+                  "y": 514,
+                  "name": "Star 16",
+                  "opacity": 0.48,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "f6VJcl",
+                  "x": 375,
+                  "y": 576,
+                  "name": "Star 17",
+                  "opacity": 0.38,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "iKPc9",
+                  "x": 32,
+                  "y": 692,
+                  "name": "Star 18",
+                  "opacity": 0.65,
+                  "width": 1.2,
+                  "height": 1.2,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "l88nQ",
+                  "x": 119,
+                  "y": 762,
+                  "name": "Star 19",
+                  "opacity": 0.46,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "KpW8d",
+                  "x": 68,
+                  "y": 792,
+                  "name": "Star 20",
+                  "opacity": 0.53,
+                  "width": 1.2,
+                  "height": 1.2,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "YNNda",
+                  "x": 26,
+                  "y": 823,
+                  "name": "Star 21",
+                  "opacity": 0.32,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "vs0rK",
+                  "x": 155,
+                  "y": 701,
+                  "name": "Star 22",
+                  "opacity": 0.29,
+                  "width": 1,
+                  "height": 1,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "TDg9Q",
+                  "x": 357,
+                  "y": 713,
+                  "name": "Star 23",
+                  "opacity": 0.42,
+                  "width": 1.2,
+                  "height": 1.2,
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "frame",
+                  "id": "L9pjC",
+                  "x": 108,
+                  "y": 755,
+                  "name": "Cropped lunar arc",
+                  "width": 282,
+                  "height": 89,
+                  "layout": "none",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "hc4Sb",
+                      "x": 0,
+                      "y": -29,
+                      "name": "Smooth Lunlo moon",
+                      "opacity": 0.52,
+                      "width": 414,
+                      "height": 472,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "public/moon-smooth.png",
+                        "mode": "cover"
+                      }
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "IENlF",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Lunar shadow",
+                      "width": 282,
+                      "height": 89,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#0B203D00",
+                            "position": 0
+                          },
+                          {
+                            "color": "#0B203D99",
+                            "position": 1
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oIDDh",
+              "x": 24,
+              "y": 47,
+              "name": "Dashboard header",
+              "width": 342,
+              "height": 40,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uJRAi",
+                  "name": "Lunlo wordmark",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 36,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.7,
+                  "lineHeight": 1,
+                  "content": "lunlo."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fJZ3K",
+              "x": 308,
+              "y": 753,
+              "name": "Profile button",
+              "width": 58,
+              "height": 58,
+              "effect": {
+                "type": "background_blur",
+                "radius": 7
+              },
+              "stroke": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#B4C7D977",
+                    "position": 0
+                  },
+                  {
+                    "color": "#8399AF55",
+                    "position": 1
+                  }
+                ]
+              },
+              "strokeWidth": 1,
+              "strokeAlignment": "inner",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#1A2535C7",
+                    "position": 0
+                  },
+                  {
+                    "color": "#101B2ACC",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "yPLXs",
+                  "name": "Profile icon",
+                  "width": 21,
+                  "height": 21,
+                  "library": "lucide",
+                  "icon": "user-round",
+                  "fill": "#C2CFDE"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "zFJis",
+              "x": 137,
+              "y": 829,
+              "name": "Home indicator",
+              "width": 116,
+              "height": 4,
+              "fill": "#C2CFDE99",
+              "cornerRadius": 2
+            },
+            {
+              "type": "frame",
+              "id": "b8qRg",
+              "x": 24,
+              "y": 749,
+              "name": "Settings navigation",
+              "width": 274,
+              "height": 66,
+              "effect": {
+                "type": "background_blur",
+                "radius": 7
+              },
+              "stroke": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#B4C7D977",
+                    "position": 0
+                  },
+                  {
+                    "color": "#8399AF55",
+                    "position": 1
+                  }
+                ]
+              },
+              "strokeWidth": 1,
+              "strokeAlignment": "inner",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#1A2535C7",
+                    "position": 0
+                  },
+                  {
+                    "color": "#101B2ACC",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 16,
+              "gap": 4,
+              "padding": [
+                6,
+                7
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "actSu",
+                  "type": "ref",
+                  "ref": "bRsYe",
+                  "name": "Study tab",
+                  "width": "fill_container",
+                  "variant": {
+                    "State": "Default"
+                  }
+                },
+                {
+                  "id": "EbErt",
+                  "type": "ref",
+                  "ref": "bRsYe",
+                  "name": "Activity tab",
+                  "width": "fill_container",
+                  "variant": {
+                    "State": "Default"
+                  },
+                  "descendants": {
+                    "f1Lmi7": {
+                      "icon": "history"
+                    },
+                    "c6qxy": {
+                      "content": "Activity"
+                    }
+                  }
+                },
+                {
+                  "id": "GIG9Y",
+                  "type": "ref",
+                  "ref": "bRsYe",
+                  "name": "Settings tab",
+                  "width": "fill_container",
+                  "variant": {
+                    "State": "Selected"
+                  },
+                  "descendants": {
+                    "bd6VD": {
+                      "icon": "settings"
+                    },
+                    "hhxrk": {
+                      "content": "Settings"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Ju9Ln",
+              "x": 24,
+              "y": 138,
+              "name": "Settings heading",
+              "fill": "#F1F4F7",
+              "fontFamily": "Instrument Sans",
+              "fontSize": 34,
+              "fontWeight": "600",
+              "letterSpacing": -1.19,
+              "lineHeight": 1.15,
+              "content": "Settings"
+            },
+            {
+              "type": "frame",
+              "id": "r3lVP",
+              "x": 24,
+              "y": 197,
+              "name": "Saved devices",
+              "width": 342,
+              "height": 62,
+              "stroke": "#B1CEE536",
+              "strokeWidth": 1,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 155,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#27384C96",
+                    "position": 0
+                  },
+                  {
+                    "color": "#172C4366",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 16,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "O2H2T",
+                  "x": 17,
+                  "y": 21,
+                  "name": "Devices icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "monitor",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "U6xKEh",
+                  "x": 49,
+                  "y": 21,
+                  "name": "Devices label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Devices"
+                },
+                {
+                  "type": "text",
+                  "id": "S5ntj",
+                  "x": 193,
+                  "y": 22,
+                  "name": "Saved device count",
+                  "width": 102,
+                  "fill": "#C2CFDE",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal",
+                  "textAlign": "right",
+                  "content": "2 saved",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "icon",
+                  "id": "heGZS",
+                  "x": 307,
+                  "y": 22,
+                  "name": "Open details",
+                  "width": 18,
+                  "height": 18,
+                  "library": "lucide",
+                  "icon": "chevron-right",
+                  "fill": "#C2CFDE"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bHKB2",
+              "x": 24,
+              "y": 275,
+              "name": "Study preferences",
+              "width": 342,
+              "height": 182,
+              "stroke": "#B1CEE536",
+              "strokeWidth": 1,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 155,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#27384C96",
+                    "position": 0
+                  },
+                  {
+                    "color": "#172C4366",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 16,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "U4WOo",
+                  "x": 17,
+                  "y": 21,
+                  "name": "Focus duration icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "clock-3",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "z0Wxm0",
+                  "x": 49,
+                  "y": 21,
+                  "name": "Focus duration label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Focus duration"
+                },
+                {
+                  "type": "text",
+                  "id": "UaUto",
+                  "x": 193,
+                  "y": 22,
+                  "name": "Timer duration",
+                  "width": 102,
+                  "fill": "#C2CFDE",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal",
+                  "textAlign": "right",
+                  "content": "25 min",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "icon",
+                  "id": "PHncF",
+                  "x": 307,
+                  "y": 22,
+                  "name": "Open details",
+                  "width": 18,
+                  "height": 18,
+                  "library": "lucide",
+                  "icon": "chevron-right",
+                  "fill": "#C2CFDE"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "s2JucM",
+                  "x": 17,
+                  "y": 61,
+                  "name": "Settings divider",
+                  "width": 308,
+                  "height": 1,
+                  "fill": "#A5C4E040"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "qNphz",
+                  "x": 17,
+                  "y": 121,
+                  "name": "Settings divider",
+                  "width": 308,
+                  "height": 1,
+                  "fill": "#A5C4E040"
+                },
+                {
+                  "type": "icon",
+                  "id": "fG4N3",
+                  "x": 17,
+                  "y": 81,
+                  "name": "Break duration icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "coffee",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "kr7Eq",
+                  "x": 49,
+                  "y": 81,
+                  "name": "Break duration label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Break duration"
+                },
+                {
+                  "type": "text",
+                  "id": "SJ3ZP",
+                  "x": 193,
+                  "y": 82,
+                  "name": "Break duration value",
+                  "width": 102,
+                  "fill": "#C2CFDE",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal",
+                  "textAlign": "right",
+                  "content": "5 min",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "icon",
+                  "id": "M9CQ3G",
+                  "x": 307,
+                  "y": 82,
+                  "name": "Open details",
+                  "width": 18,
+                  "height": 18,
+                  "library": "lucide",
+                  "icon": "chevron-right",
+                  "fill": "#C2CFDE"
+                },
+                {
+                  "type": "icon",
+                  "id": "JjMVO",
+                  "x": 17,
+                  "y": 141,
+                  "name": "Daily goal icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "target",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "SbMvE",
+                  "x": 49,
+                  "y": 141,
+                  "name": "Daily goal label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Daily goal"
+                },
+                {
+                  "type": "text",
+                  "id": "ZrVZC",
+                  "x": 193,
+                  "y": 142,
+                  "name": "Daily goal value",
+                  "width": 102,
+                  "fill": "#C2CFDE",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal",
+                  "textAlign": "right",
+                  "content": "Off",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "icon",
+                  "id": "Z0FIdc",
+                  "x": 307,
+                  "y": 142,
+                  "name": "Open details",
+                  "width": 18,
+                  "height": 18,
+                  "library": "lucide",
+                  "icon": "chevron-right",
+                  "fill": "#C2CFDE"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i8LpA",
+              "x": 24,
+              "y": 473,
+              "name": "Timer feedback and motion",
+              "width": 342,
+              "height": 182,
+              "stroke": "#B1CEE536",
+              "strokeWidth": 1,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 155,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#27384C96",
+                    "position": 0
+                  },
+                  {
+                    "color": "#172C4366",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 16,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "o2Xaq",
+                  "x": 17,
+                  "y": 141,
+                  "name": "Reduce motion icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "waves",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "FrOFs",
+                  "x": 49,
+                  "y": 141,
+                  "name": "Reduce motion label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Reduce motion"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "WVK8w",
+                  "x": 281,
+                  "y": 138,
+                  "name": "Motion switch",
+                  "width": 44,
+                  "height": 26,
+                  "fill": "#425469",
+                  "cornerRadius": 13
+                },
+                {
+                  "type": "rectangle",
+                  "id": "CBu14",
+                  "x": 284,
+                  "y": 141,
+                  "name": "Motion switch thumb",
+                  "width": 20,
+                  "height": 20,
+                  "fill": "#E3F2FA",
+                  "cornerRadius": 10
+                },
+                {
+                  "type": "icon",
+                  "id": "NqGlw",
+                  "x": 17,
+                  "y": 21,
+                  "name": "Timer sound icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "bell",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "QyhRQ",
+                  "x": 49,
+                  "y": 21,
+                  "name": "Timer sound label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Timer sound"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "RjAcy",
+                  "x": 281,
+                  "y": 18,
+                  "name": "Timer sound switch",
+                  "width": 44,
+                  "height": 26,
+                  "fill": "#425469",
+                  "cornerRadius": 13
+                },
+                {
+                  "type": "rectangle",
+                  "id": "m65W4L",
+                  "x": 284,
+                  "y": 21,
+                  "name": "Motion switch thumb",
+                  "width": 20,
+                  "height": 20,
+                  "fill": "#E3F2FA",
+                  "cornerRadius": 10
+                },
+                {
+                  "type": "rectangle",
+                  "id": "tnAoY",
+                  "x": 17,
+                  "y": 61,
+                  "name": "Settings divider",
+                  "width": 308,
+                  "height": 1,
+                  "fill": "#A5C4E040"
+                },
+                {
+                  "type": "icon",
+                  "id": "beECr",
+                  "x": 17,
+                  "y": 81,
+                  "name": "Vibrate on finish icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "vibrate",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "HQ6dk",
+                  "x": 49,
+                  "y": 81,
+                  "name": "Vibrate on finish label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Vibrate on finish"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "LkkjA",
+                  "x": 281,
+                  "y": 78,
+                  "name": "Vibrate on finish switch",
+                  "width": 44,
+                  "height": 26,
+                  "fill": "#425469",
+                  "cornerRadius": 13
+                },
+                {
+                  "type": "rectangle",
+                  "id": "vTTMs",
+                  "x": 284,
+                  "y": 81,
+                  "name": "Motion switch thumb",
+                  "width": 20,
+                  "height": 20,
+                  "fill": "#E3F2FA",
+                  "cornerRadius": 10
+                },
+                {
+                  "type": "rectangle",
+                  "id": "d0IN4j",
+                  "x": 17,
+                  "y": 121,
+                  "name": "Settings divider",
+                  "width": 308,
+                  "height": 1,
+                  "fill": "#A5C4E040"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Ua2JV",
+              "x": 24,
+              "y": 671,
+              "name": "Study history export",
+              "width": 342,
+              "height": 62,
+              "stroke": "#B1CEE536",
+              "strokeWidth": 1,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 155,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#27384C96",
+                    "position": 0
+                  },
+                  {
+                    "color": "#172C4366",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 16,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "PnveL",
+                  "x": 17,
+                  "y": 21,
+                  "name": "Export study history icon",
+                  "width": 20,
+                  "height": 20,
+                  "library": "lucide",
+                  "icon": "download",
+                  "fill": "#E3F2FA"
+                },
+                {
+                  "type": "text",
+                  "id": "IT6Jj",
+                  "x": 49,
+                  "y": 21,
+                  "name": "Export study history label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "content": "Export study history"
+                },
+                {
+                  "type": "text",
+                  "id": "oRoyH",
+                  "x": 223,
+                  "y": 22,
+                  "name": "Export format",
+                  "width": 102,
+                  "fill": "#C2CFDE",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 15,
+                  "fontWeight": "normal",
+                  "textAlign": "right",
+                  "content": "CSV",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mZ8lv",
+          "x": 5625,
+          "y": 1003,
+          "name": "Lunlo · Planet themes",
+          "width": 2620,
+          "height": 570,
+          "fill": "#06090F",
+          "gap": 20,
+          "padding": 30,
+          "children": [
+            {
+              "type": "frame",
+              "id": "w6Lc0g",
+              "name": "Moon theme",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#050912",
+                    "position": 0
+                  },
+                  {
+                    "color": "#102C48",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WOqjR",
+                  "name": "Moon window",
+                  "width": 370,
+                  "height": 370,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "DHptF",
+                      "name": "Moon art",
+                      "width": 370,
+                      "height": 370,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "public/moon-smooth.png",
+                        "mode": "cover"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "oaDbY",
+                  "name": "Moon label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "content": "Moon"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B1LWd",
+              "name": "Earth theme",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#050912",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0C393E",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "waRHL",
+                  "name": "earth window",
+                  "width": 370,
+                  "height": 370,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iRGdj",
+                      "name": "earth globe",
+                      "width": 295,
+                      "height": 295,
+                      "cornerRadius": 125,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "TNGee",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Earth art",
+                          "width": 295,
+                          "height": 295,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "public/planets/earth.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "bPL8a",
+                  "name": "Earth label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "content": "Earth"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AQJCH",
+              "name": "Saturn theme",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#050912",
+                    "position": 0
+                  },
+                  {
+                    "color": "#46331F",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "FlPiT",
+                  "name": "Saturn art",
+                  "width": 370,
+                  "height": 370,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "public/planets/saturn.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "yFIFq",
+                  "name": "Saturn label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "content": "Saturn"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "l2fZw",
+              "name": "Mars theme",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#050912",
+                    "position": 0
+                  },
+                  {
+                    "color": "#48251E",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JFpqX",
+                  "name": "mars window",
+                  "width": 370,
+                  "height": 370,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Is0tv",
+                      "name": "mars globe",
+                      "width": 295,
+                      "height": 295,
+                      "cornerRadius": 125,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "hFYIo",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Mars art",
+                          "width": 295,
+                          "height": 295,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "public/planets/mars.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "RDWEa",
+                  "name": "Mars label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "content": "Mars"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Uk8Fp",
+              "name": "Neptune theme",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#050912",
+                    "position": 0
+                  },
+                  {
+                    "color": "#102A59",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "N3N28H",
+                  "name": "neptune window",
+                  "width": 370,
+                  "height": 370,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "z8gJq",
+                      "name": "neptune globe",
+                      "width": 295,
+                      "height": 295,
+                      "cornerRadius": 125,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "vAHKY",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Neptune art",
+                          "width": 295,
+                          "height": 295,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "public/planets/neptune.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "spZHh",
+                  "name": "Neptune label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "content": "Neptune"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xXIxP",
+              "name": "Jupiter theme",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#050912",
+                    "position": 0
+                  },
+                  {
+                    "color": "#45312C",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dIa8U",
+                  "name": "jupiter window",
+                  "width": 370,
+                  "height": 370,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "L0swT1",
+                      "name": "jupiter globe",
+                      "width": 295,
+                      "height": 295,
+                      "cornerRadius": 125,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "otZRW",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Jupiter art",
+                          "width": 295,
+                          "height": 295,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "public/planets/jupiter.png",
+                            "mode": "contain"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "qj9ap",
+                  "name": "Jupiter label",
+                  "fill": "#F1F4F7",
+                  "fontFamily": "Instrument Sans",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "content": "Jupiter"
                 }
               ]
             }
