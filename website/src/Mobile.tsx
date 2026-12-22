@@ -1,41 +1,52 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Clock, History, LayoutGrid, ListChecks,
-  Monitor, MonitorOff, NotebookPen, Pause, Pencil, Play, Scan, Smartphone, Unlink, Waves,
+﻿import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { ArrowUpRight, Bell, Check, ChevronLeft, ChevronRight, Clock, Coffee, Download, History, LayoutGrid, ListChecks, Target, Vibrate,
+  Monitor, MonitorOff, NotebookPen, Pause, Pencil, Play, Scan, Settings, Smartphone, Unlink, Waves,
   TrendingDown, TrendingUp, UserRound, X } from 'lucide-react';
 import './mobile.css';
+import { Globe, PlanetPicker, PlanetStage } from './PlanetPicker';
+import { nextPlanet, planetFor, type Planet } from './planets';
+import { useStudyStore, clock, dayAt, type Session, type Data } from './studyStore';
 
-const tabs = { Study: LayoutGrid, Activity: History, Devices: Monitor };
-type Tab = keyof typeof tabs | 'Profile';
-type Panel = 'Study spaces' | 'Prepare' | 'Resume note' | 'End focus?' | 'Focus complete';
-type Session = { space: string; start: number; seconds: number };
-type Timer = { space: string; start: number; end: number; duration: number; paused?: number };
-const key = 'lunlo-mobile-v1';
+const tabs = { Study: LayoutGrid, Activity: History, Settings };
+type Tab = keyof typeof tabs | 'Profile' | 'Devices';
+type Panel = 'Study spaces' | 'New space' | 'Change planet' | 'Prepare' | 'Resume note' | 'End focus?' | 'Focus complete' | 'Break complete';
+const canVibrate = typeof navigator.vibrate === 'function' && matchMedia('(pointer: coarse)').matches;
 
-function dayAt(offset: number) {
-  const date = new Date();
-  date.setHours(0, 0, 0, 0);
-  date.setDate(date.getDate() + offset);
-  return date;
+let audio: AudioContext | undefined;
+function prepareAudio() {
+  if (!window.AudioContext) return;
+  audio ??= new AudioContext();
+  if (audio.state !== 'running') void audio.resume().catch(() => {});
 }
 
-function initialData() {
-  const spaces = ['Chemistry', 'Calculus', 'English'];
-  const history: Session[] = [12, 25, 40, 0, 30, 20, 15].flatMap((minutes, i) => {
-    const date = dayAt(-i);
-    date.setHours(9, 30);
-    return minutes ? [{ space: spaces[i % spaces.length], start: Math.min(+date, Date.now() - minutes * 60000), seconds: minutes * 60 }] : [];
+function chime() {
+  if (!audio) return;
+  const tone = audio.createOscillator();
+  const volume = audio.createGain();
+  const t = audio.currentTime;
+  tone.frequency.setValueAtTime(660, t);
+  tone.frequency.setValueAtTime(880, t + .15);
+  volume.gain.setValueAtTime(0, t);
+  volume.gain.linearRampToValueAtTime(.09, t + .02);
+  volume.gain.exponentialRampToValueAtTime(.0001, t + .85);
+  tone.connect(volume).connect(audio.destination);
+  tone.start(t);
+  tone.stop(t + .9);
+}
+
+function exportHistory(history: Session[]) {
+  const rows = history.map(({ start, space, seconds }) => {
+    const safeName = (/^\s*[=+@-]/.test(space) ? "'" : '') + space.replaceAll('"', '""');
+    return [new Date(start).toISOString(), '"' + safeName + '"', seconds].join(',');
   });
-  return { spaces, space: spaces[0], notes: {} as Record<string, string>, task: '', duration: 25,
-    name: '', phone: 'iPhone', pc: null as string | null, reduced: false, history, timer: null as Timer | null };
+  const csv = ['Start (UTC),Study space,Duration (seconds)', ...rows].join('\r\n');
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  link.download = 'lunlo-study-history.csv';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
 }
-type Data = ReturnType<typeof initialData>;
-function loadData(): Data {
-  const saved = localStorage.getItem(key);
-  if (!saved) return initialData();
-  const { online, ...data } = JSON.parse(saved);
-  return { phone: 'iPhone', pc: typeof online === 'boolean' ? 'Windows PC' : null, ...data };
-}
-const clock = (seconds: number) => [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
+
 const onDay = (session: Session, date: Date) => new Date(session.start).toDateString() === date.toDateString();
 const minutesOf = (sessions: Session[]) => Math.floor(sessions.reduce((sum, item) => sum + item.seconds, 0) / 60);
 
@@ -182,13 +193,16 @@ function Activity({ history }: { history: Session[] }) {
 
 type SettingsProps = { data: Data; patch: (changes: Partial<Data>) => void };
 
-function Devices({ data, patch }: SettingsProps) {
+function Devices({ data, patch, back }: SettingsProps & { back: () => void }) {
   const [device, setDevice] = useState<'phone' | 'pc' | null>(null);
   const [confirming, setConfirming] = useState(false);
   const close = () => { setDevice(null); setConfirming(false); };
   const name = device && data[device];
   return <section className="mobile-page devices-page">
-    <h1>Devices</h1>
+    <div className="device-heading">
+      <button aria-label="Back" onClick={back}><ChevronLeft size={26}/></button>
+      <h1>Devices</h1>
+    </div>
     {(['phone', 'pc'] as const).map(id => data[id] && (
       <button className="mobile-row setting-row" key={id} onClick={() => setDevice(id)} aria-haspopup="dialog">
         {id === 'phone' ? <Smartphone/> : <Monitor/>}
@@ -219,51 +233,108 @@ function Devices({ data, patch }: SettingsProps) {
   </section>;
 }
 
-function Profile({ data, patch, openDevices }: SettingsProps & { openDevices: () => void }) {
-  const [editing, setEditing] = useState<'name' | 'duration' | null>(null);
+const minuteOptions = {
+  duration: { title: 'Focus duration', icon: Clock, min: 15, max: 120 },
+  breakMinutes: { title: 'Break duration', icon: Coffee, min: 1, max: 60 },
+  goal: { title: 'Daily goal', icon: Target, min: 1, max: 1440 },
+};
+type MinuteOption = keyof typeof minuteOptions;
+
+function Preferences({ data, patch, openDevices, profile = false, today }: SettingsProps & { openDevices: () => void; profile?: boolean; today: number }) {
+  const [editing, setEditing] = useState<'name' | MinuteOption | null>(null);
   const initials = data.name.split(/\s+/).slice(0, 2).map(word => word[0]).join('').toUpperCase();
-  return <section className="mobile-page">
-    <h1>Profile</h1>
-    <button className="profile-identity" onClick={() => setEditing('name')} aria-haspopup="dialog">
-      <span className="glass profile-avatar">{initials || <UserRound size={28}/>}</span>
-      <span>{data.name || 'Add your name'}</span><Pencil size={17}/>
+  const devices = (
+    <button className="mobile-row setting-row" onClick={openDevices}>
+      <Monitor size={20}/><span>Devices</span>{!profile && <small>{data.pc ? 2 : 1} saved</small>}<ChevronRight size={18}/>
     </button>
-    <button className="mobile-row setting-row" onClick={() => setEditing('duration')} aria-haspopup="dialog">
-      <Clock size={20}/><span>Focus duration</span><small>{data.duration} min</small><ChevronRight size={18}/>
-    </button>
+  );
+  function minuteRow(option: MinuteOption) {
+    const { icon: Icon, title } = minuteOptions[option];
+    const value = option === 'goal' ? (data.goal ? today + ' / ' + data.goal + ' min' : 'Off') : data[option] + ' min';
+    return <button className="mobile-row setting-row" onClick={() => setEditing(option)} aria-haspopup="dialog">
+      <Icon size={20}/><span>{title}</span><small>{value}</small><ChevronRight size={18}/>
+    </button>;
+  }
+  const motion = (
     <button className="mobile-row setting-row" role="switch" aria-checked={data.reduced} onClick={() => patch({ reduced: !data.reduced })}>
       <Waves size={20}/><span>Reduce motion</span><i className="motion-switch"/>
     </button>
-    <button className="mobile-row setting-row" onClick={openDevices}>
-      <Monitor size={20}/><span>Devices</span><ChevronRight size={18}/>
-    </button>
-    {editing && <Sheet title={editing === 'name' ? 'Edit profile' : 'Focus duration'} close={() => setEditing(null)}>
+  );
+  return <section className={profile ? 'mobile-page' : 'mobile-page settings-page'}>
+    <h1>{profile ? 'Profile' : 'Settings'}</h1>
+    {profile ? <>
+      <button className="profile-identity" onClick={() => setEditing('name')} aria-haspopup="dialog">
+        <span className="glass profile-avatar">{initials || <UserRound size={28}/>}</span>
+        <span>{data.name || 'Add your name'}</span><Pencil size={17}/>
+      </button>
+      {minuteRow('duration')}
+      {motion}
+      {devices}
+    </> : <>
+      <div className="glass settings-group">{devices}</div>
+      <div className="glass settings-group">
+        {minuteRow('duration')}
+        {minuteRow('breakMinutes')}
+        {minuteRow('goal')}
+      </div>
+      <div className="glass settings-group">
+        {window.AudioContext && <button className="mobile-row setting-row" role="switch" aria-checked={data.sound} onClick={() => {
+          if (!data.sound) { prepareAudio(); chime(); }
+          patch({ sound: !data.sound });
+        }}>
+          <Bell size={20}/><span>Timer sound</span><i className="motion-switch"/>
+        </button>}
+        {canVibrate && <button className="mobile-row setting-row" role="switch" aria-checked={data.vibration} onClick={() => {
+          if (!data.vibration) navigator.vibrate(60);
+          patch({ vibration: !data.vibration });
+        }}>
+          <Vibrate size={20}/><span>Vibrate on finish</span><i className="motion-switch"/>
+        </button>}
+        {motion}
+      </div>
+      <div className="glass settings-group">
+        <button className="mobile-row setting-row" onClick={() => exportHistory(data.history)}>
+          <Download size={20}/><span>Export study history</span><small>CSV</small>
+        </button>
+      </div>
+    </>}
+    {editing && <Sheet title={editing === 'name' ? 'Edit profile' : minuteOptions[editing].title} close={() => setEditing(null)}>
+      {editing === 'goal' && <p>{today} min studied today. Set a target for each day.</p>}
+      {editing === 'breakMinutes' && <p>After a focus session, you can start a break. Breaks don’t count as study time.</p>}
       <form onSubmit={event => {
         event.preventDefault();
         const value = String(new FormData(event.currentTarget).get('value')).trim();
-        patch(editing === 'name' ? { name: value } : { duration: Number(value) });
+        patch(editing === 'name' ? { name: value } : { [editing]: Number(value) });
         setEditing(null);
       }}>
         {editing === 'name'
           ? <label>Display name<input name="value" autoComplete="name" maxLength={36} defaultValue={data.name} placeholder="Your name"/></label>
-          : <label>Minutes<input type="number" name="value" required min={15} max={120} defaultValue={data.duration}/></label>}
+          : <label>Minutes<input type="number" inputMode="numeric" name="value" required min={minuteOptions[editing].min} max={minuteOptions[editing].max} defaultValue={data[editing] || 60}/></label>}
         <button className="icy wide">Save changes</button>
+        {editing === 'goal' && data.goal > 0 && <button type="button" className="wide" onClick={() => { patch({ goal: 0 }); setEditing(null); }}>Turn off goal</button>}
       </form>
     </Sheet>}
   </section>;
 }
 
 export function Mobile() {
-  const [data, setData] = useState(loadData);
+  const { data, patch, finish, saveSpace } = useStudyStore();
   const [tab, setTab] = useState<Tab>('Study');
+  const [deviceOrigin, setDeviceOrigin] = useState<Tab>('Settings');
+  function openDevices() {
+    setDeviceOrigin(tab);
+    setTab('Devices');
+  }
   const [panel, setPanel] = useState<Panel | null>(null);
   const [now, setNow] = useState(Date.now);
-  const { timer, pc, space, duration, notes, history } = data;
-  const patch = (changes: Partial<Data>) => setData(prev => ({ ...prev, ...changes }));
+  const { timer, pc, space, duration, notes, history, sound, vibration, goal } = data;
+  const [draft, setDraft] = useState<Planet>('Moon');
+  const [editingSpace, setEditingSpace] = useState(space);
+  const [problem, setProblem] = useState('');
+  const planet = panel === 'New space' || panel === 'Change planet' ? draft : planetFor(data.themes, space);
   const close = () => setPanel(null);
   const remaining = timer ? timer.paused ?? Math.max(0, Math.ceil((timer.end - now) / 1000)) : duration * 60;
   const today = minutesOf(history.filter(item => onDay(item, new Date(now))));
-  useEffect(() => { localStorage.setItem(key, JSON.stringify(data)); }, [data]);
   useEffect(() => {
     document.title = 'Lunlo · ' + tab;
     document.querySelector('.mobile-content')?.scrollTo(0, 0);
@@ -273,21 +344,30 @@ export function Mobile() {
       const time = Date.now();
       setNow(time);
       if (timer && timer.paused === undefined && timer.end <= time) {
-        const session = { start: timer.start, space: timer.space, seconds: timer.duration };
-        setData(prev => prev.timer === timer ? { ...prev, history: [session, ...prev.history], timer: null } : prev);
-        setPanel('Focus complete');
+        if (!finish(timer)) return;
+        setPanel(timer.isBreak ? 'Break complete' : 'Focus complete');
+        if (sound) chime();
+        if (vibration && canVibrate) navigator.vibrate([100, 80, 100]);
       }
     }
     const interval = window.setInterval(tick, timer ? 250 : 15000);
     window.addEventListener('focus', tick);
     return () => { clearInterval(interval); window.removeEventListener('focus', tick); };
-  }, [timer]);
+  }, [timer, sound, vibration, finish]);
+
+  function startTimer(isBreak: boolean) {
+    const start = Date.now();
+    const seconds = (isBreak ? data.breakMinutes : duration) * 60;
+    setNow(start);
+    patch({ timer: { space, start, end: start + seconds * 1000, duration: seconds, isBreak } });
+    if (sound) prepareAudio();
+  }
 
   function toggleFocus() {
     const time = Date.now();
     setNow(time);
     if (!timer) {
-      patch({ timer: { space, start: time, end: time + duration * 60000, duration: duration * 60 } });
+      startTimer(false);
     } else if (timer.paused !== undefined) {
       patch({ timer: { ...timer, end: time + timer.paused * 1000, paused: undefined } });
     } else {
@@ -297,24 +377,25 @@ export function Mobile() {
 
   const actions = [
     { label: 'Study spaces', Icon: LayoutGrid, action: () => setPanel('Study spaces') },
-    { label: timer ? 'End focus' : 'Prepare', Icon: ListChecks, action: () => setPanel(timer ? 'End focus?' : 'Prepare') },
+    { label: timer?.isBreak ? 'End break' : timer ? 'End focus' : 'Prepare', Icon: ListChecks, action: () => timer?.isBreak ? patch({ timer: null }) : setPanel(timer ? 'End focus?' : 'Prepare') },
     { label: timer ? timer.paused !== undefined ? 'Resume' : 'Pause' : 'Focus', Icon: timer ? timer.paused !== undefined ? Play : Pause : Scan, action: toggleFocus },
     { label: 'Resume note', Icon: NotebookPen, action: () => setPanel('Resume note') },
   ];
-  return <main className={'lunlo-mobile' + (data.reduced ? ' reduce' : '')} onPointerDown={event => {
+  return <main data-planet={planet} className={'lunlo-mobile' + (data.reduced ? ' reduce' : '')} onPointerDown={event => {
     const target = (event.target as Element).closest('button');
     if (!target) return;
     const rect = target.getBoundingClientRect();
     target.style.setProperty('--touch-x', event.clientX - rect.left + 'px');
     target.style.setProperty('--touch-y', event.clientY - rect.top + 'px');
   }}>
-    <header className="between mobile-head"><span>lunlo.</span>{(tab === 'Study' || tab === 'Activity') && <button onClick={() => setTab('Devices')}>
+    <PlanetStage className="mobile-world" planet={planet}/>
+    <header className="between mobile-head"><span>lunlo.</span>{(tab === 'Study' || tab === 'Activity') && <button onClick={openDevices}>
       {pc ? <Monitor size={16}/> : <MonitorOff size={16}/>} {pc ? 'PC saved' : 'No PC linked'}
     </button>}</header>
     <div className="mobile-content">
       {tab === 'Study' && <section className="study-screen">
         <div className="mobile-timer">
-          <h1>{timer ? timer.paused !== undefined ? 'Focus paused' : timer.space : 'Focus timer'}</h1>
+          <h1>{timer?.isBreak ? (timer.paused !== undefined ? 'Break paused' : 'Break timer') : timer ? timer.paused !== undefined ? 'Focus paused' : timer.space : 'Focus timer'}</h1>
           <div role="timer">{clock(remaining)}</div>
           <div className="mobile-stat"><TrendingUp size={14}/>{today} {today === 1 ? 'minute' : 'minutes'} studied</div>
           {data.task && <p className="current-task">{space} · {data.task}</p>}
@@ -325,35 +406,55 @@ export function Mobile() {
           </button>)}</div>
       </section>}
       {tab === 'Activity' && <Activity history={history}/>}
-      {tab === 'Devices' && <Devices data={data} patch={patch}/>}
-      {tab === 'Profile' && <Profile data={data} patch={patch} openDevices={() => setTab('Devices')}/>}
+      {tab === 'Devices' && <Devices data={data} patch={patch} back={() => setTab(deviceOrigin)}/>}
+      {(tab === 'Settings' || tab === 'Profile') && <Preferences key={tab} profile={tab === 'Profile'} today={today} data={data} patch={patch} openDevices={openDevices}/>}
     </div>
     <footer className="mobile-dock">
       <nav className="glass" aria-label="Main tabs">{(Object.keys(tabs) as (keyof typeof tabs)[]).map(name => {
         const Icon = tabs[name];
-        return <button key={name} aria-current={tab === name ? 'page' : undefined} className={tab === name ? 'icy' : ''} onClick={() => setTab(name)}><Icon size={18}/>{name}</button>;
+        const active = (tab === 'Devices' ? 'Settings' : tab) === name;
+        return <button key={name} aria-current={active ? 'page' : undefined} className={active ? 'icy' : ''} onClick={() => setTab(name)}><Icon size={18}/>{name}</button>;
       })}</nav>
       <button className={'glass profile-btn' + (tab === 'Profile' ? ' icy' : '')} aria-current={tab === 'Profile' ? 'page' : undefined} aria-label="Profile" onClick={() => setTab('Profile')}><UserRound size={21}/></button>
     </footer>
     {panel && <Sheet key={panel} title={panel} close={close}>
       {panel === 'Study spaces' && <>
-        {data.spaces.map(name => <button className="mobile-row" key={name} disabled={!!timer && name !== space} onClick={() => { if (name !== space) patch({ space: name, task: '' }); setPanel(timer ? 'Resume note' : 'Prepare'); }}>
-          {name}{name === space ? <Check size={18}/> : <ChevronRight size={18}/>}</button>)}
-        {timer ? <p>End this session to change spaces.</p> : <form onSubmit={e => {
-          e.preventDefault();
-          const name = String(new FormData(e.currentTarget).get('space')).trim();
-          if (!name) return;
-          patch({ spaces: Array.from(new Set([...data.spaces, name])), space: name, task: '' });
-          setPanel('Prepare');
-        }}><label>New space<input name="space" required maxLength={32} placeholder="Class name"/></label><button className="icy wide">Add space</button></form>}
+        {data.spaces.map(name => <div className="mobile-row space-choice" key={name}>
+          <button disabled={!!timer && name !== space} onClick={() => { if (name !== space) patch({ space: name }); setPanel(timer ? 'Resume note' : 'Prepare'); }}>
+            <Globe planet={planetFor(data.themes, name)}/>{name}{name === space && <Check size={18}/>}
+          </button>
+          <button aria-label={'Change planet for ' + name} onClick={() => {
+            setEditingSpace(name); setDraft(planetFor(data.themes, name)); setProblem(''); setPanel('Change planet');
+          }}><Pencil size={17}/></button>
+        </div>)}
+        {timer ? <p>End this session to change spaces.</p> : <button className="wide icy new-space" onClick={() => {
+          setDraft(nextPlanet(data.themes, data.spaces)); setProblem(''); setPanel('New space');
+        }}>New space</button>}
       </>}
+      {(panel === 'New space' || panel === 'Change planet') && <form onSubmit={e => {
+        e.preventDefault();
+        const create = panel === 'New space';
+        const name = create ? String(new FormData(e.currentTarget).get('space')).trim() : editingSpace;
+        const error = saveSpace(name, draft, create);
+        if (error) return setProblem(error);
+        setPanel(create ? 'Prepare' : 'Study spaces');
+      }}>
+        {panel === 'New space' ? <label>Class name<input name="space" required maxLength={32} placeholder="e.g. Physics"/></label> : <strong>{editingSpace}</strong>}
+        <PlanetPicker value={draft} onChange={setDraft}/>
+        {problem && <p role="alert">{problem}</p>}
+        <button className="icy wide">{panel === 'New space' ? 'Add space' : 'Save changes'}</button>
+      </form>}
       {panel === 'Prepare' && <form onSubmit={e => {
         e.preventDefault();
         const fields = new FormData(e.currentTarget);
         patch({ space: String(fields.get('space')), task: String(fields.get('task')).trim(), duration: Number(fields.get('duration')) });
         close();
       }}>
-        <label>Study space<select name="space" defaultValue={space}>{data.spaces.map(name => <option key={name}>{name}</option>)}</select></label>
+        <label>Study space<select name="space" defaultValue={space} onChange={event => {
+          const selected = event.currentTarget.value;
+          const input = event.currentTarget.form?.elements.namedItem('task');
+          if (input instanceof HTMLInputElement) input.value = selected === space ? data.task : Object.hasOwn(data.tasks, selected) ? data.tasks[selected] : '';
+        }}>{data.spaces.map(name => <option key={name}>{name}</option>)}</select></label>
         <label>First task<input name="task" maxLength={70} defaultValue={data.task} placeholder="Review chapter six"/></label>
         <label>Minutes<input type="number" name="duration" required min={15} max={120} defaultValue={duration}/></label>
         <small>Prepare sets up your local timer. Tap Focus when you’re ready to start.</small>
@@ -373,7 +474,13 @@ export function Mobile() {
           close();
         }}>End session</button><button className="wide" onClick={close}>Keep studying</button>
       </>}
-      {panel === 'Focus complete' && <><p>Your session is saved in Activity.</p><button className="icy wide" onClick={() => setPanel('Resume note')}>Write a resume note</button></>}
+      {panel === 'Focus complete' && <>
+        <p>Your session is saved in Activity.</p>
+        {goal > 0 && <p>{today >= goal ? 'Daily goal reached' : 'Daily goal'} · {today} / {goal} min</p>}
+        <button className="icy wide" onClick={() => { startTimer(true); setTab('Study'); close(); }}>Start {data.breakMinutes} min break</button>
+        <button className="wide" onClick={() => setPanel('Resume note')}>Write a resume note</button>
+      </>}
+      {panel === 'Break complete' && <button className="icy wide" onClick={close}>Done</button>}
     </Sheet>}
   </main>;
 }

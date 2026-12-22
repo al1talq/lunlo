@@ -36,7 +36,7 @@
 @media (max-width: 540px) {
   .lunlo-mobile { width: 100%; height: 100dvh; }
 }
-.lunlo-mobile::before, .lunlo-mobile::after {
+.lunlo-mobile::before {
   content: '';
   position: absolute;
   pointer-events: none;
@@ -66,12 +66,7 @@
     radial-gradient(circle at 92% 85%, #ffffff69 .5px, transparent 1px),
     radial-gradient(circle at 7% 97%, #ffffff63 .5px, transparent 1px);
 }
-.lunlo-mobile::after {
-  left: 28%; bottom: 0; width: 106%; height: 118px;
-  background: url('/moon-smooth.png') center top / 100% auto no-repeat;
-  opacity: .52;
-  mask-image: linear-gradient(black 25%, #0006);
-}
+
 .lunlo-mobile :is(button, input, select, textarea) { font: inherit; color: inherit; }
 .lunlo-mobile button {
   position: relative;
@@ -181,11 +176,31 @@
 .mobile-row strong { display: block; font-weight: 600; font-size: 17px; margin-bottom: 3px; }
 .activity-page { padding-bottom: 16px; }
 .activity-heading { gap: 10px; margin-bottom: 24px; }
-.activity-page h1, .devices-page h1 {
+.activity-page h1, .devices-page h1, .settings-page h1 {
   font: 600 clamp(1.875rem, 9vw, 2.125rem)/1.15 'Instrument Sans', sans-serif;
   letter-spacing: -.035em;
 }
 .activity-heading h1 { margin: 0; }
+.device-heading { display: flex; align-items: center; margin: 0 0 18px -6px; }
+.device-heading h1 { margin: 0; }
+.device-heading button { padding-right: 12px; }
+.settings-page .settings-group {
+  border-radius: 16px;
+  padding-inline: 16px;
+  background: linear-gradient(155deg, #27384c96, #172c4366);
+  border-color: #b1cee536;
+}
+.settings-group + .settings-group { margin-top: 16px; }
+.settings-page .settings-group .setting-row { min-height: 60px; gap: 12px; padding-block: 12px; }
+.settings-group .setting-row > :is(svg, small, i) { flex-shrink: 0; }
+@media (max-width: 359px) {
+  .settings-page .settings-group { padding-inline: 12px; }
+  .settings-page .settings-group .setting-row { gap: 8px; font-size: 15px; }
+  .settings-page .setting-row small { font-size: 13px; }
+}
+.settings-group .setting-row:last-child { border-bottom: 0; }
+.settings-group .setting-row small { font-size: 15px; }
+.settings-group .setting-row > svg:first-child { color: var(--ice); }
 .activity-heading .week-controls {
   display: flex;
   align-items: center;
@@ -384,3 +399,47 @@
   .lunlo-mobile button:active { transform: none; filter: brightness(1.16); transition: none; }
   .lunlo-mobile button::after { display: none; }
 }
+
+/* Reuse the space palette across the sky, glass, Activity and sheets. */
+.lunlo-mobile[data-planet]:not([data-planet="Moon"]) {
+  --ice:var(--frost); --ink:var(--deep); --muted:var(--subtle);
+  --line:var(--edge);
+  background:linear-gradient(#05080d, var(--night) 42%, var(--dusk));
+}
+.mobile-world .globe[data-globe="Moon"] {
+  left:28%; top:auto; bottom:0; width:106%; height:118px;
+  opacity:.52; mask-image:linear-gradient(black 25%,#0006);
+}
+.mobile-world .globe[data-globe="Moon"] img {inset:0;width:100%;height:auto}
+.mobile-world .planet-slide:has([data-globe="Moon"]) {mask-image:none}
+.lunlo-mobile .mobile-world {
+  position:absolute;pointer-events:none;z-index:-1;bottom:0;left:0;width:100%;height:178px;
+  overflow:hidden;
+}
+.mobile-world .planet-slide {mask-image:linear-gradient(black 35%,#0005)}
+.mobile-world .globe {position:absolute;right:-22%;top:8%;width:103%;opacity:.62}
+.mobile-world .globe[data-globe="Saturn"] {width:89%;right:-4%;top:1%;transform:rotate(6deg)}
+.lunlo-mobile:not([data-planet="Moon"]) .glass {
+  background:linear-gradient(155deg,color-mix(in srgb,var(--air) 17%,transparent),var(--haze) 52%,#ffffff06);
+  border-color:color-mix(in srgb,var(--air) 29%,transparent);
+  box-shadow:inset 0 1px #fff2;
+}
+.lunlo-mobile:not([data-planet="Moon"]) .mobile-dock .glass:not(.icy) {
+  background:color-mix(in srgb,var(--pane) 82%,transparent);
+}
+.lunlo-mobile:not([data-planet="Moon"]) .icy {
+  background:linear-gradient(150deg,#fff,var(--frost) 48%,color-mix(in srgb,var(--air),white 34%));
+  color:var(--deep);
+}
+.lunlo-mobile:not([data-planet="Moon"]) .activity-report {background:linear-gradient(155deg,var(--haze),#ffffff04);border-color:var(--edge)}
+.lunlo-mobile:not([data-planet="Moon"]) .day-bar {background:linear-gradient(var(--air),color-mix(in srgb,var(--air) 36%,transparent))}
+.lunlo-mobile:not([data-planet="Moon"]) [aria-current=date] .day-bar {background:linear-gradient(white,var(--frost))}
+.lunlo-mobile:not([data-planet="Moon"]) :is(.chart-average,.chart-scale) {color:var(--muted)}
+.lunlo-mobile:not([data-planet="Moon"]) dialog {background:linear-gradient(150deg,var(--pane),var(--night));border-color:var(--edge)}
+.lunlo-mobile:not([data-planet="Moon"]) .sheet-body :is(input,textarea,select) {background:var(--night);border-color:var(--edge)}
+.lunlo-mobile .space-choice {padding:6px 0;gap:6px}
+.space-choice button:first-child {flex:1;justify-content:flex-start;gap:14px;text-align:left;overflow-wrap:anywhere}
+.space-choice button:first-child svg {margin-left:auto}
+.space-choice button:last-child {color:var(--muted)}
+.new-space {margin-top:18px}
+.sheet-body strong {overflow-wrap:anywhere}

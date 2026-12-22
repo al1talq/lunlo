@@ -1,0 +1,77 @@
+﻿[data-planet="Moon"] { --air:#a6d6ff; --dusk:#102f53; --night:#071120; --frost:#e3f2fa; --deep:#102c48 }
+[data-planet="Earth"] { --air:#6be3ce; --dusk:#07413f; --night:#05181e; --frost:#c7f9e9; --deep:#0a383a }
+[data-planet="Saturn"] { --air:#fac37b; --dusk:#50351b; --night:#19140f; --frost:#ffeac3; --deep:#493019 }
+[data-planet="Mars"] { --air:#ff8e65; --dusk:#59251b; --night:#1b0e0e; --frost:#ffdac6; --deep:#4c1a10 }
+[data-planet="Neptune"] { --air:#6aaaff; --dusk:#113d82; --night:#04112c; --frost:#c7e3ff; --deep:#0a285c }
+[data-planet="Jupiter"] { --air:#ffa897; --dusk:#562e29; --night:#1e1214; --frost:#ffdfd5; --deep:#47221c }
+[data-planet] {
+  --edge:color-mix(in srgb,var(--air) 20%,transparent);
+  --haze:color-mix(in srgb,var(--air) 11%,transparent);
+  --pane:color-mix(in srgb,var(--night),var(--air) 10%);
+  --subtle:color-mix(in srgb,var(--frost),#87909d 35%);
+}
+.globe {display:inline-grid;place-items:center;width:32px;aspect-ratio:1;flex:none;position:relative;pointer-events:none}
+.globe img {display:block;width:100%;height:100%;object-fit:contain}
+.globe[data-globe="Moon"] img {position:absolute;max-width:none;width:133%;height:133%}
+.globe[data-globe="Saturn"] img {position:absolute;max-width:none;width:138%;height:138%}
+.planet-picker {padding:0;margin:0;min-width:0;border:0}
+.planet-picker legend {padding:0;font-size:14px;font-weight:500;margin-bottom:10px}
+.planet-options {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.planet-picker.planet-picker label {
+  position:relative;cursor:pointer;display:flex;align-items:center;flex-direction:column;
+  border-radius:13px;border:1px solid var(--edge);padding:12px 0 10px;
+  background:radial-gradient(ellipse at 50% 15%,var(--dusk),var(--night));
+  gap:6px;font-size:14px;color:var(--frost);font-weight:500;
+}
+.planet-picker.planet-picker input {position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.planet-picker label:has(:checked) {border-color:var(--air);box-shadow:inset 0 0 0 1px var(--air)}
+.planet-picker label:has(:focus-visible) {outline:2px solid #fff;outline-offset:2px}
+.planet-picker label:hover {border-color:var(--frost)}
+.planet-options .globe {width:52%}
+.planet-picker.planet-picker svg {position:absolute;right:6px;top:6px;color:var(--frost);width:14px;height:14px}
+
+.planet-slide {
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  grid-template-columns:100%;
+  grid-template-rows:100%;
+  pointer-events:none;
+}
+.planet-slide:not([data-position="0"]) {opacity:0;visibility:hidden}
+.planet-preview {
+  position:relative;
+  height:clamp(95px,19dvh,160px);
+  margin-bottom:14px;
+  overflow:hidden;
+  background:radial-gradient(ellipse at 50% 70%,var(--dusk),var(--night) 85%);
+  border-radius:14px;
+}
+.planet-preview .globe {height:86%;width:auto}
+.planet-preview .globe[data-globe="Saturn"] {height:92%}
+.sheet-body .planet-preview {height:106px}
+@media(max-height:680px) {
+  .sheet-body form:has(.planet-picker) {margin-top:8px;gap:12px}
+  .sheet-body .planet-preview {height:76px}
+  .planet-options .globe {width:38%}
+}
+@property --air {syntax:"<color>";inherits:true;initial-value:#a6d6ff}
+@property --dusk {syntax:"<color>";inherits:true;initial-value:#102f53}
+@property --night {syntax:"<color>";inherits:true;initial-value:#071120}
+@property --frost {syntax:"<color>";inherits:true;initial-value:#e3f2fa}
+@property --deep {syntax:"<color>";inherits:true;initial-value:#102c48}
+@media(prefers-reduced-motion:no-preference) {
+  .lunlo-mobile:not(.reduce) {
+    transition:--air .5s, --dusk .58s, --night .58s, --frost .46s, --deep .46s;
+  }
+  .lunlo-mobile:not(.reduce) .planet-slide {
+    transition:transform .61s cubic-bezier(.35,.06,.18,1),opacity .38s ease .055s,visibility 0s;
+  }
+  .lunlo-mobile:not(.reduce) .planet-slide:not([data-position="0"]) {
+    transition:transform .61s cubic-bezier(.35,.06,.18,1),opacity .35s ease-in,visibility 0s .35s;
+    transform:translate3d(var(--shift),8%,0) scale(.7);
+  }
+  .planet-slide[data-position="-1"] {--shift:-109%}
+  .planet-slide[data-position="1"] {--shift:109%}
+}
