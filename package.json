@@ -1,7 +1,7 @@
 {
   "name": "lunlo-desktop",
   "productName": "Lunlo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Your study space, ready.",

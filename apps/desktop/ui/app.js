@@ -22,6 +22,8 @@ const esc = (x) =>
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
 const symbols = {
+  left: 'M15 5 8 12l7 7',
+  right: 'M9 5l7 7-7 7',
   next: 'M4 12h16m-7-7 7 7-7 7',
   prev: 'M20 12H4m7-7-7 7 7 7',
   close: 'M6 6l12 12M6 18 18 6',
@@ -282,7 +284,7 @@ function content() {
     task = local(),
     assigned = !!task.name
   const heading = !assigned
-    ? head('', M.planets[i], s.run ? '' : 'Choose a subject and a first task.')
+    ? head('', M.planets[i])
     : s.run
       ? head(M.planets[i], task.name, task.task)
       : planetButton() + head('', task.name, task.task)
@@ -314,6 +316,19 @@ function content() {
   const waiting = queued ? btn('cancelQueue', 'Opens on next unlock · Cancel', 'plain', 'clock') : ''
   return heading + summary + actions(start) + waiting + (surface() ? resume(task) : '')
 }
+function orbitDock() {
+  const arrow = (action, label, glyph) =>
+    `<button class="nav" data-act="${action}" aria-label="${label}" title="${label}">${icon(glyph)}</button>`
+  const worlds = M.planets.map((planet, index) => {
+    const name = subject(index).name
+    const label = esc(name ? planet + ' · ' + name : planet)
+    const selected = index === current()
+    return `<button class="destination" data-act="pick:${index}" aria-current="${selected}"
+      aria-label="${label}" title="${label}" tabindex="${selected ? 0 : -1}"><span class="orb" aria-hidden="true"></span></button>`
+  })
+  return '<nav class="orbitDock" aria-label="Planets">' +
+    arrow('previous', 'Previous planet', 'left') + worlds.join('') + arrow('next', 'Next planet', 'right') + '</nav>'
+}
 function draw() {
   if (!s.run) browsing = null
   document.body.classList.toggle('preview', !surface())
@@ -329,17 +344,8 @@ function draw() {
     '</header><section class="content" aria-label="Study space">' +
     content() +
     '</section><footer>' +
-    (orbit
-      ? tool('previous', 'Previous', 'prev', true) +
-        tool('next', 'Next', 'next', true) +
-        '<span class="position">0' +
-        (current() + 1) +
-        '<i><b style="width:' +
-        ((current() + 1) * 100) / 6 +
-        '%"></b></i>06</span>'
-      : '') +
+    (orbit ? orbitDock() : '') +
     '</footer>'
-  main.querySelectorAll('footer button').forEach((b) => (b.className = 'nav'))
 }
 function close() {
   if (dialog.open) dialog.close()
@@ -731,13 +737,16 @@ async function handle(a) {
       msg = 'Session finished.'
       break
   }
+  const dockFocus = document.activeElement?.matches('.orbitDock .destination')
   const restore = back || document.activeElement?.dataset.act
   close()
   draw()
   if (msg) toast(msg)
   if (['go', 'pick', 'previous', 'next'].includes(act)) scene?.hover(-1)
   const focusTarget =
-    act === 'pick'
+    dockFocus && ['pick', 'next', 'previous'].includes(act)
+      ? main.querySelector('.destination[aria-current=true]')
+      : act === 'pick'
       ? main.querySelector('[data-act=enter],[data-act=resume],[data-act=edit]')
       : ['next', 'previous'].includes(act)
         ? document.querySelector('[data-act="' + act + '"]')

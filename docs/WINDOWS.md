@@ -1,6 +1,6 @@
 # Lunlo for Windows
 
-**Your study space, ready.** Version 0.1.0 is a local x64 Windows preview. It works without a server or account. Websites still need connectivity and may require sign-in.
+**Your study space, ready.** Version 0.1.1 is a local x64 Windows preview. It works without a server or account. Websites still need connectivity and may require sign-in.
 
 ## Use it
 
@@ -10,7 +10,7 @@
 4. Optionally choose **Open on next unlock** inside Course materials and confirm. Keep Lunlo open in that space. This one-time request expires at local midnight. Leaving the space, editing it, changing materials, closing the app or using Ready cancels it. If a dialog is open or a save is pending at unlock, prepare manually.
 5. **Start focus** begins the local timer separately. The Windows taskbar reflects progress. Reopening the app keeps the original deadline. **End early** asks for confirmation. Save a short next step to see it next time. Existing apps and documents stay open.
 
-Use arrow keys to select planets, Ctrl+K for the list and Escape to back out. Settings includes reduced motion, contrast and larger text. The timer does not block websites or phone apps. There is no iPhone connection, remote queue, voice input, telemetry service or automatic updater in this build.
+Select a planet in the bottom bar or use the arrow keys. The ring marks your selection. Use Ctrl+K for the list and Escape to back out. Settings includes reduced motion, contrast and larger text. The timer does not block websites or phone apps. There is no iPhone connection, remote queue, voice input, telemetry service or automatic updater in this build.
 
 ## Local data
 
@@ -30,10 +30,11 @@ Close the development app before continuing. The Edge walkthrough uses Python 3.
 
 ```powershell
 python test/desktop_smoke.py
+python test/desktop_navigation.py
 node test/unlock.cjs
 npm.cmd run dist
 npm.cmd run test:packaged
-Get-FileHash dist/Lunlo-Setup-0.1.0-x64.exe -Algorithm SHA256
+Get-FileHash dist/Lunlo-Setup-0.1.1-x64.exe -Algorithm SHA256
 ```
 
 The optional command `node test/windows-launch.cjs --open-test-materials` uses the .NET Framework C# compiler to build a temporary marker application. It actually opens that application, a scratch text file and https://example.org/ through Windows. It substitutes picker results and repeats operations across a restart. It never closes unrelated windows.

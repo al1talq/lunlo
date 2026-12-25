@@ -4,7 +4,7 @@
 
 Lunlo is a planned study preparation companion for students using an iPhone and a Windows computer. Tell it what you intend to study, return to the right resources, and begin a focus session with selected distractions blocked.
 
-> **Windows preview 0.1.0** runs locally on x64 Windows. [Run, build and test it](docs/WINDOWS.md). The connected journey below remains a product target. Phone pairing, cloud sync and browser restrictions are outside this preview.
+> **Windows preview 0.1.1** runs locally on x64 Windows. [Run, build and test it](docs/WINDOWS.md). The connected journey below remains a product target. Phone pairing, cloud sync and browser restrictions are outside this preview.
 
 ## The experience
 

@@ -248,33 +248,100 @@ small {
 }
 footer {
   min-height: 50px;
-  flex-wrap: wrap;
+  justify-content: center;
 }
-footer button.nav {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  border-color: #ffffff70;
-  padding: 0;
-}
-.position {
-  margin: 0 10px;
-  display: inline-flex;
+.orbitDock {
+  display: flex;
   align-items: center;
-  gap: 14px;
-  font-size: 0.84rem;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.08em;
+  padding: 3px 5px;
+  border-radius: 99px;
+  border: 1px solid #ffffff30;
+  background: #0b1423a8;
+  backdrop-filter: blur(18px) saturate(135%);
+  box-shadow: inset 0 1px #ffffff12, 0 4px 18px #01071130;
+  pointer-events: auto;
 }
-.position i {
-  height: 1px;
-  background: #fff5;
-  width: clamp(48px, 7vw, 130px);
+.orbitDock button {
+  width: clamp(32px, 3.2vw, 38px);
+  height: 40px;
+  min-height: 40px;
+  padding: 0;
+  border-radius: 20px;
 }
-.position i b {
-  display: block;
-  height: 1px;
-  background: #fff;
+.orbitDock .nav {
+  width: 40px;
+  color: #e5edf8;
+}
+.orbitDock svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 2;
+}
+.orbitDock button:focus-visible {
+  outline: 2px solid #b7e4ff;
+  outline-offset: -2px;
+}
+.orbitDock .orb {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 25%, #ffffff66, transparent 50%, #07132b80), #d4dbe5;
+  box-shadow: inset 0 0 0 1px #ffffff26;
+  opacity: 0.72;
+  transition: opacity 150ms;
+}
+.orbitDock [data-act='pick:1'] .orb {
+  background-color: #efc895;
+}
+.orbitDock [data-act='pick:1'] .orb::before {
+  content: '';
+  position: absolute;
+  inset: 3px -4px;
+  border: 1px solid #ffe4bc;
+  border-top-color: transparent;
+  border-radius: 50%;
+  transform: rotate(-24deg);
+}
+.orbitDock [data-act='pick:2'] .orb {
+  background-color: #75c4b9;
+}
+.orbitDock [data-act='pick:3'] .orb {
+  background-color: #f49471;
+}
+.orbitDock [data-act='pick:4'] .orb {
+  background-color: #75a9ff;
+}
+.orbitDock [data-act='pick:5'] .orb {
+  background-color: #e1af90;
+}
+.orbitDock :is([aria-current='true'], :hover, :focus-visible) .orb,
+.contrast .orb {
+  opacity: 1;
+}
+.orbitDock [aria-current='true'] .orb::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px solid #f4f8ffed;
+}
+.preview #toast {
+  top: calc(5vh + 52px);
+  bottom: auto;
+  width: max-content;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .orbitDock {
+    background: #0b1423;
+    backdrop-filter: none;
+  }
+}
+@media (forced-colors: active) {
+  .orbitDock .orb {
+    background: ButtonText;
+    opacity: 1;
+  }
 }
 kbd {
   font: 500 0.76rem Instrument;
@@ -603,12 +670,6 @@ dialog {
   .meta {
     margin-top: 7px;
   }
-  footer {
-    gap: 6px;
-  }
-  .position {
-    gap: 8px;
-  }
   dialog {
     inset: 0;
     margin: auto;
@@ -680,10 +741,6 @@ button.primary {
   top: calc(100% + min(12vh, 120px));
 }
 @media (max-width: 1024px) {
-  footer button.nav {
-    width: 43px;
-    height: 43px;
-  }
   .preview .content {
     max-width: 48vw;
   }
@@ -977,15 +1034,6 @@ body.travel #shade {
   .content {
     pointer-events: auto;
   }
-  footer {
-    padding-right: 64px;
-  }
-  .position {
-    margin: 0 4px;
-  }
-  .position i {
-    width: 32px;
-  }
 }
 /* Orbit and study views */
 main {
@@ -1198,6 +1246,15 @@ body.switching:not(.surface) #shade::after {
 }
 .travel:not(.bare) .skipTravel {
   display: inline-flex;
+}
+@media (max-width: 880px) {
+  .preview .skipTravel {
+    top: 4vh;
+    left: 50%;
+    right: auto;
+    translate: -50% 0;
+    bottom: auto;
+  }
 }
 @media (max-width: 1080px) {
   .actions {
