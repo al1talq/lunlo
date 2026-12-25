@@ -92,6 +92,12 @@ const choice = (label, id, values, current) =>
   '</select></label>'
 const local = () => s.spaces[current()]
 let browsing = null
+// One-shot opt-in. Quitting the app or leaving this space cancels it.
+let queued = null
+function cancelQueue() {
+  clearTimeout(queued?.timeout)
+  queued = null
+}
 const current = () => browsing ?? s.index
 const browsingRun = () => !!s.run && browsing !== null
 const inRun = () => !!s.run && !browsingRun()
@@ -206,10 +212,11 @@ function runContent() {
       .map((item, i) => {
         const result = r.results.find((o) => o.id === item.id)
         const status = result ? labels[result.status] : 'Not opened'
-        const detail = result?.message ? ' · ' + esc(result.message) : ''
+        const detail = result?.message && result.status !== 'opened' ? ' · ' + esc(result.message) : ''
         return (
           '<div class="launchLine"><span class="grow">' +
           esc(item.title) +
+          (item.hostname && item.hostname !== item.title ? '<small>' + esc(item.hostname) + '</small>' : '') +
           '<small class="' +
           (status === 'Opened' ? '' : 'attention') +
           '">' +
@@ -304,7 +311,8 @@ function content() {
     : !surface()
       ? primary('enter', 'Enter space')
       : primary('ready', 'Ready')
-  return heading + summary + actions(start) + (surface() ? resume(task) : '')
+  const waiting = queued ? btn('cancelQueue', 'Opens on next unlock · Cancel', 'plain', 'clock') : ''
+  return heading + summary + actions(start) + waiting + (surface() ? resume(task) : '')
 }
 function draw() {
   if (!s.run) browsing = null
@@ -317,7 +325,6 @@ function draw() {
     '<header><div class="brand">lunlo.</div>' +
     (surface() && canBrowse() ? tool('back', 'Orbit', 'prev') : '') +
     '<div class="grow"></div>' +
-    (canBrowse() ? tool('switch', 'Spaces', 'spaces', true) : '') +
     tool('settings', 'Settings', 'settings', true) +
     '</header><section class="content" aria-label="Study space">' +
     content() +
@@ -413,7 +420,7 @@ function show(name) {
         sp.name ? 'Edit space' : 'Create Space',
         input('Subject', 'subject', sp.name, 32) +
           input('First task', 'task', sp.task, 92) +
-          '<label>Focus minutes<input type="number" id="minutes" min="1" max="120" value="' +
+          '<label>Focus minutes<input type="number" id="minutes" min="15" max="120" value="' +
           sp.minutes +
           '"></label>' +
           ['light', 'air']
@@ -429,7 +436,8 @@ function show(name) {
             )
             .join('') +
           meta('Saved on this PC.') +
-          actions(primary('saveSpace', sp.name ? 'Save space' : 'Create Space'), btn('close', 'Cancel')),
+          actions(primary('saveSpace', sp.name ? 'Save space' : 'Create Space'), btn('close', 'Cancel')) +
+          (sp.name ? row('removeSpace', 'Remove space') : ''),
       )
 
     case 'resources': {
@@ -442,7 +450,7 @@ function show(name) {
               '<span class="grow">' +
                 esc(item.title) +
                 '<small class="kind">' +
-                kinds[item.kind] +
+                esc(item.hostname && item.hostname !== item.title ? item.hostname : kinds[item.kind]) +
                 '</small></span>',
               'Open',
             ) +
@@ -455,7 +463,10 @@ function show(name) {
         'Course materials',
         meta(esc(sp.name)) +
           (list || para('Add a link, file or app to open with Ready.')) +
-          actions(btn('add', 'Add material', 'ghost')),
+          actions(btn('add', 'Add material', 'ghost')) +
+          (!s.run && list && window.lunlo.onUnlock
+            ? queued ? row('cancelQueue', 'Cancel next unlock') : row('queue', 'Open on next unlock', '', 'clock')
+            : ''),
       )
     }
     case 'add':
@@ -473,6 +484,7 @@ function show(name) {
 }
 const kinds = { url: 'HTTPS link', file: 'File', app: 'App' }
 async function saveMaterial(index, item) {
+  cancelQueue()
   const list = local().resources,
     previous = list[index]
   const known = (id) => s.spaces.some((sp) => sp.resources.some((o) => o.id === id))
@@ -547,6 +559,41 @@ async function handle(a) {
   if (['settings', 'memo', 'edit', 'resources', 'exit', 'switch', 'add'].includes(act)) return show(act)
   let msg = ''
   switch (act) {
+    case 'removeSpace':
+      return present('removeSpace', 'Remove this space?',
+        para('Remove ' + esc(sp.name) + ' and its saved note from Lunlo? Your files and apps will stay on this PC.') +
+        actions(btn('close', 'Cancel'), btn('clearSpace', 'Remove space', 'ghost')))
+    case 'clearSpace': {
+      if (r || panel !== 'removeSpace') return
+      cancelQueue()
+      await commit(() => {
+        s.spaces[s.index] = M.blankSpace()
+        s.mode = 'orbit'
+      })
+      const removed = await Promise.allSettled(sp.resources.map(o => window.lunlo.forget(o.id)))
+      msg = removed.some(o => o.status === 'rejected')
+        ? 'Space removed. Some local registrations could not be cleared.' : 'Space removed.'
+      break
+    }
+    case 'queue':
+      if (r || !sp.resources.length) return
+      return present('queue', 'Open on next unlock?',
+        para('Keep Lunlo open in this space. The next time you unlock this PC today, Lunlo will open the saved materials once. The timer stays off.') +
+        actions(btn('close', 'Cancel'), primary('armQueue', 'Set up unlock')))
+    case 'armQueue': {
+      if (r || panel !== 'queue' || !sp.resources.length) return
+      const expiry = new Date().setHours(24, 0, 0, 0)
+      cancelQueue()
+      queued = { index: s.index, expiry, timeout: setTimeout(() => {
+        cancelQueue()
+        draw()
+        toast('Unlock request expired.')
+      }, expiry - now()) }
+      break
+    }
+    case 'cancelQueue':
+      cancelQueue()
+      break
     case 'close':
       return close()
     case 'skipTravel':
@@ -558,6 +605,7 @@ async function handle(a) {
       break
     case 'back':
       if (!canBrowse()) return
+      cancelQueue()
       if (r) browsing = s.index
       else s.mode = 'orbit'
       break
@@ -573,6 +621,7 @@ async function handle(a) {
       } else {
         const selected = arg !== undefined ? Number(arg) : (current() + (act === 'next' ? 1 : 5)) % 6
         if (act === 'go' && selected === current()) return r ? handle('resume') : show('edit')
+        if (selected !== current()) cancelQueue()
         if (r) browsing = selected
         else {
           s.index = selected
@@ -585,11 +634,12 @@ async function handle(a) {
         task = get('task'),
         minutes = +get('minutes')
       if (!name || !task) return feedback('Enter a subject and first task.')
-      if (!Number.isInteger(minutes) || minutes < 1 || minutes > 120)
-        return feedback('Choose 1 to 120 minutes.')
+      if (!Number.isInteger(minutes) || minutes < 15 || minutes > 120)
+        return feedback('Choose 15 to 120 minutes.')
       await commit(() => {
         s.spaces[s.index] = { ...edit, name, task, minutes }
       })
+      cancelQueue()
       msg = 'Space saved.'
       break
     }
@@ -606,7 +656,8 @@ async function handle(a) {
         'Edit material',
         input('Name', 'label', item.title, 256) +
           (item.kind === 'url'
-            ? input('Replacement HTTPS address (optional)', 'url', '', 2048)
+            ? meta(esc(item.hostname || 'Hostname unavailable. Replace the link to show it.')) +
+              input('Replacement HTTPS address (optional)', 'url', '', 2048)
             : row('replace:' + arg, 'Choose replacement ' + item.kind)) +
           actions(primary('updateItem:' + arg, 'Save'), btn('resources', 'Cancel')) +
           row('forget:' + arg, 'Remove from space'),
@@ -640,6 +691,7 @@ async function handle(a) {
     }
     case 'ready':
       if (r || s.mode !== 'study') return
+      cancelQueue()
       await launch(sp.resources, true)
       break
     case 'cancelPrep':
@@ -707,6 +759,17 @@ async function perform(action) {
   }
 }
 const dispatch = (a) => perform(() => handle(a))
+
+window.lunlo.onUnlock?.(() => {
+  if (!queued) return
+  const request = queued
+  cancelQueue()
+  if (busy || dialog.open || s.run || request.index !== s.index || now() >= request.expiry) {
+    draw()
+    return feedback('Nothing opened on unlock. Use Ready to open your materials.')
+  }
+  perform(() => launch(local().resources, true))
+})
 
 try {
   await M.load()

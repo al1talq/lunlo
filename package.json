@@ -1,0 +1,57 @@
+{
+  "name": "lunlo-desktop",
+  "productName": "Lunlo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Your study space, ready.",
+  "author": "Lunlo",
+  "main": "apps/desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.cjs",
+    "test:packaged": "node test/packaged.cjs",
+    "pack": "electron-builder --win --x64 --dir",
+    "dist": "electron-builder --win nsis --x64 --publish never",
+    "postinstall": "install-electron"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "playwright": "1.66.1"
+  },
+  "build": {
+    "appId": "com.lunlo.desktop",
+    "asar": true,
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "onlyLoadAppFromAsar": true,
+      "enableEmbeddedAsarIntegrityValidation": true
+    },
+    "files": [
+      "apps/desktop/**/*",
+      "LICENSES/**/*"
+    ],
+    "win": {
+      "icon": "apps/desktop/lunlo.png",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Lunlo-Setup-${version}-${arch}.${ext}",
+      "createDesktopShortcut": true,
+      "runAfterFinish": false
+    },
+    "electronDist": "node_modules/electron/dist"
+  },
+  "overrides": {
+    "minimatch@>=9": "11.0.22",
+    "semver@>=7": "7.8.6",
+    "tar@>=7": "8.2.0"
+  }
+}

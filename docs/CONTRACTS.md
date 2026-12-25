@@ -1,5 +1,7 @@
 # Proposed shared contracts
 
+The PC preview has a separate [local bridge contract](WINDOWS.md#local-bridge-v1). Its data never becomes a remote launch request. The shared contracts below remain planned.
+
 Status: design vocabulary for implementation. These are not deployed APIs, generated types, or a finalized database migration. The contracts issue must turn them into versioned schemas before client integration.
 
 ## Entities

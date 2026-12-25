@@ -2,6 +2,8 @@
 
 Status: planning foundation. GitHub issues are the execution queue; this document explains ordering and release gates.
 
+The [Windows preview](WINDOWS.md) exercises part of #2 and the local portions of #6 and #7. No milestone is closed by these checks. The physical phone, extension, contracts, synchronization and distribution gates remain open.
+
 ## Milestone 1: Prove platform capabilities
 
 1. Prove physical-iPhone selection, authorization, shields, local expiration, and early exit. Record supported OS/duration constraints and distribution entitlement steps.

@@ -4,7 +4,7 @@
 
 Lunlo is a planned study preparation companion for students using an iPhone and a Windows computer. Tell it what you intend to study, return to the right resources, and begin a focus session with selected distractions blocked.
 
-> **Status: planning foundation.** This repository contains specifications, architecture decisions, and a build backlog. There is no runnable app, working device integration, or deployed service yet.
+> **Windows preview 0.1.0** runs locally on x64 Windows. [Run, build and test it](docs/WINDOWS.md). The connected journey below remains a product target. Phone pairing, cloud sync and browser restrictions are outside this preview.
 
 ## The experience
 
@@ -35,11 +35,11 @@ Preparation and focus are separate: preparing after school does not immediately 
 ## Planned platforms
 
 - **iPhone:** SwiftUI, Apple speech recognition, and Screen Time frameworks.
-- **Windows:** Tauri with React/TypeScript and narrowly scoped native commands.
+- **Windows:** The local preview uses Electron and sandboxed JavaScript. The original connected design proposed Tauri.
 - **Chrome and Edge:** a Manifest V3 extension for study tabs and website restrictions.
 - **Backend:** Supabase Auth, Postgres, and Realtime; server-side intent interpretation.
 
-These are implementation decisions, not claims of existing functionality. Native iOS development requires Mac/Xcode access. Apple distribution approval and real-device testing are launch prerequisites.
+Native iOS development requires Mac/Xcode access. Apple distribution approval and real-device testing are launch prerequisites.
 
 ## First contribution
 

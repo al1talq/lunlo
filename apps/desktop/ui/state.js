@@ -1,5 +1,5 @@
 export const planets = ['Moon', 'Saturn', 'Earth', 'Mars', 'Neptune', 'Jupiter']
-const blankSpace = () => ({ name: '', task: '', resources: [], note: '', minutes: 25, light: 0.55, air: 0.4 })
+export const blankSpace = () => ({ name: '', task: '', resources: [], note: '', minutes: 25, light: 0.55, air: 0.4 })
 export const s = {
   version: 1,
   spaces: planets.map(blankSpace),
@@ -16,6 +16,7 @@ const validId = (id) => string(id, 256) && !!id.trim()
 const validItem = (item) =>
   validId(item.id) &&
   ['file', 'url', 'app'].includes(item.kind) &&
+  (item.hostname === undefined || (item.kind === 'url' && string(item.hostname, 2048))) &&
   string(item.title, 256) &&
   !!item.title.trim()
 const validSpace = (sp) =>
@@ -23,7 +24,7 @@ const validSpace = (sp) =>
   string(sp.task, 92) &&
   string(sp.note, 350) &&
   Number.isInteger(sp.minutes) &&
-  sp.minutes >= 1 &&
+  sp.minutes >= 15 &&
   sp.minutes <= 120 &&
   [sp.light, sp.air].every((n) => Number.isFinite(n) && n >= 0 && n <= 1) &&
   Array.isArray(sp.resources) &&
@@ -33,6 +34,12 @@ export async function load() {
   const data = await window.lunlo.load()
   if (data === null) return
   const { run, mode, index, spaces, motion, contrast, large } = data
+  // Earlier previews allowed shorter presets. Keep any running deadline intact.
+  if (data.version === 1 && Array.isArray(spaces)) {
+    for (const sp of spaces) {
+      if (Number.isInteger(sp?.minutes) && sp.minutes > 0 && sp.minutes < 15) sp.minutes = 15
+    }
+  }
   if (
     data.version !== 1 ||
     !Array.isArray(spaces) ||
@@ -77,6 +84,7 @@ export async function register(kind, url, title) {
   const item = kind === 'url' ? await window.lunlo.register(url) : await window.lunlo.pick(kind)
   if (item === null && kind !== 'url') return null
   const resource = { kind, id: item?.id, title: title || item?.label }
+  if (kind === 'url') resource.hostname = new URL(url).hostname
   if (item?.kind !== kind || !validItem(resource)) throw Error('Invalid material')
   return resource
 }
