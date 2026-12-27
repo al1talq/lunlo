@@ -10,7 +10,7 @@ Promise: tell Lunlo what you plan to study, then sit down ready to begin. Focus 
 
 ## Installed app MVP
 
-Pair the two installed apps once, save a class setup, choose **Prepare** from the phone, and choose **Ready** in the Windows companion. Show the first task beside the saved resources. Keep the focus timer and resume note accessible from the apps. Start with one phone and one Windows PC per account, and verify the same handoff separately on iPhone and Android.
+Pair the two installed apps once. Create or choose study spaces on the phone, arrange timed sessions and optional breaks, and send the whole routine to the paired PC. Start with **Ready** in Windows and continue from there with **Next session**. Keep the current task, resources, timer, and optional resume note on the PC. Verify the flow separately on iPhone and Android. [Study routine specification](STUDY_ROUTINES.md)
 
 ## Planned native journey
 
@@ -18,23 +18,23 @@ Pair the two installed apps once, save a class setup, choose **Prepare** from th
 
 Install both apps, sign in to the same Lunlo account, and approve the named Windows PC in the phone app. Pairing requires no code. Both apps retain the association across restarts and reconnect automatically when they regain connectivity, including across different networks. Show whether a paired PC is online or offline. Let the student remove the pair from either app.
 
-On Windows, create a named class workspace, choose a supported browser profile, save resource links, register app/file launch targets locally, and write a first task. On iPhone, request microphone/speech permissions only when voice is used and request individual Screen Time authorization when enabling phone protection. On Android, evaluate a separate, user-authorized native approach and verify its device and distribution constraints before enabling app restrictions. Select distracting apps on the phone when protection is available.
+On the phone, create a named study space, add study links, and write a first task. On Windows, choose a supported browser profile and register local app and file targets. On iPhone, request microphone and speech permissions when voice is used and individual Screen Time authorization when enabling phone protection. On Android, evaluate a separate user-authorized native approach and verify device and distribution constraints before enabling app restrictions.
 
 ### Prepare
 
-Choose a workspace by button, text, or push-to-talk on the phone. Capture a task and duration; suggest 25 minutes when omitted. v1 focus durations are 15–120 minutes, pending confirmation in the Screen Time feasibility spike. Display a preparation summary before queuing it. Ambiguous class names require clarification. Missing speech permission or interpretation failure offers manual selection.
+Build an ordered routine on the phone. For each study session, choose or create a space, confirm a first task, and select a duration. Suggest 25 minutes and let the student change it. Show optional breaks, total duration, and estimated clock ranges if the student sets a planned start. Summarize the plan before sending it once to the paired PC. Native protection duration has a separate feasibility gate.
 
-Preparation does not block anything. Keep at most one pending preparation per selected computer; explicitly replacing it cancels the earlier request. Pending preparation expires at the end of its creation day in the student's chosen time zone, stored as an absolute timestamp.
+Preparation does not block anything. Keep one waiting plan per selected PC and require an explicit replacement. Store an absolute expiry at the end of the local study day at Send. Retain a local draft when the phone is offline and distinguish it from an acknowledged send.
 
 ### Return
 
-With opt-in unlock preparation enabled, launch the pending workspace once after Windows unlocks. A Ready button launches while already unlocked. If the PC sleeps or goes offline, keep the preparation queued until the companion reconnects. Show the last observed status and expire stale requests. Group study links in the registered browser profile, launch approved native resources, and show the first task and per-resource results. Leave unrelated windows and tabs alone.
+In the installed MVP, **Ready** on Windows opens the first session's approved resources. If the PC sleeps or goes offline, keep the routine queued until the companion reconnects. Show per-resource results. Let the student start the next session or break from the PC when ready. Leave unrelated windows and tabs alone. Test opt-in unlock preparation after the manual routine works.
 
 Opening a link does not guarantee successful login or access to its content. An installed app's behavior may differ from another app's; report unsupported launch behavior rather than promising every application.
 
 ### Focus
 
-After preparation, start focus in the foreground phone app. Apply supported protection and register local expiration before acknowledging success. Coordinate the computer timer and supported-browser restrictions through the shared session. Starting from Windows requests a phone confirmation; until the phone acknowledges, show phone protection as pending.
+After preparation, students can choose phone protection once in the foreground app. Apply supported protection and register local expiration before acknowledging success. The Windows routine and per-session timer can run without that permission. If the student requests phone protection from Windows, show it as pending until the phone acknowledges it.
 
 If a device cannot join, offer a clearly labeled single-device session rather than silently reporting full protection. Once acknowledged, each device uses the same absolute end time. Do not extend focus due to reconnects.
 
@@ -46,7 +46,7 @@ Keep a short optional resume note. During a session, keep the task and timer vis
 
 ## v1 boundaries
 
-Include saved workspaces, approved launches, synchronized session state, phone app shields, supported-browser website restrictions, voice preparation, and resume notes.
+Include saved study spaces, multi-session routines, approved launches, synchronized session state, phone app shields, supported-browser website restrictions, voice preparation, and resume notes. Begin with the manual routine flow before introducing voice or restriction controls.
 
 On desktop, deny YouTube Shorts routes and hide feed/recommendation surfaces while permitting saved study videos. Test client-side navigation and treat feed hiding as maintained presentation behavior. iPhone v1 shields selected apps as units; do not promise selective blocking of Reels within Instagram or Shorts within the native YouTube app.
 
@@ -56,7 +56,7 @@ Defer assignment imports, autonomous resource discovery, tutoring, grading, soci
 
 - A student can pair the installed apps without entering a pairing code. Launching either app again after a restart or network change reuses the approved pairing.
 - Removing a device prevents it from submitting or applying further preparations. Queued work from a revoked pairing is ineligible on reconnect.
-- A saved class setup can be requested remotely and launched exactly once during normal operation without duplicate side effects on message replay.
+- A student can create a study space on the phone, put several subjects into a timed routine, send it once, and advance the blocks from Windows. Each eligible block launches at most once during normal operation and replay.
 - The student can immediately identify the first task and any resources that failed to open.
 - Preparation works without voice or phone-blocking permission.
 - Every device shows requested versus confirmed protection truthfully.

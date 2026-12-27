@@ -20,11 +20,11 @@ The preview's temporary access code and browser timer are specific to the protot
 
 ## Planned experience
 
-1. Save a class setup with its websites, documents, installed apps, and a first task.
-2. Prepare that setup from the phone using voice, text, or a saved button.
-3. Return to Windows and choose **Ready** or enable opening on unlock.
-4. Start focus on the phone. Where supported, confirm that the selected distractions are blocked.
-5. Finish with a short note about where to begin next time.
+1. Save reusable study spaces with the resources and first task for each class.
+2. Build a routine on the phone with timed sessions and optional breaks, then send it to the paired PC.
+3. Choose **Ready** on Windows to begin. Use **Next session** on the PC to work through the plan.
+4. Enable optional phone protection once in the phone app where supported.
+5. Finish with a short note about where to begin next time. [Study routine specification](docs/STUDY_ROUTINES.md)
 
 ## Project references
 

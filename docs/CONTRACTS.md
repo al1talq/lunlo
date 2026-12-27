@@ -1,6 +1,6 @@
 # Proposed shared contracts
 
-Status: design vocabulary for native implementation. The contracts issue must turn these concepts into versioned schemas before client integration. See the [browser prototype contract](BROWSER_PROTOTYPE.md) for the existing development API.
+Status: design vocabulary for native implementation. The contracts issue must turn these concepts into versioned schemas before client integration. The [proposed routine contract](ROUTINE_CONTRACT.md) defines the native multi-session handoff. The [browser prototype contract](BROWSER_PROTOTYPE.md) documents the existing development API.
 
 ## Entities
 

@@ -40,13 +40,13 @@ Treat pairing and connectivity as separate state. Submit preparations durably so
 
 ## Primary flows
 
-1. Windows saves workspace metadata and URLs; local-only resource registrations are represented remotely by opaque IDs and labels.
-2. The phone creates a confirmed preparation referencing a workspace revision and a selected computer.
-3. Windows reconciles pending state on startup, reconnect, unlock, or Ready. It persists its execution ledger before launching resources and reports per-resource results.
+1. The phone saves study space metadata and approved URLs. Windows registers local-only resources and represents them remotely with opaque IDs and labels.
+2. The phone sends one immutable revision of the timed routine to the paired PC.
+3. Windows reconciles pending state on startup and reconnect. **Ready** claims the routine, and **Next session** advances it one block at a time. Windows records launch intent before opening resources and reports per-resource results.
 4. In the foreground, the phone applies supported protection and schedules expiration, then reports the observed session state. The companion applies browser policy and reports its own result.
 5. Each client expires its restrictions locally. Shared end/cancel events reconcile when connections return.
 
-See [contracts](CONTRACTS.md) for proposed state vocabulary and [reliability and privacy](RELIABILITY_AND_PRIVACY.md) for recovery rules.
+See [contracts](CONTRACTS.md) for shared state vocabulary, the [proposed routine contract](ROUTINE_CONTRACT.md) for handoff, and [reliability and privacy](RELIABILITY_AND_PRIVACY.md) for recovery rules.
 
 ## Decisions and remaining evidence
 
