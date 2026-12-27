@@ -1,48 +1,59 @@
+﻿<div align="center">
+
+<img src="apps/desktop/lunlo.png" width="76" alt="">
+
 # Lunlo
 
 **Your study space, ready.**
 
-Lunlo is a planned study preparation companion for students using an iPhone and a Windows computer. Tell it what you intend to study, return to the right resources, and begin a focus session with selected distractions blocked.
+Pick a class on your phone. Open its materials on Windows. Start when you’re ready.
 
-> **Windows preview 0.1.1** runs locally on x64 Windows. [Run, build and test it](docs/WINDOWS.md). The connected journey below remains a product target. Phone pairing, cloud sync and browser restrictions are outside this preview.
+[Quick start](#quick-start) · [Connect a phone](docs/PHONE.md) · [Windows guide](docs/WINDOWS.md) · [Roadmap](docs/ROADMAP.md)
 
-## The experience
+![A saved Chemistry space on the Moon in Lunlo for Windows](docs/images/orbit.jpg)
 
-> “Get my chemistry setup ready. I’m reviewing chapter six for 40 minutes.”
+</div>
 
-1. Save a class setup with its websites, documents, installed apps, and a first task.
-2. Prepare that setup from the phone using voice, text, or a saved button.
-3. Return to Windows; the companion opens the queued setup on unlock or a Ready action.
-4. Start focus on the iPhone, confirm selected blocks are active, and put it away.
-5. Finish with a short note about where to begin next time.
+## Quick start
 
-Preparation and focus are separate: preparing after school does not immediately block the phone. Lunlo's central hypothesis is that removing setup friction helps students begin before drifting into scrolling. That hypothesis still needs student validation.
+On Windows x64 with Node.js 24, run these commands from the repository root.
 
-## Start here
+```powershell
+npm.cmd ci
+npm.cmd start
+```
 
-| Document | Purpose |
+Click the Moon and create a space. Add a link, document or app under **Course materials**. Choose **Enter space** and **Ready** to open your saved materials. Leave a note when you finish so you know where to pick up next time.
+
+## From phone to desk
+
+<table>
+<tr>
+<td width="25%"><img src="docs/images/prepare.jpg" alt="Phone preparation form for a 35-minute chemistry task"></td>
+<td width="50%" align="center"><img src="docs/images/ready.jpg" alt="Windows waiting for the student to choose Ready"></td>
+<td width="25%"><img src="docs/images/focus.jpg" alt="Phone timer during the shared session"></td>
+</tr>
+<tr>
+<td><strong>1 · Prepare</strong><br>Pick a task and duration for today.</td>
+<td><strong>2 · Ready</strong><br>Review the request on Windows. Only the PC can open your saved materials.</td>
+<td><strong>3 · Focus</strong><br>Start a shared timer or end it early.</td>
+</tr>
+</table>
+
+**Try it on one PC.** Choose **Settings → Connect phone**. Open the displayed address in a browser on that PC and enter the single-use code. For a separate device, follow the [private network and TLS setup](docs/PHONE.md#on-a-private-network).
+
+The images show Electron and a phone-sized Edge window using the same local session. The browser companion is experimental. Native iPhone shields, website blocking, voice control and cloud sync are still on the roadmap.
+
+## Inside the project
+
+| Area | Start here |
 | --- | --- |
-| [Product specification](docs/PRODUCT.md) | Audience, behavior, scope, and acceptance criteria |
-| [Architecture](docs/ARCHITECTURE.md) | Components, boundaries, and decisions |
-| [Shared contracts](docs/CONTRACTS.md) | Proposed cross-device interfaces |
-| [Reliability and privacy](docs/RELIABILITY_AND_PRIVACY.md) | Failure handling, permissions, and sensitive data |
-| [Development guide](docs/DEVELOPMENT.md) | Platform prerequisites and future workspace layout |
-| [Roadmap](docs/ROADMAP.md) | Build order, milestones, and beta measures |
-| [Design direction](docs/DESIGN.md) | Space theme, tone, and interaction principles |
-| [Contributing](CONTRIBUTING.md) | Small, verifiable changes and pull requests |
-| [Agent instructions](AGENTS.md) | Guidance for future coding agents |
+| Windows companion | [Source](apps/desktop) · [Build and verify](docs/WINDOWS.md) |
+| Phone browser | [Source](apps/desktop/phone) · [Pairing and limitations](docs/PHONE.md) |
+| Design previews | [Website and mobile concept](website/README.md) · [Desktop artwork](soft-orbit/refined/README.md) |
+| Product | [Study flow](docs/PRODUCT.md) · [Design](docs/DESIGN.md) · [Issues](https://github.com/al1talq/lunlo/issues) |
+| Engineering | [Architecture](docs/ARCHITECTURE.md) · [Contracts](docs/CONTRACTS.md) · [Privacy](docs/RELIABILITY_AND_PRIVACY.md) |
 
-## Planned platforms
+Run `npm.cmd test` for the Node suite. See the [contribution guide](CONTRIBUTING.md) before opening a pull request.
 
-- **iPhone:** SwiftUI, Apple speech recognition, and Screen Time frameworks.
-- **Windows:** The local preview uses Electron and sandboxed JavaScript. The original connected design proposed Tauri.
-- **Chrome and Edge:** a Manifest V3 extension for study tabs and website restrictions.
-- **Backend:** Supabase Auth, Postgres, and Realtime; server-side intent interpretation.
-
-Native iOS development requires Mac/Xcode access. Apple distribution approval and real-device testing are launch prerequisites.
-
-## First contribution
-
-Use the [build issues](https://github.com/al1talq/lunlo/issues) and [milestones](https://github.com/al1talq/lunlo/milestones). Begin with platform feasibility, then prove one manually triggered connected session before introducing voice. No dependencies need installing to read or edit this foundation.
-
-Repository visibility is private. No open-source license has been selected.
+[MIT license](LICENSE) · [Third-party notices](LICENSES)

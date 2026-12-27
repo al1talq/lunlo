@@ -1,0 +1,38 @@
+﻿# Phone handoff · Windows 0.2.0
+
+The browser companion runs inside the Windows app. It shares a timer and a single pending preparation with one browser. Windows stays in charge of opening materials. No account, hosted service or phone installation is involved.
+
+## On one PC
+
+1. Save a space. Open **Settings → Connect phone**. By default the address begins with `http://127.0.0.1` and works only on that computer.
+2. Open that address in a new browser tab. Enter all eight digits shown in Settings. Close the Settings dialog, leaving Lunlo open.
+3. Select the space in the browser, edit the first task and minutes and press **Prepare**. Check the request on Windows. Nothing launches until you choose **Ready** there.
+4. Review any failed launches on the PC. Choose **Start focus** on the phone page. Both screens use the same deadline. End early with confirmation or let time run out. Finish on Windows and save an optional note.
+5. **Settings → Disconnect** stops the listener and revokes access. Closing just the tab does not revoke access. To pair again after closing the tab, losing the code or five incorrect attempts, disconnect and reconnect from Windows.
+
+## On a private network
+
+This developer setup needs a private IPv4 address assigned to the PC and a TLS certificate trusted by the phone with that IP in its subject alternative names. Keep the PEM key outside the repository and readable only by its owner. Do not bypass certificate warnings. Use a trusted private network with both devices connected and TCP 4173 reachable from the phone. No port forwarding is needed.
+
+Close Lunlo first. In a new PowerShell window, replace the sample address and paths with your own, then start from the repository root.
+
+```powershell
+$env:LUNLO_PHONE_IP = '192.168.1.42'
+$env:LUNLO_PHONE_CERT = 'C:\private\lunlo-cert.pem'
+$env:LUNLO_PHONE_KEY = 'C:\private\lunlo-key.pem'
+npm.cmd start
+```
+
+Alternatively launch the unpacked `dist\win-unpacked\Lunlo.exe` in that shell. Use **Connect phone** and open the displayed HTTPS URL on the phone. If startup fails, check the address, key, certificate and port. Close the shell to discard the environment settings. Lunlo does not install certificates or change firewall rules.
+
+## Local contract v1
+
+- The listener starts only on request. One successful JSON POST to `/pair` with an eight-digit string field `code` returns a random bearer token. The phone keeps it in session storage. A refresh in the same tab can resume. A new listener needs a new pairing.
+- Authenticated GET `/state` and POST `/action` return version 1, assigned spaces (planet slot, revision, name, first task, minutes) and an optional preparation. A preparation carries its ID, slot, task, minutes, observed status and optional UTC epoch millisecond deadline. Names and tasks are shared as typed. Keep sensitive text out of those fields. Notes, resource lists and launch targets stay on Windows.
+- Prepare requires the current revision, 1–92 characters of task text, an integer duration of 15–120 minutes and a null replacement ID or the exact queued ID after confirmation. Editing the setup invalidates the queue. Cancel requires its ID. Pending requests expire at PC local midnight, disconnect or app exit. Connecting cancels local next-unlock preparation and disables it while connected.
+- Windows claims the displayed ID once and persists launch intents before opening local registrations. The phone sees queued, ready, partial or failed. Details remain on the PC. Start and end requests carry the matching ID. The phone waits for Windows to save the timer change. Check Windows if confirmation fails. Keep both clocks accurate.
+- An active PC timer survives disconnect and restart. A new pairing cannot take over that timer. If the network drops, end it on Windows. No phone or browser restrictions are applied. There is no durable remote queue or cross-network synchronization.
+
+## Checks
+
+Run `node test/phone-flow.cjs` for the Electron/API test with a mocked URL launch, and `node test/phone-browser.cjs` for a phone-sized Edge walkthrough with a temporary PC profile. Add `--capture` to the latter to refresh README images. Both use loopback. Test trusted HTTPS, sleep, reconnect and early exit on a physical iPhone before claiming device support.
