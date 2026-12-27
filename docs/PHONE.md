@@ -8,6 +8,12 @@ The paired browser and the website preview use the screens in `website/src/Mobil
 
 **Study**, **Activity**, **Devices**, **Profile** and **Settings** share the same navigation. Tap the PC indicator for Devices. The paired dashboard starts with the spaces Windows supplies and an empty history. Completed sessions include the PC completion timestamp in milliseconds so Activity can count early exits once. Activity, notes, names, planet choices and preferences stay in browser storage for this address. Changing port, browser or device can show a different history. Disconnect on Windows to revoke pairing. Clearing site data removes local history.
 
+## Focus or Prepare
+
+Tap **Focus** with no preparation to start a phone-only countdown using the duration in Settings. Pause, resume or end it on the phone. This leaves Windows idle.
+
+Tap **Prepare** to choose a task and duration for Windows. After submitting, choose **Ready** on the PC. Then **Focus** starts the shared countdown.
+
 ## On one PC
 
 1. Save a space. Open **Settings → Connect phone**. By default the address begins with `http://127.0.0.1` and works only on that computer.
