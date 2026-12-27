@@ -1,6 +1,6 @@
 # Product specification
 
-Status: proposed v1; no features implemented.
+Status: proposed connected v1. The [Windows preview](WINDOWS.md) implements local spaces, approved material launches, optional next-unlock preparation, a separate PC timer and resume notes. It starts with six unassigned planets and optionally accepts a [local browser preparation and timer](PHONE.md). Native protection and account pairing remain planned. In connected designs, if the phone has not confirmed that limits ended, say “iPhone limits may still be on” and direct the student to check Lunlo on iPhone.
 
 ## Audience and purpose
 

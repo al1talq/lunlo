@@ -1,5 +1,7 @@
 # Reliability and privacy
 
+The [local phone preview](PHONE.md) shares all saved space names, tasks, durations and current handoff status with one paired browser until disconnected. No automatic pairing, cloud storage or OS protection is included. The connected release requirements follow.
+
 Status: requirements to verify during implementation, not guarantees of existing software.
 
 ## Failure behavior

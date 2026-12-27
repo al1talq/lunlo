@@ -2,7 +2,7 @@
 
 ## Current state
 
-This repository is docs-only. There are no package manifests, dependencies, app entrypoints, CI builds, or services to start. Read the [product](PRODUCT.md), [architecture](ARCHITECTURE.md), and [roadmap](ROADMAP.md) before scaffolding.
+The local Windows app lives in apps/desktop. Follow the [Windows build and test guide](WINDOWS.md). Read the [product](PRODUCT.md), [architecture](ARCHITECTURE.md), and [roadmap](ROADMAP.md) before expanding to connected devices.
 
 ```powershell
 git clone https://github.com/al1talq/lunlo.git
@@ -13,7 +13,7 @@ git switch -c docs/your-change
 
 The current local checkout is expected at `C:\Users\alial\Projects\lunlo`. Open that folder in your editor or start your coding agent from it so repository instructions and relative paths apply. In PowerShell, use `npm.cmd` if execution policy prevents the npm PowerShell shim from running.
 
-## Windows prerequisites for future app work
+## Prerequisites for future connected work
 
 - Git and GitHub authentication.
 - A supported Node.js LTS release and npm. Use npm workspaces when TypeScript packages are introduced; avoid adding another package manager without a concrete need.
@@ -33,10 +33,10 @@ Choose minimum OS versions and exact tool versions during platform feasibility, 
 
 ## Future monorepo layout
 
-This is a map for later scaffolding; these application directories do not exist yet.
+The desktop directory exists. Other directories below are proposed.
 
 ```text
-apps/desktop/       Tauri, React/TypeScript, native commands
+apps/desktop/       Electron preview, renderer, local native store
 apps/extension/     Manifest V3 Chrome/Edge extension
 apps/ios/           SwiftUI app and Screen Time extensions
 packages/contracts/ Versioned schemas and TypeScript contracts

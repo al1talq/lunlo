@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lunlo</title>
+  <link rel="stylesheet" href="/phone.css">
+  <script src="/phone.js" defer></script>
+</head>
+<body>
+  <header><strong>Lunlo</strong><span id="connection" role="status">Local preview</span></header>
+  <main>
+    <p id="error" role="alert"></p>
+    <form id="pair">
+      <h1>Connect to your PC</h1>
+      <p>Enter the code from Lunlo settings on your PC. Keep Lunlo open while you study.</p>
+      <label>8-digit code
+        <input id="code" required inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{8}" maxlength="8" placeholder="00000000">
+      </label>
+      <button>Connect</button>
+    </form>
+    <section id="home" hidden>
+      <h1 tabindex="-1">Study spaces</h1>
+      <p id="hint"></p>
+      <div id="spaces"></div>
+    </section>
+    <form id="draft" hidden>
+      <button class="secondary" type="button" id="back">Back</button>
+      <h1 tabindex="-1"></h1>
+      <label>First task
+        <textarea id="task" required maxlength="92" rows="3"></textarea>
+      </label>
+      <label>Minutes (15–120)
+        <input id="minutes" required type="number" inputmode="numeric" min="15" max="120" step="1">
+      </label>
+      <p>Choose Ready on your PC to open course materials.</p>
+      <button id="prepare">Prepare</button>
+    </form>
+    <section id="session" hidden>
+      <p id="subject"></p>
+      <h1 tabindex="-1"></h1>
+      <p id="summary"></p>
+      <time hidden id="timer" role="timer"></time>
+      <p id="message"></p>
+      <p id="limits">Timer only. App and website limits are off.</p>
+      <button id="start">Start focus</button>
+      <button id="end" class="secondary">End early</button>
+      <button id="replace">Replace preparation</button>
+      <button id="cancel" class="secondary">Cancel preparation</button>
+    </section>
+    <button id="retry" class="secondary" hidden>Retry connection</button>
+  </main>
+</body>
+</html>

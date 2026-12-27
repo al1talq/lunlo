@@ -1,6 +1,8 @@
 # Architecture decisions
 
-Status: intended design, not an implemented system.
+The table describes the connected target. For the local Windows preview we chose Electron to reuse the existing JavaScript/WebGL scene and ship a reproducible x64 package on a host without Rust or Visual C++ build tools. The cost is a bundled Chromium runtime and a larger download. The [local design](WINDOWS.md) uses an isolated renderer, a scoped preload bridge and a native registry. Reassess Tauri before connected integration.
+
+The [experimental browser handoff](PHONE.md) uses an opt-in listener in Electron and an in-memory queue. The phone can request a timer change but cannot launch materials. It is separate from the proposed account service below.
 
 ## Components
 

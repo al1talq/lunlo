@@ -1,10 +1,14 @@
 # Working on Lunlo
 
+When the user repeats a project preference across requests, record it once in the relevant section of AGENTS.md. Update existing guidance when the user clarifies it.
+
 ## Read before changing behavior
 
 Read README.md and docs/PRODUCT.md first. Then consult docs/ARCHITECTURE.md, docs/CONTRACTS.md, docs/RELIABILITY_AND_PRIVACY.md, and the linked issue. docs/ROADMAP.md defines implementation order.
 
-This is currently a documentation-only foundation. Do not scaffold applications, install dependencies, provision cloud services, or claim implemented functionality unless the active user task authorizes that work.
+The Windows app has a local implementation. See docs/WINDOWS.md for its scope. Do not provision cloud services, publish builds or claim additional functionality without authorization and evidence.
+
+When coordinating the Lunlo team, use the existing Frontend, Backend, and Integration & QA terminals in Herdr. Follow the local team control board and preserve each worktree's unrelated edits. Do not spawn replacement agents.
 
 ## Product constraints
 
@@ -17,6 +21,13 @@ This is currently a documentation-only foundation. Do not scaffold applications,
 - Keep iPhone selection tokens, Windows paths, and credentials device-local. Do not collect browsing history or retain voice recordings by default.
 - Windows v1 website restrictions apply to supported browser profiles, not the whole operating system.
 - Keep essential communication accessible and provide a deliberate early exit.
+
+## Windows study controls
+
+- Keep the study screen simple. Remove duplicate controls and preserve the existing 3D artwork, camera, lighting, and motion when editing the interface.
+- Start new users on the Moon with “Create Space”. Leave every planet unassigned until the student creates a space. Preserve saved spaces.
+- Let students select a planet and click the selected planet to create or edit its space. Keep this action out of the top-right toolbar.
+- Before and during study, use one “Course materials” button. Put opening, adding, editing, and removing materials inside its panel. Keep edit pencils inside the panel.
 
 ## Implementation and verification
 
