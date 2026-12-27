@@ -1,0 +1,3570 @@
+{
+  "version": "2.22",
+  "children": [
+    {
+      "type": "frame",
+      "id": "rt006x",
+      "name": "Phone home · Ready",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt000c",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "6:55",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000d",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt000e",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt000f",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000g",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000h",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000i",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000j",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000k",
+          "name": "Lunlo mark surface",
+          "x": 20,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "fill": "#F1F1F3",
+          "cornerRadius": 8
+        },
+        {
+          "type": "path",
+          "id": "rt000l",
+          "name": "Lunlo crescent",
+          "x": 28,
+          "y": 69,
+          "width": 17,
+          "height": 18,
+          "geometry": "M12.8 0.5A8.5 8.5 0 1 0 17 12.7A7.3 7.3 0 0 1 12.8 0.5Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            18
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt000m",
+          "name": "Lunlo wordmark",
+          "x": 62,
+          "y": 64,
+          "content": "Lunlo",
+          "fontSize": 21,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#171719"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000n",
+          "name": "PC status surface",
+          "x": 263,
+          "y": 62,
+          "width": 107,
+          "height": 34,
+          "fill": "#F6F5F8",
+          "cornerRadius": 17
+        },
+        {
+          "type": "ellipse",
+          "id": "rt000o",
+          "name": "PC connection indicator",
+          "x": 276,
+          "y": 76,
+          "width": 6,
+          "height": 6,
+          "fill": "#237746"
+        },
+        {
+          "type": "text",
+          "id": "rt000p",
+          "name": "PC online",
+          "x": 289,
+          "y": 70,
+          "content": "PC online",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt000q",
+          "name": "Tonight’s routine",
+          "x": 20,
+          "y": 113,
+          "content": "Tonight’s routine",
+          "fontSize": 34,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt000r",
+          "name": "Your study space, ready.",
+          "x": 21,
+          "y": 158,
+          "content": "Your study space, ready.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt000s",
+          "name": "View routine",
+          "x": 282,
+          "y": 158,
+          "content": "View routine",
+          "fontSize": 15,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "frame",
+          "id": "rt000t",
+          "name": "Routine status and Ready",
+          "x": 20,
+          "y": 192,
+          "width": 350,
+          "height": 206,
+          "fill": "#2F1B4A",
+          "cornerRadius": 18,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "rt0001",
+              "name": "Routine surface",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 206,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 125,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#25173F"
+                  },
+                  {
+                    "position": 0.58,
+                    "color": "#3E255F"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#623981"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "path",
+              "id": "rt0002",
+              "name": "Orbit detail",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 206,
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "geometry": "M176 207C239 187 300 128 351 61L351 65C303 129 244 190 183 207Z",
+              "fill": "#E7B6EE58",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0003",
+              "name": "Orbit detail",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 206,
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "geometry": "M203 207C253 185 305 140 351 82L351 89C308 146 259 187 214 207Z",
+              "fill": "#C18DD259",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0004",
+              "name": "Orbit detail",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 206,
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "geometry": "M232 208C278 183 315 150 351 109V114C314 156 278 188 238 208Z",
+              "fill": "#F7C9AD52",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "text",
+              "id": "rt0005",
+              "name": "Routine synced to your PC",
+              "x": 16,
+              "y": 16,
+              "content": "Routine synced to your PC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#F0DFFF"
+            },
+            {
+              "type": "text",
+              "id": "rt0006",
+              "name": "Ready to study?",
+              "x": 16,
+              "y": 44,
+              "content": "Ready to study?",
+              "fontSize": 30,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF8FF"
+            },
+            {
+              "type": "text",
+              "id": "rt0007",
+              "name": "Start Chemistry on your paired PC.",
+              "x": 17,
+              "y": 88,
+              "content": "Start Chemistry on your paired PC.",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#F2E4FF"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt0008",
+              "name": "Ready surface",
+              "x": 16,
+              "y": 120,
+              "width": 148,
+              "height": 52,
+              "fill": "#E8D5FF",
+              "cornerRadius": 13
+            },
+            {
+              "type": "text",
+              "id": "rt0009",
+              "name": "Ready",
+              "x": 32,
+              "y": 136,
+              "content": "Ready",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#351463"
+            },
+            {
+              "type": "path",
+              "id": "rt000a",
+              "name": "Arrow",
+              "x": 134,
+              "y": 137,
+              "width": 18,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                18,
+                18
+              ],
+              "geometry": "M1 8H13L8.3 3.3L9.7 1.9L17 9L9.7 16.1L8.3 14.7L13 10H1Z",
+              "fill": "#351463",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "text",
+              "id": "rt000b",
+              "name": "Phone protection may need confirmation.",
+              "x": 16,
+              "y": 179,
+              "content": "Phone protection may need confirmation.",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#F2E4FF"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt000u",
+          "name": "Reminders",
+          "x": 20,
+          "y": 421,
+          "content": "Reminders",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt000v",
+          "name": "6:55 PM and 7:00 PM",
+          "x": 20,
+          "y": 445,
+          "content": "6:55 PM and 7:00 PM",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt000w",
+          "name": "Chevron",
+          "x": 353,
+          "y": 434,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000x",
+          "name": "Separator",
+          "x": 20,
+          "y": 470,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt000y",
+          "name": "Social protection",
+          "x": 20,
+          "y": 481,
+          "content": "Social protection",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt000z",
+          "name": "Instagram selected",
+          "x": 20,
+          "y": 505,
+          "content": "Instagram selected",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt0010",
+          "name": "Chevron",
+          "x": 353,
+          "y": 494,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0011",
+          "name": "Separator",
+          "x": 20,
+          "y": 530,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt0012",
+          "name": "Study spaces",
+          "x": 20,
+          "y": 578,
+          "content": "Study spaces",
+          "fontSize": 22,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "frame",
+          "id": "rt001i",
+          "name": "Chemistry workspace button",
+          "x": 20,
+          "y": 620,
+          "width": 110,
+          "height": 118,
+          "fill": "#FAEFDD",
+          "cornerRadius": 14,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt0019",
+              "name": "Back ring",
+              "x": 0,
+              "y": 0,
+              "width": 110,
+              "height": 76,
+              "viewBox": [
+                0,
+                0,
+                110,
+                76
+              ],
+              "geometry": "M5 55C7 42 54 15 91 13C112 11 115 18 105 26C100 30 95 35 85 40L75 42C89 35 103 25 104 21C104 17 86 18 68 25C38 36 14 49 13 54Z",
+              "fill": "#B3A18D",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt001a",
+              "name": "Back ring",
+              "x": 0,
+              "y": 0,
+              "width": 110,
+              "height": 76,
+              "viewBox": [
+                0,
+                0,
+                110,
+                76
+              ],
+              "geometry": "M4 55C5 42 54 14 92 12C112 10 116 18 106 26L105 24C112 17 107 12 93 14C53 17 9 43 7 54Z",
+              "fill": "#FFF8DE",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "frame",
+              "id": "rt0018",
+              "name": "Saturn disk",
+              "x": 26,
+              "y": 10,
+              "width": 59,
+              "height": 55,
+              "fill": "#D7BE8E",
+              "cornerRadius": 28,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "rt0013",
+                  "name": "Sunlit atmosphere",
+                  "x": 0,
+                  "y": 0,
+                  "width": 59,
+                  "height": 55,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "radial",
+                    "enabled": true,
+                    "center": {
+                      "x": 0.32,
+                      "y": 0.25
+                    },
+                    "size": {
+                      "width": 1.65,
+                      "height": 1.65
+                    },
+                    "rotation": 0,
+                    "colors": [
+                      {
+                        "position": 0,
+                        "color": "#FFFAE3"
+                      },
+                      {
+                        "position": 0.53,
+                        "color": "#E6D2A6"
+                      },
+                      {
+                        "position": 1,
+                        "color": "#AD8D65"
+                      }
+                    ]
+                  },
+                  "cornerRadius": 0
+                },
+                {
+                  "type": "path",
+                  "id": "rt0014",
+                  "name": "Faint atmospheric bands",
+                  "x": 0,
+                  "y": 0,
+                  "width": 59,
+                  "height": 55,
+                  "viewBox": [
+                    0,
+                    0,
+                    59,
+                    55
+                  ],
+                  "geometry": "M0 18C17 22 41 18 60 14V17C38 24 14 27 0 22Z",
+                  "fill": "#EEE0C4",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0015",
+                  "name": "Faint atmospheric bands",
+                  "x": 0,
+                  "y": 0,
+                  "width": 59,
+                  "height": 55,
+                  "viewBox": [
+                    0,
+                    0,
+                    59,
+                    55
+                  ],
+                  "geometry": "M0 27C18 30 41 26 60 20V25C40 31 19 35 0 31Z",
+                  "fill": "#CBB18D",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0016",
+                  "name": "Faint atmospheric bands",
+                  "x": 0,
+                  "y": 0,
+                  "width": 59,
+                  "height": 55,
+                  "viewBox": [
+                    0,
+                    0,
+                    59,
+                    55
+                  ],
+                  "geometry": "M0 32C18 37 42 32 60 26V30C42 37 21 42 0 38Z",
+                  "fill": "#F2DBAE",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0017",
+                  "name": "Faint atmospheric bands",
+                  "x": 0,
+                  "y": 0,
+                  "width": 59,
+                  "height": 55,
+                  "viewBox": [
+                    0,
+                    0,
+                    59,
+                    55
+                  ],
+                  "geometry": "M0 44C18 45 42 42 60 34V40C43 47 21 51 0 48Z",
+                  "fill": "#C7A37B",
+                  "fillRule": "nonzero"
+                }
+              ]
+            },
+            {
+              "type": "path",
+              "id": "rt001b",
+              "name": "Front ring",
+              "x": 0,
+              "y": 0,
+              "width": 110,
+              "height": 76,
+              "viewBox": [
+                0,
+                0,
+                110,
+                76
+              ],
+              "geometry": "M5 52C0 66 22 68 53 57C78 48 95 37 107 25L103 24C88 36 73 46 51 53C28 61 14 62 12 54Z",
+              "fill": "#9D8265",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt001c",
+              "name": "Front ring",
+              "x": 0,
+              "y": 0,
+              "width": 110,
+              "height": 76,
+              "viewBox": [
+                0,
+                0,
+                110,
+                76
+              ],
+              "geometry": "M3 50C-3 65 19 70 55 58C82 49 100 36 109 24L107 24C95 36 79 45 54 54C25 64 7 64 9 52Z",
+              "fill": "#F8E8C9",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt001d",
+              "name": "Front ring",
+              "x": 0,
+              "y": 0,
+              "width": 110,
+              "height": 76,
+              "viewBox": [
+                0,
+                0,
+                110,
+                76
+              ],
+              "geometry": "M2 57C3 70 26 70 58 59C83 50 99 39 109 27L107 28C93 41 79 49 57 57C25 68 6 67 5 56Z",
+              "fill": "#BCA47F",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt001e",
+              "name": "Front ring",
+              "x": 0,
+              "y": 0,
+              "width": 110,
+              "height": 76,
+              "viewBox": [
+                0,
+                0,
+                110,
+                76
+              ],
+              "geometry": "M1 59C3 73 28 72 59 61C82 54 101 41 111 27L110 26C98 40 80 52 59 59C26 70 5 70 3 59Z",
+              "fill": "#FFF4DA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "text",
+              "id": "rt001f",
+              "name": "Chemistry",
+              "x": 9,
+              "y": 74,
+              "content": "Chemistry",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#392D27"
+            },
+            {
+              "type": "text",
+              "id": "rt001g",
+              "name": "25 min",
+              "x": 9,
+              "y": 95,
+              "content": "25 min",
+              "fontSize": 13,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#392D27"
+            },
+            {
+              "type": "path",
+              "id": "rt001h",
+              "name": "Chevron",
+              "x": 91,
+              "y": 96,
+              "width": 9,
+              "height": 14,
+              "viewBox": [
+                0,
+                0,
+                9,
+                14
+              ],
+              "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+              "fill": "#392D27",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rt0020",
+          "name": "History workspace button",
+          "x": 140,
+          "y": 620,
+          "width": 110,
+          "height": 118,
+          "fill": "#FAE6DD",
+          "cornerRadius": 14,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "rt001w",
+              "name": "Mars disk",
+              "x": 23,
+              "y": 4,
+              "width": 64,
+              "height": 64,
+              "fill": "#BD552E",
+              "cornerRadius": 32,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "rt001j",
+                  "name": "Oxidized surface",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "radial",
+                    "enabled": true,
+                    "center": {
+                      "x": 0.32,
+                      "y": 0.25
+                    },
+                    "size": {
+                      "width": 1.65,
+                      "height": 1.65
+                    },
+                    "rotation": 0,
+                    "colors": [
+                      {
+                        "position": 0,
+                        "color": "#F4AC6D"
+                      },
+                      {
+                        "position": 0.57,
+                        "color": "#D47342"
+                      },
+                      {
+                        "position": 1,
+                        "color": "#883F36"
+                      }
+                    ]
+                  },
+                  "cornerRadius": 0
+                },
+                {
+                  "type": "path",
+                  "id": "rt001k",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-4 11L11 14L20 10L27 16L38 15L53 23L67 21V30L52 30L41 23L30 24L18 18L9 23L-4 18Z",
+                  "fill": "#E28651",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001l",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-2 48L9 43L18 46L28 36L40 38L52 28L65 27V34L53 35L42 44L31 44L20 52L8 50L-2 56Z",
+                  "fill": "#EF9D62",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001m",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 44L10 39L18 41L27 33L39 33L45 29L52 25L67 23L67 28L53 30L46 34L40 39L29 39L18 48L10 46L-3 51Z",
+                  "fill": "#74312F",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001n",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M5 42L12 40L18 41L27 33L39 33L46 29L53 25L67 23L67 25L53 27L47 30L40 35L28 35L19 44L13 42L5 45Z",
+                  "fill": "#F8B77D",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001o",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 54L11 54L19 58L31 51L43 54L56 43L65 41V67H-3Z",
+                  "fill": "#B25540",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001p",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M34 47L42 47L53 40L64 37V39L55 43L43 49L35 50Z",
+                  "fill": "#DA895D",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001q",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M20 8C26 6 28 8 27 11C24 13 19 13 17 11Z",
+                  "fill": "#FFE5AF",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt001r",
+                  "name": "Canyon and dust",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M8 17C13 14 16 17 14 20C10 23 6 20 8 17Z",
+                  "fill": "#B75D3D",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "rt001s",
+                  "name": "Impact crater rim",
+                  "x": 37,
+                  "y": 11,
+                  "width": 9,
+                  "height": 5,
+                  "fill": "#B65536"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "rt001t",
+                  "name": "Impact crater floor",
+                  "x": 39,
+                  "y": 12,
+                  "width": 6,
+                  "height": 3,
+                  "fill": "#DF8C55"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "rt001u",
+                  "name": "Impact crater rim",
+                  "x": 17,
+                  "y": 24,
+                  "width": 8,
+                  "height": 5,
+                  "fill": "#A94E38"
+                },
+                {
+                  "type": "ellipse",
+                  "id": "rt001v",
+                  "name": "Impact crater floor",
+                  "x": 19,
+                  "y": 25,
+                  "width": 5,
+                  "height": 3,
+                  "fill": "#E2925A"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "rt001x",
+              "name": "History",
+              "x": 9,
+              "y": 74,
+              "content": "History",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#4A2624"
+            },
+            {
+              "type": "text",
+              "id": "rt001y",
+              "name": "35 min",
+              "x": 9,
+              "y": 95,
+              "content": "35 min",
+              "fontSize": 13,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#4A2624"
+            },
+            {
+              "type": "path",
+              "id": "rt001z",
+              "name": "Chevron",
+              "x": 91,
+              "y": 96,
+              "width": 9,
+              "height": 14,
+              "viewBox": [
+                0,
+                0,
+                9,
+                14
+              ],
+              "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+              "fill": "#4A2624",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rt002d",
+          "name": "Calculus workspace button",
+          "x": 260,
+          "y": 620,
+          "width": 110,
+          "height": 118,
+          "fill": "#E5EEF9",
+          "cornerRadius": 14,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "rt0029",
+              "name": "Neptune disk",
+              "x": 23,
+              "y": 4,
+              "width": 64,
+              "height": 64,
+              "fill": "#24467E",
+              "cornerRadius": 32,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "rt0021",
+                  "name": "Blue atmosphere",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "radial",
+                    "enabled": true,
+                    "center": {
+                      "x": 0.32,
+                      "y": 0.25
+                    },
+                    "size": {
+                      "width": 1.65,
+                      "height": 1.65
+                    },
+                    "rotation": 0,
+                    "colors": [
+                      {
+                        "position": 0,
+                        "color": "#679AC7"
+                      },
+                      {
+                        "position": 0.41,
+                        "color": "#3E73A9"
+                      },
+                      {
+                        "position": 1,
+                        "color": "#122D62"
+                      }
+                    ]
+                  },
+                  "cornerRadius": 0
+                },
+                {
+                  "type": "path",
+                  "id": "rt0022",
+                  "name": "Atmospheric band",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 17C12 23 18 20 35 18S56 14 67 18V21C52 17 51 20 34 22S12 26-3 21Z",
+                  "fill": "#72ABD0",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0023",
+                  "name": "Atmospheric band",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 26C13 31 26 26 41 23S61 23 67 24V29C56 27 51 28 37 31S15 36-3 31Z",
+                  "fill": "#9FC9E0",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0024",
+                  "name": "Atmospheric band",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 36C12 39 24 34 42 32S57 31 67 34V38C58 37 55 34 39 38S12 44-3 40Z",
+                  "fill": "#2E518B",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0025",
+                  "name": "Atmospheric band",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 45C17 48 23 44 38 42S53 38 67 42V46C55 43 49 45 37 48S14 53-3 49Z",
+                  "fill": "#629DC9",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0026",
+                  "name": "Atmospheric band",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M-3 53C12 57 29 51 43 50S59 47 67 49V52C52 53 53 51 40 55S9 60-3 58Z",
+                  "fill": "#4579AA",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0027",
+                  "name": "Dark storm and cloud wake",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M26 38C28 32 44 30 47 35C50 42 30 45 26 40C24 39 25 38 26 38Z",
+                  "fill": "#173363",
+                  "fillRule": "nonzero"
+                },
+                {
+                  "type": "path",
+                  "id": "rt0028",
+                  "name": "High cloud beside storm",
+                  "x": 0,
+                  "y": 0,
+                  "width": 64,
+                  "height": 64,
+                  "viewBox": [
+                    0,
+                    0,
+                    64,
+                    64
+                  ],
+                  "geometry": "M26 40C31 44 41 41 47 38C44 42 32 46 25 42Z",
+                  "fill": "#B6E4EA",
+                  "fillRule": "nonzero"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "rt002a",
+              "name": "Calculus",
+              "x": 9,
+              "y": 74,
+              "content": "Calculus",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#202D4C"
+            },
+            {
+              "type": "text",
+              "id": "rt002b",
+              "name": "20 min",
+              "x": 9,
+              "y": 95,
+              "content": "20 min",
+              "fontSize": 13,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#202D4C"
+            },
+            {
+              "type": "path",
+              "id": "rt002c",
+              "name": "Chevron",
+              "x": 91,
+              "y": 96,
+              "width": 9,
+              "height": 14,
+              "viewBox": [
+                0,
+                0,
+                9,
+                14
+              ],
+              "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+              "fill": "#202D4C",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002e",
+          "name": "Tab bar",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 87,
+          "fill": "#FFFFFF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002f",
+          "name": "Tab bar separator",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 1,
+          "fill": "#E9E9EC",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002g",
+          "name": "Selected Study tab",
+          "x": 62,
+          "y": 766,
+          "width": 70,
+          "height": 30,
+          "fill": "#EFE9FF",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt002h",
+          "name": "Study tab icon",
+          "x": 87,
+          "y": 771,
+          "width": 20,
+          "height": 19,
+          "geometry": "M0 1Q6 .5 10 4Q14 .5 20 1V15Q14 14.5 10 18Q6 14.5 0 15ZM1.5 2.6V13.4Q6 13.3 9.2 15.5V5.4Q6 2.7 1.5 2.6ZM10.8 5.4V15.5Q14 13.3 18.5 13.4V2.6Q14 2.7 10.8 5.4Z",
+          "viewBox": [
+            0,
+            0,
+            20,
+            19
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt002i",
+          "name": "Study tab label",
+          "x": 80,
+          "y": 796,
+          "content": "Study",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#4823A1"
+        },
+        {
+          "type": "path",
+          "id": "rt002j",
+          "name": "Devices tab icon",
+          "x": 280,
+          "y": 771,
+          "width": 25,
+          "height": 19,
+          "geometry": "M0 0H18V3H16.5V1.5H1.5V11.6H14V13.1H9.75V16H13.5V17.5H4.5V16H8.25V13.1H0ZM16 4H25V18H16ZM17.5 5.5V16.5H23.5V5.5Z",
+          "viewBox": [
+            0,
+            0,
+            25,
+            19
+          ],
+          "fill": "#63646B",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt002k",
+          "name": "Devices tab label",
+          "x": 270,
+          "y": 796,
+          "content": "Devices",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#63646B"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002l",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt006y",
+      "name": "Reminder settings",
+      "x": 430,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt002m",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "6:55",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002n",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt002o",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt002p",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002q",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002r",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002s",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002t",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt002u",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt002v",
+          "name": "Study",
+          "x": 40,
+          "y": 65,
+          "content": "Study",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt002w",
+          "name": "Reminders",
+          "x": 20,
+          "y": 107,
+          "content": "Reminders",
+          "fontSize": 34,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt002x",
+          "name": "Tonight’s routine",
+          "x": 20,
+          "y": 154,
+          "content": "Tonight’s routine",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt002y",
+          "name": "Planned start",
+          "x": 20,
+          "y": 209,
+          "content": "Planned start",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt002z",
+          "name": "7:00 PM",
+          "x": 298,
+          "y": 209,
+          "content": "7:00 PM",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0030",
+          "name": "Separator",
+          "x": 20,
+          "y": 262,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt0031",
+          "name": "At planned start",
+          "x": 20,
+          "y": 289,
+          "content": "At planned start",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0032",
+          "name": "7:00 PM",
+          "x": 20,
+          "y": 317,
+          "content": "7:00 PM",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0033",
+          "name": "At planned start switch",
+          "x": 319,
+          "y": 296,
+          "width": 51,
+          "height": 29,
+          "fill": "#5024A3",
+          "cornerRadius": 15
+        },
+        {
+          "type": "ellipse",
+          "id": "rt0034",
+          "name": "At planned start thumb",
+          "x": 343,
+          "y": 299,
+          "width": 23,
+          "height": 23,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0035",
+          "name": "Separator",
+          "x": 20,
+          "y": 347,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt0036",
+          "name": "5 minutes before",
+          "x": 20,
+          "y": 371,
+          "content": "5 minutes before",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0037",
+          "name": "6:55 PM",
+          "x": 20,
+          "y": 399,
+          "content": "6:55 PM",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0038",
+          "name": "5 minutes before switch",
+          "x": 319,
+          "y": 378,
+          "width": 51,
+          "height": 29,
+          "fill": "#5024A3",
+          "cornerRadius": 15
+        },
+        {
+          "type": "ellipse",
+          "id": "rt0039",
+          "name": "5 minutes before thumb",
+          "x": 343,
+          "y": 381,
+          "width": 23,
+          "height": 23,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003a",
+          "name": "Separator",
+          "x": 20,
+          "y": 429,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt003b",
+          "name": "Reminders let you know it’s time to study.",
+          "x": 20,
+          "y": 453,
+          "content": "Reminders let you know it’s time to study.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt003c",
+          "name": "Open Lunlo to choose when to start.",
+          "x": 20,
+          "y": 475,
+          "content": "Open Lunlo to choose when to start.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt003d",
+          "name": "Notification preview",
+          "x": 20,
+          "y": 537,
+          "content": "Notification preview",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "frame",
+          "id": "rt003i",
+          "name": "Example reminder",
+          "x": 20,
+          "y": 570,
+          "width": 350,
+          "height": 104,
+          "fill": "#F4EFFA",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt003e",
+              "name": "Lunlo",
+              "x": 14,
+              "y": 12,
+              "content": "Lunlo",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#5024A3"
+            },
+            {
+              "type": "text",
+              "id": "rt003f",
+              "name": "6:55 PM",
+              "x": 270,
+              "y": 12,
+              "content": "6:55 PM",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt003g",
+              "name": "Tonight’s routine",
+              "x": 14,
+              "y": 36,
+              "content": "Tonight’s routine",
+              "fontSize": 18,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt003h",
+              "name": "Your planned start is in 5 minutes.",
+              "x": 14,
+              "y": 67,
+              "content": "Your planned start is in 5 minutes.",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003j",
+          "name": "Done surface",
+          "x": 20,
+          "y": 743,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt003k",
+          "name": "Done",
+          "x": 36,
+          "y": 759,
+          "content": "Done",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003l",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt006z",
+      "name": "Social protection settings",
+      "x": 860,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt003m",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "6:55",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003n",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt003o",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt003p",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003q",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003r",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003s",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003t",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt003u",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt003v",
+          "name": "Study",
+          "x": 40,
+          "y": 65,
+          "content": "Study",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt003w",
+          "name": "Social protection",
+          "x": 20,
+          "y": 107,
+          "content": "Social protection",
+          "fontSize": 34,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt003x",
+          "name": "Choose what to pause during focus.",
+          "x": 20,
+          "y": 154,
+          "content": "Choose what to pause during focus.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt003y",
+          "name": "On this phone",
+          "x": 20,
+          "y": 209,
+          "content": "On this phone",
+          "fontSize": 21,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt003z",
+          "name": "Selected apps pause after phone confirmation.",
+          "x": 20,
+          "y": 242,
+          "content": "Selected apps pause after phone confirmation.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt0040",
+          "name": "Instagram",
+          "x": 20,
+          "y": 280,
+          "content": "Instagram",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0041",
+          "name": "Pauses the whole app",
+          "x": 20,
+          "y": 305,
+          "content": "Pauses the whole app",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0042",
+          "name": "Instagram checkbox border",
+          "x": 332,
+          "y": 286,
+          "width": 25,
+          "height": 25,
+          "fill": "#5024A3",
+          "cornerRadius": 7
+        },
+        {
+          "type": "path",
+          "id": "rt0043",
+          "name": "Check",
+          "x": 337,
+          "y": 293,
+          "width": 15,
+          "height": 12,
+          "viewBox": [
+            0,
+            0,
+            15,
+            12
+          ],
+          "geometry": "M0 6L2 4L5 7L13 0L15 2L5 12Z",
+          "fill": "#FFFFFF",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0044",
+          "name": "Separator",
+          "x": 20,
+          "y": 333,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt0045",
+          "name": "TikTok",
+          "x": 20,
+          "y": 348,
+          "content": "TikTok",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0046",
+          "name": "Pauses the whole app",
+          "x": 20,
+          "y": 373,
+          "content": "Pauses the whole app",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0047",
+          "name": "TikTok checkbox border",
+          "x": 332,
+          "y": 354,
+          "width": 25,
+          "height": 25,
+          "fill": "#BBB2C8",
+          "cornerRadius": 7
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0048",
+          "name": "TikTok checkbox inside",
+          "x": 334,
+          "y": 356,
+          "width": 21,
+          "height": 21,
+          "fill": "#FFFFFF",
+          "cornerRadius": 5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0049",
+          "name": "Separator",
+          "x": 20,
+          "y": 401,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt004a",
+          "name": "On your PC",
+          "x": 20,
+          "y": 444,
+          "content": "On your PC",
+          "fontSize": 21,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt004b",
+          "name": "Reels-only filter",
+          "x": 20,
+          "y": 482,
+          "content": "Reels-only filter",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004c",
+          "name": "Reels-only filter switch",
+          "x": 319,
+          "y": 481,
+          "width": 51,
+          "height": 29,
+          "fill": "#D4CEDD",
+          "cornerRadius": 15
+        },
+        {
+          "type": "ellipse",
+          "id": "rt004d",
+          "name": "Reels-only filter thumb",
+          "x": 322,
+          "y": 484,
+          "width": 23,
+          "height": 23,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "id": "rt004e",
+          "name": "Filters Instagram Reels in the supported",
+          "x": 20,
+          "y": 516,
+          "content": "Filters Instagram Reels in the supported",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt004f",
+          "name": "browser profile with Lunlo enabled.",
+          "x": 20,
+          "y": 539,
+          "content": "browser profile with Lunlo enabled.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt004g",
+          "name": "Other browsers and phone apps are outside",
+          "x": 20,
+          "y": 586,
+          "content": "Other browsers and phone apps are outside",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt004h",
+          "name": "this filter’s scope.",
+          "x": 20,
+          "y": 607,
+          "content": "this filter’s scope.",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004i",
+          "name": "Done surface",
+          "x": 20,
+          "y": 743,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt004j",
+          "name": "Done",
+          "x": 36,
+          "y": 759,
+          "content": "Done",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004k",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt0070",
+      "name": "Phone Ready · first block started",
+      "x": 0,
+      "y": 930,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt004l",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004m",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt004n",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt004o",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004p",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004q",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004r",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004s",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt004t",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt004u",
+          "name": "Session",
+          "x": 40,
+          "y": 65,
+          "content": "Session",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt004v",
+          "name": "Confirm phone protection",
+          "x": 20,
+          "y": 107,
+          "content": "Confirm phone protection",
+          "fontSize": 30,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt004w",
+          "name": "Routine started with Ready on this phone",
+          "x": 20,
+          "y": 154,
+          "content": "Routine started with Ready on this phone",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt0050",
+          "name": "Windows PC status",
+          "x": 20,
+          "y": 211,
+          "width": 350,
+          "height": 100,
+          "fill": "#F5F1FA",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt004x",
+              "name": "Windows PC",
+              "x": 15,
+              "y": 12,
+              "content": "Windows PC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt004y",
+              "name": "Chemistry started",
+              "x": 15,
+              "y": 34,
+              "content": "Chemistry started",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt004z",
+              "name": "First block · 25 minutes",
+              "x": 15,
+              "y": 65,
+              "content": "First block · 25 minutes",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rt0054",
+          "name": "This phone status",
+          "x": 20,
+          "y": 323,
+          "width": 350,
+          "height": 100,
+          "fill": "#FFF3E0",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt0051",
+              "name": "This phone",
+              "x": 15,
+              "y": 12,
+              "content": "This phone",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt0052",
+              "name": "Confirmation pending",
+              "x": 15,
+              "y": 34,
+              "content": "Confirmation pending",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt0053",
+              "name": "Phone protection is off.",
+              "x": 15,
+              "y": 65,
+              "content": "Phone protection is off.",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt0055",
+          "name": "Pause your selected apps during focus?",
+          "x": 20,
+          "y": 460,
+          "content": "Pause your selected apps during focus?",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0056",
+          "name": "Instagram will pause as a whole app.",
+          "x": 20,
+          "y": 490,
+          "content": "Instagram will pause as a whole app.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0057",
+          "name": "Confirm phone protection surface",
+          "x": 20,
+          "y": 686,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt0058",
+          "name": "Confirm phone protection",
+          "x": 36,
+          "y": 702,
+          "content": "Confirm phone protection",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0059",
+          "name": "Continue without protection border",
+          "x": 20,
+          "y": 746,
+          "width": 350,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005a",
+          "name": "Continue without protection surface",
+          "x": 21,
+          "y": 747,
+          "width": 348,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt005b",
+          "name": "Continue without protection",
+          "x": 33,
+          "y": 760,
+          "content": "Continue without protection",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005c",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt0071",
+      "name": "PC Ready · phone pending",
+      "x": 430,
+      "y": 930,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt005d",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005e",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt005f",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt005g",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005h",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005i",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005j",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005k",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt005l",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt005m",
+          "name": "Session",
+          "x": 40,
+          "y": 65,
+          "content": "Session",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt005n",
+          "name": "Confirm phone protection",
+          "x": 20,
+          "y": 107,
+          "content": "Confirm phone protection",
+          "fontSize": 30,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt005o",
+          "name": "Routine started with Ready on your PC",
+          "x": 20,
+          "y": 154,
+          "content": "Routine started with Ready on your PC",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt005s",
+          "name": "Windows PC status",
+          "x": 20,
+          "y": 211,
+          "width": 350,
+          "height": 100,
+          "fill": "#F5F1FA",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt005p",
+              "name": "Windows PC",
+              "x": 15,
+              "y": 12,
+              "content": "Windows PC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt005q",
+              "name": "Chemistry started",
+              "x": 15,
+              "y": 34,
+              "content": "Chemistry started",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt005r",
+              "name": "First block · 25 minutes",
+              "x": 15,
+              "y": 65,
+              "content": "First block · 25 minutes",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rt005w",
+          "name": "This phone status",
+          "x": 20,
+          "y": 323,
+          "width": 350,
+          "height": 100,
+          "fill": "#FFF3E0",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt005t",
+              "name": "This phone",
+              "x": 15,
+              "y": 12,
+              "content": "This phone",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt005u",
+              "name": "Confirmation pending",
+              "x": 15,
+              "y": 34,
+              "content": "Confirmation pending",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt005v",
+              "name": "Phone protection is off.",
+              "x": 15,
+              "y": 65,
+              "content": "Phone protection is off.",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt005x",
+          "name": "Pause your selected apps during focus?",
+          "x": 20,
+          "y": 460,
+          "content": "Pause your selected apps during focus?",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt005y",
+          "name": "Instagram will pause as a whole app.",
+          "x": 20,
+          "y": 490,
+          "content": "Instagram will pause as a whole app.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005z",
+          "name": "Confirm phone protection surface",
+          "x": 20,
+          "y": 686,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt0060",
+          "name": "Confirm phone protection",
+          "x": 36,
+          "y": 702,
+          "content": "Confirm phone protection",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0061",
+          "name": "Continue without protection border",
+          "x": 20,
+          "y": 746,
+          "width": 350,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0062",
+          "name": "Continue without protection surface",
+          "x": 21,
+          "y": 747,
+          "width": 348,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt0063",
+          "name": "Continue without protection",
+          "x": 33,
+          "y": 760,
+          "content": "Continue without protection",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0064",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt0072",
+      "name": "Focus · protection confirmed",
+      "x": 860,
+      "y": 930,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt0065",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0066",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt0067",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt0068",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0069",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006a",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006b",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006c",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt006d",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt006e",
+          "name": "Study",
+          "x": 40,
+          "y": 65,
+          "content": "Study",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt006f",
+          "name": "Focus in progress",
+          "x": 20,
+          "y": 107,
+          "content": "Focus in progress",
+          "fontSize": 34,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt006g",
+          "name": "Chemistry · Review chapter six",
+          "x": 20,
+          "y": 154,
+          "content": "Chemistry · Review chapter six",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt006k",
+          "name": "Windows PC status",
+          "x": 20,
+          "y": 216,
+          "width": 350,
+          "height": 100,
+          "fill": "#F5F1FA",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt006h",
+              "name": "Windows PC",
+              "x": 15,
+              "y": 12,
+              "content": "Windows PC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt006i",
+              "name": "Chemistry in progress",
+              "x": 15,
+              "y": 34,
+              "content": "Chemistry in progress",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt006j",
+              "name": "Started the first block · 25 minutes",
+              "x": 15,
+              "y": 65,
+              "content": "Started the first block · 25 minutes",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rt006o",
+          "name": "This phone status",
+          "x": 20,
+          "y": 328,
+          "width": 350,
+          "height": 100,
+          "fill": "#EAF6EE",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt006l",
+              "name": "This phone",
+              "x": 15,
+              "y": 12,
+              "content": "This phone",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt006m",
+              "name": "Protection confirmed",
+              "x": 15,
+              "y": 34,
+              "content": "Protection confirmed",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt006n",
+              "name": "Instagram is paused.",
+              "x": 15,
+              "y": 65,
+              "content": "Instagram is paused.",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rt006s",
+          "name": "Supported browser profile status",
+          "x": 20,
+          "y": 440,
+          "width": 350,
+          "height": 100,
+          "fill": "#F5F1FA",
+          "cornerRadius": 15,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "rt006p",
+              "name": "Supported browser profile",
+              "x": 15,
+              "y": 12,
+              "content": "Supported browser profile",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            },
+            {
+              "type": "text",
+              "id": "rt006q",
+              "name": "Reels filter off",
+              "x": 15,
+              "y": 34,
+              "content": "Reels filter off",
+              "fontSize": 19,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#17151D"
+            },
+            {
+              "type": "text",
+              "id": "rt006r",
+              "name": "No browser filter selected.",
+              "x": 15,
+              "y": 65,
+              "content": "No browser filter selected.",
+              "fontSize": 15,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#605B69"
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006t",
+          "name": "End early border",
+          "x": 20,
+          "y": 743,
+          "width": 350,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006u",
+          "name": "End early surface",
+          "x": 21,
+          "y": 744,
+          "width": 348,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt006v",
+          "name": "End early",
+          "x": 33,
+          "y": 757,
+          "content": "End early",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006w",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    }
+  ]
+}
