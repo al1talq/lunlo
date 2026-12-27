@@ -381,7 +381,7 @@ export function Mobile({ link }: { link?: Link }) {
     const start = Date.now();
     const seconds = (isBreak ? data.breakMinutes : duration) * 60;
     setNow(start);
-    patch({ timer: { space, start, end: start + seconds * 1000, duration: seconds, isBreak } });
+    patch({ timer: { space: space || 'Focus', start, end: start + seconds * 1000, duration: seconds, isBreak } });
     if (sound) prepareAudio();
   }
 
@@ -425,7 +425,7 @@ export function Mobile({ link }: { link?: Link }) {
         if (sound) prepareAudio();
         void link?.client.sync({ type: 'start', id: prep.id });
       } else if (prep?.status === 'complete') startTimer(true);
-      else if (!prep) selectSpace(current);
+      else if (!prep) startTimer(false);
     } },
     { label: 'Resume note', Icon: NotebookPen, action: () => setPanel('Resume note') },
   ];
@@ -455,6 +455,7 @@ export function Mobile({ link }: { link?: Link }) {
           <h1>{active ? space : timer?.isBreak ? (timer.paused !== undefined ? 'Break paused' : 'Break timer') : timer ? timer.paused !== undefined ? 'Focus paused' : timer.space : 'Focus timer'}</h1>
           <div id={active ? "timer" : undefined} role="timer">{clock(remaining)}</div>
           <div className="mobile-stat"><TrendingUp size={14}/>{today} {today === 1 ? 'minute' : 'minutes'} studied</div>
+          {link && timer && !timer.isBreak && <p className="current-task" role="status">Phone only</p>}
           {link?.view.waiting && <p role="status">Waiting for PC…</p>}
           {prep && !timer && <div className="current-task">
             <p>{prep.task}</p>
@@ -547,7 +548,7 @@ export function Mobile({ link }: { link?: Link }) {
         patch({ notes: { ...notes, [space]: String(new FormData(e.currentTarget).get('note')).trim() } });
         close();
       }}><label>{space}<textarea name="note" rows={5} maxLength={500} defaultValue={notes[space]} placeholder="Where should you pick up next time?"/></label><button className="icy wide">Save note</button></form>}
-      {panel === 'End focus?' && link && <>
+      {panel === 'End focus?' && link && !timer && <>
         <p>End this focus session early on your PC?</p>
         <button className="icy wide" disabled={!active || link.view.disabled} onClick={() => {
           if (active) void link.client.sync({ type: 'end', id: prep.id });
