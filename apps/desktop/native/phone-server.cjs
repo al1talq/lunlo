@@ -130,7 +130,7 @@ async function startPhoneServer({ host, port, tls, phoneDir, snapshot, action })
         if (!attempts) return fail(429, 'Restart phone handoff on PC')
         if (!exact(body, ['code']) || !matches(body.code, code)) {
           attempts--
-          return fail(401, 'Invalid code')
+          return attempts ? fail(401, 'Invalid code') : fail(429, 'Restart phone handoff on PC')
         }
         const token = randomBytes(32).toString('base64url')
         authorization = 'Bearer ' + token

@@ -19,7 +19,13 @@ const messages = {
   complete: ['Focus complete', 'Finish on your PC to prepare another space.']
 }
 
-let token = sessionStorage.getItem('lunlo')
+let pairingLocked = false
+let token = null
+try {
+  token = sessionStorage.getItem('lunlo')
+} catch {
+  // Browsers with storage disabled can still pair for the current page.
+}
 let snapshot = null
 let selected = null
 let busy = false
@@ -93,9 +99,9 @@ function render() {
 function updateControls() {
   const offline = !retry.hidden
   for (const button of document.querySelectorAll('button')) {
-    button.disabled = busy || (button !== retry && (offline || !!pending))
+    button.disabled = pairingLocked || busy || (button !== retry && (offline || !!pending))
   }
-  connection.textContent = offline ? 'PC unavailable' : pending ? 'Waiting for PC'
+  connection.textContent = pairingLocked ? 'Pairing paused' : offline ? 'PC unavailable' : pending ? 'Waiting for PC'
     : snapshot ? 'Connected to PC' : 'Local preview'
 }
 
@@ -123,7 +129,7 @@ async function sync(action, code) {
     updateControls()
     return
   }
-  if (busy || (!token && !code)) return
+  if (pairingLocked || busy || (!token && !code)) return
   polling = !action && !code
   let canSubmit = false
   busy = true
@@ -132,7 +138,11 @@ async function sync(action, code) {
     if (code) {
       const result = await request('/pair', { code })
       token = result.token
-      sessionStorage.setItem('lunlo', token)
+      try {
+        sessionStorage.setItem('lunlo', token)
+      } catch {
+        byId('storageWarning').hidden = false
+      }
       pair.reset()
       pair.hidden = true
     }
@@ -165,8 +175,14 @@ async function sync(action, code) {
     if ((changed && !keepDraft) || action) render()
     else tick()
   } catch (status) {
-    if (status === 401) {
-      sessionStorage.removeItem('lunlo')
+    if (code && status === 429) {
+      pairingLocked = true
+      pair.reset()
+      byId('code').disabled = true
+      error.textContent = 'Five incorrect codes. In PC Settings, choose Disconnect, then Connect phone. Open the new address and enter the new code.'
+    } else if (status === 401) {
+      try { sessionStorage.removeItem('lunlo') } catch { /* Storage may be unavailable. */ }
+      byId('storageWarning').hidden = true
       token = snapshot = pending = null
       retry.hidden = true
       show(pair)
