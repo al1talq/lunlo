@@ -36,3 +36,15 @@ Alternatively launch the unpacked `dist\win-unpacked\Lunlo.exe` in that shell. U
 ## Checks
 
 Run `node test/phone-flow.cjs` for the Electron/API test with a mocked URL launch, and `node test/phone-browser.cjs` for a phone-sized Edge walkthrough with a temporary PC profile. Add `--capture` to the latter to refresh README images. Both use loopback. Test trusted HTTPS, sleep, reconnect and early exit on a physical iPhone before claiming device support.
+
+### Reconnect and timing checks
+
+Run `node --test test/phone-clock.test.cjs test/phone-https.test.cjs` with Node 24 and OpenSSL 3 on PATH. The HTTPS test creates a temporary certificate for 127.0.0.1, trusts it only in the test client and removes the files afterward. It skips when OpenSSL is absent. The simulated phone tests cover clock skew and input during a background refresh.
+
+On a physical phone, record the Windows build, phone OS, browser and outcome for each step.
+
+1. Connect on private Wi-Fi with a trusted certificate. Confirm the displayed IP matches the certificate. Pair, then check that a second browser cannot reuse the code.
+2. Tap **Start focus** during a slow refresh. Expect one request if the session is unchanged. If the PC changed the session, review it before trying again.
+3. Disconnect Wi-Fi during focus, sleep the phone for a minute and reconnect. Confirm the countdown catches up to the PC and no materials launch again.
+4. Confirm early exit on the phone and check the Windows acknowledgment. Repeat with the PC disconnected and verify that the phone reports lost access. End the timer on Windows.
+5. Disconnect and reconnect from Windows. Verify that the old tab cannot access the new session and a fresh code works.

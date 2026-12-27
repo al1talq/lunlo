@@ -23,6 +23,8 @@ let token = sessionStorage.getItem('lunlo')
 let snapshot = null
 let selected = null
 let busy = false
+let polling = false
+let queuedAction = null
 let pending = null
 // Anchor the countdown to the PC clock, then advance with elapsed browser time.
 let pcOffset = null
@@ -115,7 +117,15 @@ async function request(path, body) {
 
 // Serialize refreshes with writes. A lost response can mean the PC already acted.
 async function sync(action, code) {
+  // A tap during a background read must not disappear or repeat a write.
+  if (polling && action && !queuedAction) {
+    queuedAction = action
+    updateControls()
+    return
+  }
   if (busy || (!token && !code)) return
+  polling = !action && !code
+  let canSubmit = false
   busy = true
   if (action || code) updateControls()
   try {
@@ -129,6 +139,7 @@ async function sync(action, code) {
     const next = action ? await request('/action', { version: 1, ...action }) : await request('/state')
     if (next.version !== 1) throw Error()
     const changed = JSON.stringify(snapshot) !== JSON.stringify(next)
+    canSubmit = !changed
     const recovered = !retry.hidden
     retry.hidden = true
     if (changed || recovered || action) error.textContent = ''
@@ -161,9 +172,17 @@ async function sync(action, code) {
         : 'Couldn’t connect. Check the address and code on your PC.'
     }
   } finally {
-    busy = false
-    updateControls()
+    polling = busy = false
   }
+  const queued = queuedAction
+  queuedAction = null
+  if (queued && canSubmit && token && retry.hidden) {
+    return sync(queued)
+  }
+  if (queued && token && retry.hidden) {
+    error.textContent = 'The session changed. Review it before trying again.'
+  }
+  updateControls()
 }
 
 pair.onsubmit = event => {
