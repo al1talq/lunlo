@@ -1,0 +1,6923 @@
+{
+  "version": "2.22",
+  "children": [
+    {
+      "type": "frame",
+      "id": "rt00nd",
+      "name": "Home · draft",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt0001",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0002",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt0003",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt0004",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0005",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0006",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0007",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0008",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0009",
+          "name": "Lunlo mark surface",
+          "x": 20,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "fill": "#F1F1F3",
+          "cornerRadius": 8
+        },
+        {
+          "type": "path",
+          "id": "rt000a",
+          "name": "Lunlo crescent",
+          "x": 28,
+          "y": 69,
+          "width": 17,
+          "height": 18,
+          "geometry": "M12.8 0.5A8.5 8.5 0 1 0 17 12.7A7.3 7.3 0 0 1 12.8 0.5Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            18
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt000b",
+          "name": "Lunlo wordmark",
+          "x": 62,
+          "y": 64,
+          "content": "Lunlo",
+          "fontSize": 21,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#171719"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt000c",
+          "name": "PC status surface",
+          "x": 263,
+          "y": 62,
+          "width": 107,
+          "height": 34,
+          "fill": "#F6F5F8",
+          "cornerRadius": 17
+        },
+        {
+          "type": "ellipse",
+          "id": "rt000d",
+          "name": "PC connection indicator",
+          "x": 276,
+          "y": 76,
+          "width": 6,
+          "height": 6,
+          "fill": "#237746"
+        },
+        {
+          "type": "text",
+          "id": "rt000e",
+          "name": "PC online",
+          "x": 289,
+          "y": 70,
+          "content": "PC online",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt000f",
+          "name": "Your study space, ready.",
+          "x": 20,
+          "y": 122,
+          "content": "Your study space, ready.",
+          "fontSize": 19,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt0019",
+          "name": "Tonight’s routine card",
+          "x": 20,
+          "y": 164,
+          "width": 350,
+          "height": 320,
+          "fill": "#291942",
+          "cornerRadius": 18,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "rt000g",
+              "name": "Routine card artwork",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 320,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 125,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#20153B"
+                  },
+                  {
+                    "position": 0.62,
+                    "color": "#41235F"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#633581"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "path",
+              "id": "rt000h",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 222 C132 226 248 130 359 8 L359 9 C248 131 132 227 -8 223Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFE8CA78",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000i",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 225 C132 229 248 133 359 11 L359 13 C248 135 132 231 -8 227Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FCD9ADAF",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000j",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 230 C132 234 248 138 359 16 L359 23 C248 145 132 241 -8 237Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FABCADA8",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000k",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 239 C132 243 248 147 359 25 L359 27 C248 149 132 245 -8 241Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFD4B7D6",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000l",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 245 C132 249 248 153 359 31 L359 44 C248 166 132 262 -8 258Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#CA8FDCBD",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000m",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 260 C132 264 248 168 359 46 L359 49 C248 171 132 267 -8 263Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#52246ABE",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000n",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 267 C132 271 248 175 359 53 L359 62 C248 184 132 280 -8 276Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F6A9B5C8",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000o",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 278 C132 282 248 186 359 64 L359 66 C248 188 132 284 -8 280Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFDCB1F0",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000p",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 283 C132 287 248 191 359 69 L359 82 C248 204 132 300 -8 296Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#EA9D97B1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000q",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 298 C132 302 248 206 359 84 L359 87 C248 209 132 305 -8 301Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#6F3B8BBA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000r",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 305 C132 309 248 213 359 91 L359 98 C248 220 132 316 -8 312Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F7B6BC9C",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000s",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 315 C132 319 248 223 359 101 L359 103 C248 225 132 321 -8 317Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FCE2BEBA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt000t",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 321 C132 325 248 229 359 107 L359 112 C248 234 132 330 -8 326Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F3C19B4F",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt000u",
+              "name": "Routine copy backdrop",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 320,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 90,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#26173EEB"
+                  },
+                  {
+                    "position": 0.72,
+                    "color": "#26173E38"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#26173E00"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "text",
+              "id": "rt000v",
+              "name": "Draft on this phone",
+              "x": 18,
+              "y": 17,
+              "content": "Draft on this phone",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#EEDAFF"
+            },
+            {
+              "type": "text",
+              "id": "rt000w",
+              "name": "Tonight’s routine",
+              "x": 17,
+              "y": 42,
+              "content": "Tonight’s routine",
+              "fontSize": 32,
+              "fontWeight": "300",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF7FF"
+            },
+            {
+              "type": "text",
+              "id": "rt000x",
+              "name": "3 subjects · 1 break · 1 hr 25 min",
+              "x": 18,
+              "y": 85,
+              "content": "3 subjects · 1 break · 1 hr 25 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#F0DBFF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt000y",
+              "name": "Chemistry marker",
+              "x": 18,
+              "y": 131,
+              "width": 6,
+              "height": 6,
+              "fill": "#D8AFFF"
+            },
+            {
+              "type": "text",
+              "id": "rt000z",
+              "name": "Chemistry · 25 min",
+              "x": 32,
+              "y": 124,
+              "content": "Chemistry · 25 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt0010",
+              "name": "Break marker",
+              "x": 18,
+              "y": 158,
+              "width": 6,
+              "height": 6,
+              "fill": "#DDDAEC"
+            },
+            {
+              "type": "text",
+              "id": "rt0011",
+              "name": "Break · 5 min",
+              "x": 32,
+              "y": 151,
+              "content": "Break · 5 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt0012",
+              "name": "History marker",
+              "x": 18,
+              "y": 185,
+              "width": 6,
+              "height": 6,
+              "fill": "#FFA78D"
+            },
+            {
+              "type": "text",
+              "id": "rt0013",
+              "name": "History · 35 min",
+              "x": 32,
+              "y": 178,
+              "content": "History · 35 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt0014",
+              "name": "Calculus marker",
+              "x": 18,
+              "y": 212,
+              "width": 6,
+              "height": 6,
+              "fill": "#A5E7FF"
+            },
+            {
+              "type": "text",
+              "id": "rt0015",
+              "name": "Calculus · 20 min",
+              "x": 32,
+              "y": 205,
+              "content": "Calculus · 20 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt0016",
+              "name": "Edit routine surface",
+              "x": 17,
+              "y": 250,
+              "width": 158,
+              "height": 52,
+              "fill": "#E8D5FF",
+              "cornerRadius": 13
+            },
+            {
+              "type": "text",
+              "id": "rt0017",
+              "name": "Edit routine",
+              "x": 33,
+              "y": 266,
+              "content": "Edit routine",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#351463"
+            },
+            {
+              "type": "path",
+              "id": "rt0018",
+              "name": "Arrow",
+              "x": 145,
+              "y": 268,
+              "width": 18,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                18,
+                18
+              ],
+              "geometry": "M1 8H13L8.3 3.3L9.7 1.9L17 9L9.7 16.1L8.3 14.7L13 10H1Z",
+              "fill": "#351463",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt001a",
+          "name": "Review your blocks before sending.",
+          "x": 21,
+          "y": 501,
+          "content": "Review your blocks before sending.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt001b",
+          "name": "Saved study spaces",
+          "x": 20,
+          "y": 563,
+          "content": "Saved study spaces",
+          "fontSize": 22,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "frame",
+          "id": "rt001j",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 598,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt001c",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt001d",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt001k",
+          "name": "Chemistry",
+          "x": 76,
+          "y": 608,
+          "content": "Chemistry",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt001l",
+          "name": "Separator",
+          "x": 76,
+          "y": 643,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt001t",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 645,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt001p",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt001q",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt001u",
+          "name": "History",
+          "x": 76,
+          "y": 655,
+          "content": "History",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt001v",
+          "name": "Separator",
+          "x": 76,
+          "y": 690,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt0023",
+          "name": "Neptune surface",
+          "x": 20,
+          "y": 692,
+          "width": 42,
+          "height": 42,
+          "fill": "#21447D",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt0021",
+              "name": "Wind band",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 33C15 23 17 38 32 25S44 19 47 14V32C32 35 29 42 23 46L-4 45Z",
+              "fill": "#508DEB",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0022",
+              "name": "Storm wake",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36C12 28 22 39 31 28S41 21 44 18V21C34 25 33 31 28 34C20 41 11 32-2 38Z",
+              "fill": "#ADF0FF",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt0024",
+          "name": "Calculus",
+          "x": 76,
+          "y": 702,
+          "content": "Calculus",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0025",
+          "name": "Separator",
+          "x": 76,
+          "y": 737,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0026",
+          "name": "Tab bar",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 87,
+          "fill": "#FFFFFF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0027",
+          "name": "Tab bar separator",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 1,
+          "fill": "#E9E9EC",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0028",
+          "name": "Selected Study tab",
+          "x": 62,
+          "y": 766,
+          "width": 70,
+          "height": 30,
+          "fill": "#EFE9FF",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt0029",
+          "name": "Study tab icon",
+          "x": 87,
+          "y": 771,
+          "width": 20,
+          "height": 19,
+          "geometry": "M0 1Q6 .5 10 4Q14 .5 20 1V15Q14 14.5 10 18Q6 14.5 0 15ZM1.5 2.6V13.4Q6 13.3 9.2 15.5V5.4Q6 2.7 1.5 2.6ZM10.8 5.4V15.5Q14 13.3 18.5 13.4V2.6Q14 2.7 10.8 5.4Z",
+          "viewBox": [
+            0,
+            0,
+            20,
+            19
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt002a",
+          "name": "Study tab label",
+          "x": 80,
+          "y": 796,
+          "content": "Study",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#4823A1"
+        },
+        {
+          "type": "path",
+          "id": "rt002b",
+          "name": "Devices tab icon",
+          "x": 280,
+          "y": 771,
+          "width": 25,
+          "height": 19,
+          "geometry": "M0 0H18V3H16.5V1.5H1.5V11.6H14V13.1H9.75V16H13.5V17.5H4.5V16H8.25V13.1H0ZM16 4H25V18H16ZM17.5 5.5V16.5H23.5V5.5Z",
+          "viewBox": [
+            0,
+            0,
+            25,
+            19
+          ],
+          "fill": "#63646B",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt002c",
+          "name": "Devices tab label",
+          "x": 270,
+          "y": 796,
+          "content": "Devices",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#63646B"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002d",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00ne",
+      "name": "Routine composer",
+      "x": 430,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt002e",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002f",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt002g",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt002h",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002i",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002j",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002k",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002l",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt002m",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt002n",
+          "name": "Study",
+          "x": 40,
+          "y": 65,
+          "content": "Study",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt002o",
+          "name": "Tonight’s routine",
+          "x": 20,
+          "y": 110,
+          "content": "Tonight’s routine",
+          "fontSize": 33,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt002p",
+          "name": "3 subjects · 1 break · 1 hr 25 min",
+          "x": 21,
+          "y": 155,
+          "content": "3 subjects · 1 break · 1 hr 25 min",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002q",
+          "name": "Separator",
+          "x": 20,
+          "y": 191,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt002r",
+          "name": "Show planned times",
+          "x": 20,
+          "y": 210,
+          "content": "Show planned times",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002s",
+          "name": "Planned times switch",
+          "x": 319,
+          "y": 203,
+          "width": 51,
+          "height": 29,
+          "fill": "#5024A3",
+          "cornerRadius": 15
+        },
+        {
+          "type": "ellipse",
+          "id": "rt002t",
+          "name": "Switch thumb",
+          "x": 343,
+          "y": 206,
+          "width": 23,
+          "height": 23,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "id": "rt002u",
+          "name": "Planned start",
+          "x": 20,
+          "y": 253,
+          "content": "Planned start",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002v",
+          "name": "7:00 PM border",
+          "x": 270,
+          "y": 238,
+          "width": 100,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002w",
+          "name": "7:00 PM surface",
+          "x": 271,
+          "y": 239,
+          "width": 98,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt002x",
+          "name": "7:00 PM",
+          "x": 283,
+          "y": 252,
+          "content": "7:00 PM",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt002y",
+          "name": "Blocks",
+          "x": 20,
+          "y": 309,
+          "content": "Blocks",
+          "fontSize": 22,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt002z",
+          "name": "Reorder border",
+          "x": 274,
+          "y": 292,
+          "width": 96,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0030",
+          "name": "Reorder surface",
+          "x": 275,
+          "y": 293,
+          "width": 94,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt0031",
+          "name": "Reorder",
+          "x": 287,
+          "y": 306,
+          "content": "Reorder",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "frame",
+          "id": "rt0039",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 358,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt0032",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0033",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt003a",
+          "name": "Chemistry",
+          "x": 73,
+          "y": 358,
+          "content": "Chemistry",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt003b",
+          "name": "7:00–7:25 PM",
+          "x": 73,
+          "y": 382,
+          "content": "7:00–7:25 PM",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt003c",
+          "name": "25 min",
+          "x": 275,
+          "y": 368,
+          "content": "25 min",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt003d",
+          "name": "Chevron",
+          "x": 354,
+          "y": 371,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003e",
+          "name": "Separator",
+          "x": 73,
+          "y": 410,
+          "width": 297,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt003m",
+          "name": "Break surface",
+          "x": 20,
+          "y": 420,
+          "width": 42,
+          "height": 42,
+          "fill": "#EEF0F5",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt003h",
+              "name": "Pause symbol",
+              "x": 13,
+              "y": 12,
+              "width": 16,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                16,
+                18
+              ],
+              "geometry": "M1 0H6V18H1ZM10 0H15V18H10Z",
+              "fill": "#656875",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt003n",
+          "name": "Break",
+          "x": 73,
+          "y": 420,
+          "content": "Break",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt003o",
+          "name": "7:25–7:30 PM",
+          "x": 73,
+          "y": 444,
+          "content": "7:25–7:30 PM",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt003p",
+          "name": "5 min",
+          "x": 275,
+          "y": 430,
+          "content": "5 min",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt003q",
+          "name": "Chevron",
+          "x": 354,
+          "y": 433,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt003r",
+          "name": "Separator",
+          "x": 73,
+          "y": 472,
+          "width": 297,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt003z",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 482,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt003v",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt003w",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt0040",
+          "name": "History",
+          "x": 73,
+          "y": 482,
+          "content": "History",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0041",
+          "name": "7:30–8:05 PM",
+          "x": 73,
+          "y": 506,
+          "content": "7:30–8:05 PM",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt0042",
+          "name": "35 min",
+          "x": 275,
+          "y": 492,
+          "content": "35 min",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt0043",
+          "name": "Chevron",
+          "x": 354,
+          "y": 495,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0044",
+          "name": "Separator",
+          "x": 73,
+          "y": 534,
+          "width": 297,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt004c",
+          "name": "Neptune surface",
+          "x": 20,
+          "y": 544,
+          "width": 42,
+          "height": 42,
+          "fill": "#21447D",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt004a",
+              "name": "Wind band",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 33C15 23 17 38 32 25S44 19 47 14V32C32 35 29 42 23 46L-4 45Z",
+              "fill": "#508DEB",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt004b",
+              "name": "Storm wake",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36C12 28 22 39 31 28S41 21 44 18V21C34 25 33 31 28 34C20 41 11 32-2 38Z",
+              "fill": "#ADF0FF",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt004d",
+          "name": "Calculus",
+          "x": 73,
+          "y": 544,
+          "content": "Calculus",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt004e",
+          "name": "8:05–8:25 PM",
+          "x": 73,
+          "y": 568,
+          "content": "8:05–8:25 PM",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt004f",
+          "name": "20 min",
+          "x": 275,
+          "y": 554,
+          "content": "20 min",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt004g",
+          "name": "Chevron",
+          "x": 354,
+          "y": 557,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004h",
+          "name": "Separator",
+          "x": 73,
+          "y": 596,
+          "width": 297,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004i",
+          "name": "Add block border",
+          "x": 20,
+          "y": 609,
+          "width": 350,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004j",
+          "name": "Add block surface",
+          "x": 21,
+          "y": 610,
+          "width": 348,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt004k",
+          "name": "Add block",
+          "x": 33,
+          "y": 623,
+          "content": "Add block",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "path",
+          "id": "rt004l",
+          "name": "Plus",
+          "x": 334,
+          "y": 626,
+          "width": 16,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "geometry": "M7 0H9V7H16V9H9V16H7V9H0V7H7Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt004m",
+          "name": "Times are estimates. Start on your PC.",
+          "x": 20,
+          "y": 679,
+          "content": "Times are estimates. Start on your PC.",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004n",
+          "name": "Separator",
+          "x": 0,
+          "y": 716,
+          "width": 390,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004o",
+          "name": "Send routine to PC surface",
+          "x": 20,
+          "y": 733,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt004p",
+          "name": "Send routine to PC",
+          "x": 36,
+          "y": 749,
+          "content": "Send routine to PC",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "id": "rt004q",
+          "name": "Arrow",
+          "x": 333,
+          "y": 750,
+          "width": 18,
+          "height": 18,
+          "viewBox": [
+            0,
+            0,
+            18,
+            18
+          ],
+          "geometry": "M1 8H13L8.3 3.3L9.7 1.9L17 9L9.7 16.1L8.3 14.7L13 10H1Z",
+          "fill": "#FFFFFF",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004r",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00nf",
+      "name": "New space · inline",
+      "x": 860,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt004s",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004t",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt004u",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt004v",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004w",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004x",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004y",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt004z",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt0050",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt0051",
+          "name": "Routine",
+          "x": 40,
+          "y": 65,
+          "content": "Routine",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt0052",
+          "name": "Add block",
+          "x": 20,
+          "y": 109,
+          "content": "Add block",
+          "fontSize": 33,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0053",
+          "name": "Add a reusable space to this routine.",
+          "x": 21,
+          "y": 155,
+          "content": "Add a reusable space to this routine.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0054",
+          "name": "Choose a saved space border",
+          "x": 20,
+          "y": 194,
+          "width": 350,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0055",
+          "name": "Choose a saved space surface",
+          "x": 21,
+          "y": 195,
+          "width": 348,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt0056",
+          "name": "Choose a saved space",
+          "x": 33,
+          "y": 208,
+          "content": "Choose a saved space",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "path",
+          "id": "rt0057",
+          "name": "Chevron",
+          "x": 344,
+          "y": 213,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0058",
+          "name": "Separator",
+          "x": 20,
+          "y": 266,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt0059",
+          "name": "New study space",
+          "x": 20,
+          "y": 286,
+          "content": "New study space",
+          "fontSize": 24,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt005a",
+          "name": "Name",
+          "x": 20,
+          "y": 333,
+          "content": "Name",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005b",
+          "name": "Name outline",
+          "x": 20,
+          "y": 359,
+          "width": 350,
+          "height": 54,
+          "fill": "#E5DFEC",
+          "cornerRadius": 11
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005c",
+          "name": "Name field",
+          "x": 21,
+          "y": 360,
+          "width": 348,
+          "height": 52,
+          "fill": "#FCFAFF",
+          "cornerRadius": 10
+        },
+        {
+          "type": "text",
+          "id": "rt005d",
+          "name": "Biology",
+          "x": 35,
+          "y": 375,
+          "content": "Biology",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt005e",
+          "name": "First task",
+          "x": 20,
+          "y": 426,
+          "content": "First task",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005f",
+          "name": "First task outline",
+          "x": 20,
+          "y": 452,
+          "width": 350,
+          "height": 54,
+          "fill": "#E5DFEC",
+          "cornerRadius": 11
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005g",
+          "name": "First task field",
+          "x": 21,
+          "y": 453,
+          "width": 348,
+          "height": 52,
+          "fill": "#FCFAFF",
+          "cornerRadius": 10
+        },
+        {
+          "type": "text",
+          "id": "rt005h",
+          "name": "Sketch the cell cycle",
+          "x": 35,
+          "y": 468,
+          "content": "Sketch the cell cycle",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt005i",
+          "name": "HTTPS link (optional)",
+          "x": 20,
+          "y": 519,
+          "content": "HTTPS link (optional)",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005j",
+          "name": "HTTPS link outline",
+          "x": 20,
+          "y": 545,
+          "width": 350,
+          "height": 54,
+          "fill": "#E5DFEC",
+          "cornerRadius": 11
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005k",
+          "name": "HTTPS link field",
+          "x": 21,
+          "y": 546,
+          "width": 348,
+          "height": 52,
+          "fill": "#FCFAFF",
+          "cornerRadius": 10
+        },
+        {
+          "type": "text",
+          "id": "rt005l",
+          "name": "https://example.com/cell-cycle",
+          "x": 35,
+          "y": 561,
+          "content": "https://example.com/cell-cycle",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt005m",
+          "name": "Save this space for later and add it",
+          "x": 20,
+          "y": 620,
+          "content": "Save this space for later and add it",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt005n",
+          "name": "as a 25-minute block tonight.",
+          "x": 20,
+          "y": 642,
+          "content": "as a 25-minute block tonight.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005o",
+          "name": "Save space & add block surface",
+          "x": 20,
+          "y": 697,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt005p",
+          "name": "Save space & add block",
+          "x": 36,
+          "y": 713,
+          "content": "Save space & add block",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "id": "rt005q",
+          "name": "Arrow",
+          "x": 333,
+          "y": 714,
+          "width": 18,
+          "height": 18,
+          "viewBox": [
+            0,
+            0,
+            18,
+            18
+          ],
+          "geometry": "M1 8H13L8.3 3.3L9.7 1.9L17 9L9.7 16.1L8.3 14.7L13 10H1Z",
+          "fill": "#FFFFFF",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005r",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00ng",
+      "name": "Add a block",
+      "x": 0,
+      "y": 930,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt005s",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005t",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt005u",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt005v",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005w",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005x",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005y",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt005z",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt0060",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt0061",
+          "name": "Routine",
+          "x": 40,
+          "y": 65,
+          "content": "Routine",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt0062",
+          "name": "Add block",
+          "x": 20,
+          "y": 109,
+          "content": "Add block",
+          "fontSize": 33,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0063",
+          "name": "Choose a study space or add a break.",
+          "x": 21,
+          "y": 155,
+          "content": "Choose a study space or add a break.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt006b",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 215,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt0064",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0065",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt006c",
+          "name": "Chemistry",
+          "x": 76,
+          "y": 225,
+          "content": "Chemistry",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt006d",
+          "name": "Plus",
+          "x": 337,
+          "y": 228,
+          "width": 16,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "geometry": "M7 0H9V7H16V9H9V16H7V9H0V7H7Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006e",
+          "name": "Separator",
+          "x": 76,
+          "y": 270,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt006m",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 282,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt006i",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt006j",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt006n",
+          "name": "History",
+          "x": 76,
+          "y": 292,
+          "content": "History",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt006o",
+          "name": "Plus",
+          "x": 337,
+          "y": 295,
+          "width": 16,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "geometry": "M7 0H9V7H16V9H9V16H7V9H0V7H7Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt006p",
+          "name": "Separator",
+          "x": 76,
+          "y": 337,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt006x",
+          "name": "Neptune surface",
+          "x": 20,
+          "y": 349,
+          "width": 42,
+          "height": 42,
+          "fill": "#21447D",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt006v",
+              "name": "Wind band",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 33C15 23 17 38 32 25S44 19 47 14V32C32 35 29 42 23 46L-4 45Z",
+              "fill": "#508DEB",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt006w",
+              "name": "Storm wake",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36C12 28 22 39 31 28S41 21 44 18V21C34 25 33 31 28 34C20 41 11 32-2 38Z",
+              "fill": "#ADF0FF",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt006y",
+          "name": "Calculus",
+          "x": 76,
+          "y": 359,
+          "content": "Calculus",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt006z",
+          "name": "Plus",
+          "x": 337,
+          "y": 362,
+          "width": 16,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "geometry": "M7 0H9V7H16V9H9V16H7V9H0V7H7Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0070",
+          "name": "Separator",
+          "x": 76,
+          "y": 404,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt0078",
+          "name": "Break surface",
+          "x": 20,
+          "y": 416,
+          "width": 42,
+          "height": 42,
+          "fill": "#EEF0F5",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt0073",
+              "name": "Pause symbol",
+              "x": 13,
+              "y": 12,
+              "width": 16,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                16,
+                18
+              ],
+              "geometry": "M1 0H6V18H1ZM10 0H15V18H10Z",
+              "fill": "#656875",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt0079",
+          "name": "Break",
+          "x": 76,
+          "y": 426,
+          "content": "Break",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt007a",
+          "name": "Plus",
+          "x": 337,
+          "y": 429,
+          "width": 16,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "geometry": "M7 0H9V7H16V9H9V16H7V9H0V7H7Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007b",
+          "name": "Separator",
+          "x": 76,
+          "y": 471,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007c",
+          "name": "New study space border",
+          "x": 20,
+          "y": 493,
+          "width": 350,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007d",
+          "name": "New study space surface",
+          "x": 21,
+          "y": 494,
+          "width": 348,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt007e",
+          "name": "New study space",
+          "x": 33,
+          "y": 507,
+          "content": "New study space",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "path",
+          "id": "rt007f",
+          "name": "Plus",
+          "x": 337,
+          "y": 509,
+          "width": 16,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "geometry": "M7 0H9V7H16V9H9V16H7V9H0V7H7Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt007g",
+          "name": "Save a space to reuse in future routines.",
+          "x": 20,
+          "y": 560,
+          "content": "Save a space to reuse in future routines.",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007h",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00nh",
+      "name": "Edit and reorder",
+      "x": 430,
+      "y": 930,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt007i",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007j",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt007k",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt007l",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007m",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007n",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007o",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt007p",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt007q",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt007r",
+          "name": "Routine",
+          "x": 40,
+          "y": 65,
+          "content": "Routine",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt007s",
+          "name": "Edit block",
+          "x": 20,
+          "y": 109,
+          "content": "Edit block",
+          "fontSize": 33,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt007t",
+          "name": "Changes apply to this routine draft.",
+          "x": 21,
+          "y": 155,
+          "content": "Changes apply to this routine draft.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt0081",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 211,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt007x",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt007y",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt0082",
+          "name": "History",
+          "x": 76,
+          "y": 214,
+          "content": "History",
+          "fontSize": 23,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0083",
+          "name": "Outline the causes",
+          "x": 76,
+          "y": 246,
+          "content": "Outline the causes",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0084",
+          "name": "Separator",
+          "x": 20,
+          "y": 285,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt0085",
+          "name": "Duration",
+          "x": 20,
+          "y": 311,
+          "content": "Duration",
+          "fontSize": 21,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0086",
+          "name": "− border",
+          "x": 20,
+          "y": 348,
+          "width": 50,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0087",
+          "name": "− surface",
+          "x": 21,
+          "y": 349,
+          "width": 48,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt0088",
+          "name": "−",
+          "x": 33,
+          "y": 362,
+          "content": "−",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt0089",
+          "name": "35 minutes",
+          "x": 89,
+          "y": 361,
+          "content": "35 minutes",
+          "fontSize": 19,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008a",
+          "name": "+ border",
+          "x": 206,
+          "y": 348,
+          "width": 50,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008b",
+          "name": "+ surface",
+          "x": 207,
+          "y": 349,
+          "width": 48,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt008c",
+          "name": "+",
+          "x": 219,
+          "y": 362,
+          "content": "+",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt008d",
+          "name": "Position",
+          "x": 20,
+          "y": 433,
+          "content": "Position",
+          "fontSize": 21,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt008e",
+          "name": "Block 3 of 4",
+          "x": 20,
+          "y": 468,
+          "content": "Block 3 of 4",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008f",
+          "name": "Move earlier border",
+          "x": 20,
+          "y": 501,
+          "width": 169,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008g",
+          "name": "Move earlier surface",
+          "x": 21,
+          "y": 502,
+          "width": 167,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt008h",
+          "name": "Move earlier",
+          "x": 33,
+          "y": 515,
+          "content": "Move earlier",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008i",
+          "name": "Move later border",
+          "x": 201,
+          "y": 501,
+          "width": 169,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008j",
+          "name": "Move later surface",
+          "x": 202,
+          "y": 502,
+          "width": 167,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt008k",
+          "name": "Move later",
+          "x": 214,
+          "y": 515,
+          "content": "Move later",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt008l",
+          "name": "Remove block",
+          "x": 20,
+          "y": 586,
+          "content": "Remove block",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#A32A4B"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008m",
+          "name": "Separator",
+          "x": 0,
+          "y": 716,
+          "width": 390,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008n",
+          "name": "Save changes surface",
+          "x": 20,
+          "y": 733,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt008o",
+          "name": "Save changes",
+          "x": 36,
+          "y": 749,
+          "content": "Save changes",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008p",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00ni",
+      "name": "Home · received by PC",
+      "x": 860,
+      "y": 930,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt008q",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008r",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt008s",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt008t",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008u",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008v",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008w",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008x",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt008y",
+          "name": "Lunlo mark surface",
+          "x": 20,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "fill": "#F1F1F3",
+          "cornerRadius": 8
+        },
+        {
+          "type": "path",
+          "id": "rt008z",
+          "name": "Lunlo crescent",
+          "x": 28,
+          "y": 69,
+          "width": 17,
+          "height": 18,
+          "geometry": "M12.8 0.5A8.5 8.5 0 1 0 17 12.7A7.3 7.3 0 0 1 12.8 0.5Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            18
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt0090",
+          "name": "Lunlo wordmark",
+          "x": 62,
+          "y": 64,
+          "content": "Lunlo",
+          "fontSize": 21,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#171719"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt0091",
+          "name": "PC status surface",
+          "x": 263,
+          "y": 62,
+          "width": 107,
+          "height": 34,
+          "fill": "#F6F5F8",
+          "cornerRadius": 17
+        },
+        {
+          "type": "ellipse",
+          "id": "rt0092",
+          "name": "PC connection indicator",
+          "x": 276,
+          "y": 76,
+          "width": 6,
+          "height": 6,
+          "fill": "#237746"
+        },
+        {
+          "type": "text",
+          "id": "rt0093",
+          "name": "PC online",
+          "x": 289,
+          "y": 70,
+          "content": "PC online",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt0094",
+          "name": "Your study space, ready.",
+          "x": 20,
+          "y": 122,
+          "content": "Your study space, ready.",
+          "fontSize": 19,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt009y",
+          "name": "Tonight’s routine card",
+          "x": 20,
+          "y": 164,
+          "width": 350,
+          "height": 320,
+          "fill": "#291942",
+          "cornerRadius": 18,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "rt0095",
+              "name": "Routine card artwork",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 320,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 125,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#20153B"
+                  },
+                  {
+                    "position": 0.62,
+                    "color": "#41235F"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#633581"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "path",
+              "id": "rt0096",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 222 C132 226 248 130 359 8 L359 9 C248 131 132 227 -8 223Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFE8CA78",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0097",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 225 C132 229 248 133 359 11 L359 13 C248 135 132 231 -8 227Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FCD9ADAF",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0098",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 230 C132 234 248 138 359 16 L359 23 C248 145 132 241 -8 237Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FABCADA8",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt0099",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 239 C132 243 248 147 359 25 L359 27 C248 149 132 245 -8 241Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFD4B7D6",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009a",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 245 C132 249 248 153 359 31 L359 44 C248 166 132 262 -8 258Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#CA8FDCBD",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009b",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 260 C132 264 248 168 359 46 L359 49 C248 171 132 267 -8 263Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#52246ABE",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009c",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 267 C132 271 248 175 359 53 L359 62 C248 184 132 280 -8 276Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F6A9B5C8",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009d",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 278 C132 282 248 186 359 64 L359 66 C248 188 132 284 -8 280Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFDCB1F0",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009e",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 283 C132 287 248 191 359 69 L359 82 C248 204 132 300 -8 296Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#EA9D97B1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009f",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 298 C132 302 248 206 359 84 L359 87 C248 209 132 305 -8 301Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#6F3B8BBA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009g",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 305 C132 309 248 213 359 91 L359 98 C248 220 132 316 -8 312Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F7B6BC9C",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009h",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 315 C132 319 248 223 359 101 L359 103 C248 225 132 321 -8 317Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FCE2BEBA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt009i",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 321 C132 325 248 229 359 107 L359 112 C248 234 132 330 -8 326Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F3C19B4F",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt009j",
+              "name": "Routine copy backdrop",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 320,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 90,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#26173EEB"
+                  },
+                  {
+                    "position": 0.72,
+                    "color": "#26173E38"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#26173E00"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "text",
+              "id": "rt009k",
+              "name": "Received by your PC",
+              "x": 18,
+              "y": 17,
+              "content": "Received by your PC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#EEDAFF"
+            },
+            {
+              "type": "text",
+              "id": "rt009l",
+              "name": "Tonight’s routine",
+              "x": 17,
+              "y": 42,
+              "content": "Tonight’s routine",
+              "fontSize": 32,
+              "fontWeight": "300",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF7FF"
+            },
+            {
+              "type": "text",
+              "id": "rt009m",
+              "name": "3 subjects · 1 break · 1 hr 25 min",
+              "x": 18,
+              "y": 85,
+              "content": "3 subjects · 1 break · 1 hr 25 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#F0DBFF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt009n",
+              "name": "Chemistry marker",
+              "x": 18,
+              "y": 131,
+              "width": 6,
+              "height": 6,
+              "fill": "#D8AFFF"
+            },
+            {
+              "type": "text",
+              "id": "rt009o",
+              "name": "Chemistry · 25 min",
+              "x": 32,
+              "y": 124,
+              "content": "Chemistry · 25 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt009p",
+              "name": "Break marker",
+              "x": 18,
+              "y": 158,
+              "width": 6,
+              "height": 6,
+              "fill": "#DDDAEC"
+            },
+            {
+              "type": "text",
+              "id": "rt009q",
+              "name": "Break · 5 min",
+              "x": 32,
+              "y": 151,
+              "content": "Break · 5 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt009r",
+              "name": "History marker",
+              "x": 18,
+              "y": 185,
+              "width": 6,
+              "height": 6,
+              "fill": "#FFA78D"
+            },
+            {
+              "type": "text",
+              "id": "rt009s",
+              "name": "History · 35 min",
+              "x": 32,
+              "y": 178,
+              "content": "History · 35 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt009t",
+              "name": "Calculus marker",
+              "x": 18,
+              "y": 212,
+              "width": 6,
+              "height": 6,
+              "fill": "#A5E7FF"
+            },
+            {
+              "type": "text",
+              "id": "rt009u",
+              "name": "Calculus · 20 min",
+              "x": 32,
+              "y": 205,
+              "content": "Calculus · 20 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt009v",
+              "name": "View routine surface",
+              "x": 17,
+              "y": 250,
+              "width": 158,
+              "height": 52,
+              "fill": "#E8D5FF",
+              "cornerRadius": 13
+            },
+            {
+              "type": "text",
+              "id": "rt009w",
+              "name": "View routine",
+              "x": 33,
+              "y": 266,
+              "content": "View routine",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#351463"
+            },
+            {
+              "type": "path",
+              "id": "rt009x",
+              "name": "Arrow",
+              "x": 145,
+              "y": 268,
+              "width": 18,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                18,
+                18
+              ],
+              "geometry": "M1 8H13L8.3 3.3L9.7 1.9L17 9L9.7 16.1L8.3 14.7L13 10H1Z",
+              "fill": "#351463",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt009z",
+          "name": "On your PC, choose Ready.",
+          "x": 21,
+          "y": 501,
+          "content": "On your PC, choose Ready.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt00a0",
+          "name": "Saved study spaces",
+          "x": 20,
+          "y": 563,
+          "content": "Saved study spaces",
+          "fontSize": 22,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "frame",
+          "id": "rt00a8",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 598,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00a1",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00a2",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00a9",
+          "name": "Chemistry",
+          "x": 76,
+          "y": 608,
+          "content": "Chemistry",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00aa",
+          "name": "Separator",
+          "x": 76,
+          "y": 643,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00ai",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 645,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00ae",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00af",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00aj",
+          "name": "History",
+          "x": 76,
+          "y": 655,
+          "content": "History",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ak",
+          "name": "Separator",
+          "x": 76,
+          "y": 690,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00as",
+          "name": "Neptune surface",
+          "x": 20,
+          "y": 692,
+          "width": 42,
+          "height": 42,
+          "fill": "#21447D",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00aq",
+              "name": "Wind band",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 33C15 23 17 38 32 25S44 19 47 14V32C32 35 29 42 23 46L-4 45Z",
+              "fill": "#508DEB",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00ar",
+              "name": "Storm wake",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36C12 28 22 39 31 28S41 21 44 18V21C34 25 33 31 28 34C20 41 11 32-2 38Z",
+              "fill": "#ADF0FF",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00at",
+          "name": "Calculus",
+          "x": 76,
+          "y": 702,
+          "content": "Calculus",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00au",
+          "name": "Separator",
+          "x": 76,
+          "y": 737,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00av",
+          "name": "Tab bar",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 87,
+          "fill": "#FFFFFF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00aw",
+          "name": "Tab bar separator",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 1,
+          "fill": "#E9E9EC",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ax",
+          "name": "Selected Study tab",
+          "x": 62,
+          "y": 766,
+          "width": 70,
+          "height": 30,
+          "fill": "#EFE9FF",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt00ay",
+          "name": "Study tab icon",
+          "x": 87,
+          "y": 771,
+          "width": 20,
+          "height": 19,
+          "geometry": "M0 1Q6 .5 10 4Q14 .5 20 1V15Q14 14.5 10 18Q6 14.5 0 15ZM1.5 2.6V13.4Q6 13.3 9.2 15.5V5.4Q6 2.7 1.5 2.6ZM10.8 5.4V15.5Q14 13.3 18.5 13.4V2.6Q14 2.7 10.8 5.4Z",
+          "viewBox": [
+            0,
+            0,
+            20,
+            19
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt00az",
+          "name": "Study tab label",
+          "x": 80,
+          "y": 796,
+          "content": "Study",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#4823A1"
+        },
+        {
+          "type": "path",
+          "id": "rt00b0",
+          "name": "Devices tab icon",
+          "x": 280,
+          "y": 771,
+          "width": 25,
+          "height": 19,
+          "geometry": "M0 0H18V3H16.5V1.5H1.5V11.6H14V13.1H9.75V16H13.5V17.5H4.5V16H8.25V13.1H0ZM16 4H25V18H16ZM17.5 5.5V16.5H23.5V5.5Z",
+          "viewBox": [
+            0,
+            0,
+            25,
+            19
+          ],
+          "fill": "#63646B",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt00b1",
+          "name": "Devices tab label",
+          "x": 270,
+          "y": 796,
+          "content": "Devices",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#63646B"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00b2",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00nj",
+      "name": "Reorder blocks",
+      "x": 0,
+      "y": 1860,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt00b3",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00b4",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt00b5",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt00b6",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00b7",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00b8",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00b9",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ba",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "path",
+          "id": "rt00bb",
+          "name": "Back",
+          "x": 23,
+          "y": 69,
+          "width": 10,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "geometry": "M8.6 0L10 1.4L3.4 8L10 14.6L8.6 16L.6 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt00bc",
+          "name": "Routine",
+          "x": 40,
+          "y": 65,
+          "content": "Routine",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt00bd",
+          "name": "Reorder blocks",
+          "x": 20,
+          "y": 109,
+          "content": "Reorder blocks",
+          "fontSize": 33,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00be",
+          "name": "Drag the handles or use the move controls.",
+          "x": 21,
+          "y": 155,
+          "content": "Drag the handles or use the move controls.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt00bm",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 228,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00bf",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00bg",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00bn",
+          "name": "Chemistry",
+          "x": 76,
+          "y": 228,
+          "content": "Chemistry",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00bo",
+          "name": "25 min",
+          "x": 76,
+          "y": 253,
+          "content": "25 min",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt00bp",
+          "name": "Drag handle",
+          "x": 340,
+          "y": 241,
+          "width": 22,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            22,
+            16
+          ],
+          "geometry": "M0 1H22V3H0ZM0 7H22V9H0ZM0 13H22V15H0Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00bq",
+          "name": "Separator",
+          "x": 76,
+          "y": 286,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00by",
+          "name": "Break surface",
+          "x": 20,
+          "y": 306,
+          "width": 42,
+          "height": 42,
+          "fill": "#EEF0F5",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00bt",
+              "name": "Pause symbol",
+              "x": 13,
+              "y": 12,
+              "width": 16,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                16,
+                18
+              ],
+              "geometry": "M1 0H6V18H1ZM10 0H15V18H10Z",
+              "fill": "#656875",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00bz",
+          "name": "Break",
+          "x": 76,
+          "y": 306,
+          "content": "Break",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00c0",
+          "name": "5 min",
+          "x": 76,
+          "y": 331,
+          "content": "5 min",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt00c1",
+          "name": "Drag handle",
+          "x": 340,
+          "y": 319,
+          "width": 22,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            22,
+            16
+          ],
+          "geometry": "M0 1H22V3H0ZM0 7H22V9H0ZM0 13H22V15H0Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00c2",
+          "name": "Separator",
+          "x": 76,
+          "y": 364,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00ca",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 384,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00c6",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00c7",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00cb",
+          "name": "History",
+          "x": 76,
+          "y": 384,
+          "content": "History",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00cc",
+          "name": "35 min",
+          "x": 76,
+          "y": 409,
+          "content": "35 min",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt00cd",
+          "name": "Drag handle",
+          "x": 340,
+          "y": 397,
+          "width": 22,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            22,
+            16
+          ],
+          "geometry": "M0 1H22V3H0ZM0 7H22V9H0ZM0 13H22V15H0Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ce",
+          "name": "Separator",
+          "x": 76,
+          "y": 442,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00cm",
+          "name": "Neptune surface",
+          "x": 20,
+          "y": 462,
+          "width": 42,
+          "height": 42,
+          "fill": "#21447D",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00ck",
+              "name": "Wind band",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 33C15 23 17 38 32 25S44 19 47 14V32C32 35 29 42 23 46L-4 45Z",
+              "fill": "#508DEB",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00cl",
+              "name": "Storm wake",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36C12 28 22 39 31 28S41 21 44 18V21C34 25 33 31 28 34C20 41 11 32-2 38Z",
+              "fill": "#ADF0FF",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00cn",
+          "name": "Calculus",
+          "x": 76,
+          "y": 462,
+          "content": "Calculus",
+          "fontSize": 18,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00co",
+          "name": "20 min",
+          "x": 76,
+          "y": 487,
+          "content": "20 min",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt00cp",
+          "name": "Drag handle",
+          "x": 340,
+          "y": 475,
+          "width": 22,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            22,
+            16
+          ],
+          "geometry": "M0 1H22V3H0ZM0 7H22V9H0ZM0 13H22V15H0Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00cq",
+          "name": "Separator",
+          "x": 76,
+          "y": 520,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt00cr",
+          "name": "Tap a block for move controls.",
+          "x": 20,
+          "y": 567,
+          "content": "Tap a block for move controls.",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00cs",
+          "name": "Separator",
+          "x": 0,
+          "y": 716,
+          "width": 390,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ct",
+          "name": "Done surface",
+          "x": 20,
+          "y": 733,
+          "width": 350,
+          "height": 52,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt00cu",
+          "name": "Done",
+          "x": 36,
+          "y": 749,
+          "content": "Done",
+          "fontSize": 17,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00cv",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00nk",
+      "name": "Android · large text",
+      "x": 430,
+      "y": 1860,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt00cw",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt00cx",
+          "name": "Android back arrow",
+          "x": 24,
+          "y": 66,
+          "width": 22,
+          "height": 16,
+          "viewBox": [
+            0,
+            0,
+            22,
+            16
+          ],
+          "geometry": "M8 0L9.5 1.5L4 7H22V9H4L9.5 14.5L8 16L0 8Z",
+          "fill": "#5024A3",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt00cy",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt00cz",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00d0",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00d1",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00d2",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00d3",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "text",
+          "id": "rt00d4",
+          "name": "Tonight’s",
+          "x": 20,
+          "y": 109,
+          "content": "Tonight’s",
+          "fontSize": 40,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00d5",
+          "name": "routine",
+          "x": 20,
+          "y": 154,
+          "content": "routine",
+          "fontSize": 40,
+          "fontWeight": "300",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00d6",
+          "name": "3 subjects · 1 break",
+          "x": 20,
+          "y": 219,
+          "content": "3 subjects · 1 break",
+          "fontSize": 24,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt00d7",
+          "name": "1 hr 25 min",
+          "x": 20,
+          "y": 250,
+          "content": "1 hr 25 min",
+          "fontSize": 24,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00d8",
+          "name": "Separator",
+          "x": 20,
+          "y": 302,
+          "width": 350,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "text",
+          "id": "rt00d9",
+          "name": "Show planned",
+          "x": 20,
+          "y": 322,
+          "content": "Show planned",
+          "fontSize": 26,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00da",
+          "name": "times",
+          "x": 20,
+          "y": 352,
+          "content": "times",
+          "fontSize": 26,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00db",
+          "name": "Planned times switch",
+          "x": 319,
+          "y": 333,
+          "width": 51,
+          "height": 29,
+          "fill": "#5024A3",
+          "cornerRadius": 15
+        },
+        {
+          "type": "ellipse",
+          "id": "rt00dc",
+          "name": "Switch thumb",
+          "x": 343,
+          "y": 336,
+          "width": 23,
+          "height": 23,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "id": "rt00dd",
+          "name": "Planned start",
+          "x": 20,
+          "y": 396,
+          "content": "Planned start",
+          "fontSize": 24,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00de",
+          "name": "7:00 PM border",
+          "x": 264,
+          "y": 382,
+          "width": 106,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00df",
+          "name": "7:00 PM surface",
+          "x": 265,
+          "y": 383,
+          "width": 104,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt00dg",
+          "name": "7:00 PM",
+          "x": 277,
+          "y": 396,
+          "content": "7:00 PM",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "text",
+          "id": "rt00dh",
+          "name": "Blocks",
+          "x": 20,
+          "y": 466,
+          "content": "Blocks",
+          "fontSize": 28,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00di",
+          "name": "Reorder border",
+          "x": 264,
+          "y": 453,
+          "width": 106,
+          "height": 49,
+          "fill": "#E4D9F8",
+          "cornerRadius": 12
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00dj",
+          "name": "Reorder surface",
+          "x": 265,
+          "y": 454,
+          "width": 104,
+          "height": 47,
+          "fill": "#FFFFFF",
+          "cornerRadius": 11
+        },
+        {
+          "type": "text",
+          "id": "rt00dk",
+          "name": "Reorder",
+          "x": 277,
+          "y": 467,
+          "content": "Reorder",
+          "fontSize": 16,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#5024A3"
+        },
+        {
+          "type": "frame",
+          "id": "rt00ds",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 530,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00dl",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00dm",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00dt",
+          "name": "Chemistry",
+          "x": 75,
+          "y": 527,
+          "content": "Chemistry",
+          "fontSize": 29,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00du",
+          "name": "25 min",
+          "x": 75,
+          "y": 564,
+          "content": "25 min",
+          "fontSize": 25,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00dv",
+          "name": "7:00–7:25 PM",
+          "x": 75,
+          "y": 599,
+          "content": "7:00–7:25 PM",
+          "fontSize": 23,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "path",
+          "id": "rt00dw",
+          "name": "Chevron",
+          "x": 354,
+          "y": 558,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00dx",
+          "name": "Separator",
+          "x": 75,
+          "y": 638,
+          "width": 295,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00e5",
+          "name": "Break surface",
+          "x": 20,
+          "y": 663,
+          "width": 42,
+          "height": 42,
+          "fill": "#EEF0F5",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00e0",
+              "name": "Pause symbol",
+              "x": 13,
+              "y": 12,
+              "width": 16,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                16,
+                18
+              ],
+              "geometry": "M1 0H6V18H1ZM10 0H15V18H10Z",
+              "fill": "#656875",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00e6",
+          "name": "Break",
+          "x": 75,
+          "y": 660,
+          "content": "Break",
+          "fontSize": 29,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00e7",
+          "name": "5 min",
+          "x": 75,
+          "y": 697,
+          "content": "5 min",
+          "fontSize": 25,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "path",
+          "id": "rt00e8",
+          "name": "Chevron",
+          "x": 354,
+          "y": 690,
+          "width": 9,
+          "height": 14,
+          "viewBox": [
+            0,
+            0,
+            9,
+            14
+          ],
+          "geometry": "M1 0L8 7L1 14L0 12.6L5.7 7L0 1.4Z",
+          "fill": "#605B69",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00e9",
+          "name": "Sticky action backdrop",
+          "x": 0,
+          "y": 739,
+          "width": 390,
+          "height": 105,
+          "fill": "#FFFFFF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ea",
+          "name": "Separator",
+          "x": 0,
+          "y": 740,
+          "width": 390,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00eb",
+          "name": "Send routine to PC surface",
+          "x": 20,
+          "y": 755,
+          "width": 350,
+          "height": 58,
+          "fill": "#5024A3",
+          "cornerRadius": 13
+        },
+        {
+          "type": "text",
+          "id": "rt00ec",
+          "name": "Send routine to PC",
+          "x": 36,
+          "y": 771,
+          "content": "Send routine to PC",
+          "fontSize": 23,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ed",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rt00nl",
+      "name": "Home · PC offline",
+      "x": 860,
+      "y": 1860,
+      "width": 390,
+      "height": 844,
+      "fill": "#FFFFFF",
+      "cornerRadius": 0,
+      "layout": "none",
+      "clip": true,
+      "children": [
+        {
+          "type": "text",
+          "id": "rt00ee",
+          "name": "Time",
+          "x": 31,
+          "y": 17,
+          "content": "7:00",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ef",
+          "name": "Camera cutout",
+          "x": 144,
+          "y": 12,
+          "width": 102,
+          "height": 30,
+          "fill": "#080D12",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt00eg",
+          "name": "Signal",
+          "x": 307,
+          "y": 22,
+          "width": 17,
+          "height": 12,
+          "geometry": "M0 12V9H3V12ZM5 12V6H8V12ZM10 12V3H13V12ZM15 12V0H17V12Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "path",
+          "id": "rt00eh",
+          "name": "Wi-Fi",
+          "x": 330,
+          "y": 22,
+          "width": 14,
+          "height": 12,
+          "geometry": "M0 3.3Q7 -3.2 14 3.3L12.8 4.5Q7 -.7 1.2 4.5ZM2.8 6Q7 1.9 11.2 6L10 7.2Q7 4.3 4 7.2ZM5.3 8.5Q7 6.9 8.7 8.5L7 10.2Z",
+          "viewBox": [
+            0,
+            0,
+            14,
+            12
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ei",
+          "name": "Battery outline",
+          "x": 350,
+          "y": 23,
+          "width": 19,
+          "height": 10,
+          "fill": "#66666B",
+          "cornerRadius": 2.4
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ej",
+          "name": "Battery inset",
+          "x": 351,
+          "y": 24,
+          "width": 17,
+          "height": 8,
+          "fill": "#FFFFFF",
+          "cornerRadius": 1.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ek",
+          "name": "Battery charge",
+          "x": 352,
+          "y": 25,
+          "width": 14,
+          "height": 6,
+          "fill": "#171719",
+          "cornerRadius": 1
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00el",
+          "name": "Battery terminal",
+          "x": 370,
+          "y": 26,
+          "width": 1.5,
+          "height": 4,
+          "fill": "#66666B",
+          "cornerRadius": 0.5
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00em",
+          "name": "Lunlo mark surface",
+          "x": 20,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "fill": "#F1F1F3",
+          "cornerRadius": 8
+        },
+        {
+          "type": "path",
+          "id": "rt00en",
+          "name": "Lunlo crescent",
+          "x": 28,
+          "y": 69,
+          "width": 17,
+          "height": 18,
+          "geometry": "M12.8 0.5A8.5 8.5 0 1 0 17 12.7A7.3 7.3 0 0 1 12.8 0.5Z",
+          "viewBox": [
+            0,
+            0,
+            17,
+            18
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt00eo",
+          "name": "Lunlo wordmark",
+          "x": 62,
+          "y": 64,
+          "content": "Lunlo",
+          "fontSize": 21,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#171719"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00ep",
+          "name": "PC status surface",
+          "x": 263,
+          "y": 62,
+          "width": 107,
+          "height": 34,
+          "fill": "#F6F5F8",
+          "cornerRadius": 17
+        },
+        {
+          "type": "ellipse",
+          "id": "rt00eq",
+          "name": "PC connection indicator",
+          "x": 276,
+          "y": 76,
+          "width": 6,
+          "height": 6,
+          "fill": "#74687D"
+        },
+        {
+          "type": "text",
+          "id": "rt00er",
+          "name": "PC offline",
+          "x": 289,
+          "y": 70,
+          "content": "PC offline",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "text",
+          "id": "rt00es",
+          "name": "Your study space, ready.",
+          "x": 20,
+          "y": 122,
+          "content": "Your study space, ready.",
+          "fontSize": 19,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "frame",
+          "id": "rt00fm",
+          "name": "Tonight’s routine card",
+          "x": 20,
+          "y": 164,
+          "width": 350,
+          "height": 320,
+          "fill": "#291942",
+          "cornerRadius": 18,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "rt00et",
+              "name": "Routine card artwork",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 320,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 125,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#20153B"
+                  },
+                  {
+                    "position": 0.62,
+                    "color": "#41235F"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#633581"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "path",
+              "id": "rt00eu",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 222 C132 226 248 130 359 8 L359 9 C248 131 132 227 -8 223Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFE8CA78",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00ev",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 225 C132 229 248 133 359 11 L359 13 C248 135 132 231 -8 227Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FCD9ADAF",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00ew",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 230 C132 234 248 138 359 16 L359 23 C248 145 132 241 -8 237Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FABCADA8",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00ex",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 239 C132 243 248 147 359 25 L359 27 C248 149 132 245 -8 241Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFD4B7D6",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00ey",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 245 C132 249 248 153 359 31 L359 44 C248 166 132 262 -8 258Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#CA8FDCBD",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00ez",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 260 C132 264 248 168 359 46 L359 49 C248 171 132 267 -8 263Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#52246ABE",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f0",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 267 C132 271 248 175 359 53 L359 62 C248 184 132 280 -8 276Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F6A9B5C8",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f1",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 278 C132 282 248 186 359 64 L359 66 C248 188 132 284 -8 280Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FFDCB1F0",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f2",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 283 C132 287 248 191 359 69 L359 82 C248 204 132 300 -8 296Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#EA9D97B1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f3",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 298 C132 302 248 206 359 84 L359 87 C248 209 132 305 -8 301Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#6F3B8BBA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f4",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 305 C132 309 248 213 359 91 L359 98 C248 220 132 316 -8 312Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F7B6BC9C",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f5",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 315 C132 319 248 223 359 101 L359 103 C248 225 132 321 -8 317Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#FCE2BEBA",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00f6",
+              "name": "Saturn ring band",
+              "x": 0,
+              "y": 120,
+              "width": 350,
+              "height": 206,
+              "geometry": "M-8 321 C132 325 248 229 359 107 L359 112 C248 234 132 330 -8 326Z",
+              "viewBox": [
+                0,
+                0,
+                350,
+                206
+              ],
+              "fill": "#F3C19B4F",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt00f7",
+              "name": "Routine copy backdrop",
+              "x": 0,
+              "y": 0,
+              "width": 350,
+              "height": 320,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "center": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "rotation": 90,
+                "colors": [
+                  {
+                    "position": 0,
+                    "color": "#26173EEB"
+                  },
+                  {
+                    "position": 0.72,
+                    "color": "#26173E38"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#26173E00"
+                  }
+                ]
+              },
+              "cornerRadius": 0
+            },
+            {
+              "type": "text",
+              "id": "rt00f8",
+              "name": "Queued for your PC",
+              "x": 18,
+              "y": 17,
+              "content": "Queued for your PC",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#EEDAFF"
+            },
+            {
+              "type": "text",
+              "id": "rt00f9",
+              "name": "Tonight’s routine",
+              "x": 17,
+              "y": 42,
+              "content": "Tonight’s routine",
+              "fontSize": 32,
+              "fontWeight": "300",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF7FF"
+            },
+            {
+              "type": "text",
+              "id": "rt00fa",
+              "name": "3 subjects · 1 break · 1 hr 25 min",
+              "x": 18,
+              "y": 85,
+              "content": "3 subjects · 1 break · 1 hr 25 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#F0DBFF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt00fb",
+              "name": "Chemistry marker",
+              "x": 18,
+              "y": 131,
+              "width": 6,
+              "height": 6,
+              "fill": "#D8AFFF"
+            },
+            {
+              "type": "text",
+              "id": "rt00fc",
+              "name": "Chemistry · 25 min",
+              "x": 32,
+              "y": 124,
+              "content": "Chemistry · 25 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt00fd",
+              "name": "Break marker",
+              "x": 18,
+              "y": 158,
+              "width": 6,
+              "height": 6,
+              "fill": "#DDDAEC"
+            },
+            {
+              "type": "text",
+              "id": "rt00fe",
+              "name": "Break · 5 min",
+              "x": 32,
+              "y": 151,
+              "content": "Break · 5 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt00ff",
+              "name": "History marker",
+              "x": 18,
+              "y": 185,
+              "width": 6,
+              "height": 6,
+              "fill": "#FFA78D"
+            },
+            {
+              "type": "text",
+              "id": "rt00fg",
+              "name": "History · 35 min",
+              "x": 32,
+              "y": 178,
+              "content": "History · 35 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "ellipse",
+              "id": "rt00fh",
+              "name": "Calculus marker",
+              "x": 18,
+              "y": 212,
+              "width": 6,
+              "height": 6,
+              "fill": "#A5E7FF"
+            },
+            {
+              "type": "text",
+              "id": "rt00fi",
+              "name": "Calculus · 20 min",
+              "x": 32,
+              "y": 205,
+              "content": "Calculus · 20 min",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#FFF9FF"
+            },
+            {
+              "type": "rectangle",
+              "id": "rt00fj",
+              "name": "View routine surface",
+              "x": 17,
+              "y": 250,
+              "width": 158,
+              "height": 52,
+              "fill": "#E8D5FF",
+              "cornerRadius": 13
+            },
+            {
+              "type": "text",
+              "id": "rt00fk",
+              "name": "View routine",
+              "x": 33,
+              "y": 266,
+              "content": "View routine",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "fontFamily": "Arial Nova",
+              "textGrowth": "auto",
+              "fill": "#351463"
+            },
+            {
+              "type": "path",
+              "id": "rt00fl",
+              "name": "Arrow",
+              "x": 145,
+              "y": 268,
+              "width": 18,
+              "height": 18,
+              "viewBox": [
+                0,
+                0,
+                18,
+                18
+              ],
+              "geometry": "M1 8H13L8.3 3.3L9.7 1.9L17 9L9.7 16.1L8.3 14.7L13 10H1Z",
+              "fill": "#351463",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00fn",
+          "name": "Waiting for your PC to reconnect.",
+          "x": 21,
+          "y": 501,
+          "content": "Waiting for your PC to reconnect.",
+          "fontSize": 16,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#605B69"
+        },
+        {
+          "type": "text",
+          "id": "rt00fo",
+          "name": "Saved study spaces",
+          "x": 20,
+          "y": 563,
+          "content": "Saved study spaces",
+          "fontSize": 22,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "frame",
+          "id": "rt00fw",
+          "name": "Saturn surface",
+          "x": 20,
+          "y": 598,
+          "width": 42,
+          "height": 42,
+          "fill": "#59317C",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00fp",
+              "name": "Outer ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 46C13 42 25 29 45 4V11C27 34 15 47-4 51Z",
+              "fill": "#B47DE1",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00fq",
+              "name": "Inner ring",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 52C13 48 29 31 45 16V19C31 34 14 51-4 55Z",
+              "fill": "#FFBFAB",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00fx",
+          "name": "Chemistry",
+          "x": 76,
+          "y": 608,
+          "content": "Chemistry",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00fy",
+          "name": "Separator",
+          "x": 76,
+          "y": 643,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00g6",
+          "name": "Mars surface",
+          "x": 20,
+          "y": 645,
+          "width": 42,
+          "height": 42,
+          "fill": "#843947",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00g2",
+              "name": "Rock strata",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 34L9 30L16 19L27 20L33 12L44 9V44H-2Z",
+              "fill": "#F0785E",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00g3",
+              "name": "Canyon",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36L9 32L17 22L27 23L35 15L44 12V14L36 17L28 25L18 24L10 34L-2 38Z",
+              "fill": "#FFC4A6",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00g7",
+          "name": "History",
+          "x": 76,
+          "y": 655,
+          "content": "History",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00g8",
+          "name": "Separator",
+          "x": 76,
+          "y": 690,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "frame",
+          "id": "rt00gg",
+          "name": "Neptune surface",
+          "x": 20,
+          "y": 692,
+          "width": 42,
+          "height": 42,
+          "fill": "#21447D",
+          "cornerRadius": 10,
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "path",
+              "id": "rt00ge",
+              "name": "Wind band",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-4 33C15 23 17 38 32 25S44 19 47 14V32C32 35 29 42 23 46L-4 45Z",
+              "fill": "#508DEB",
+              "fillRule": "nonzero"
+            },
+            {
+              "type": "path",
+              "id": "rt00gf",
+              "name": "Storm wake",
+              "x": 0,
+              "y": 0,
+              "width": 42,
+              "height": 42,
+              "viewBox": [
+                0,
+                0,
+                42,
+                42
+              ],
+              "geometry": "M-2 36C12 28 22 39 31 28S41 21 44 18V21C34 25 33 31 28 34C20 41 11 32-2 38Z",
+              "fill": "#ADF0FF",
+              "fillRule": "nonzero"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "rt00gh",
+          "name": "Calculus",
+          "x": 76,
+          "y": 702,
+          "content": "Calculus",
+          "fontSize": 17,
+          "fontWeight": "400",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#17151D"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00gi",
+          "name": "Separator",
+          "x": 76,
+          "y": 737,
+          "width": 294,
+          "height": 1,
+          "fill": "#EAE6EF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00gj",
+          "name": "Tab bar",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 87,
+          "fill": "#FFFFFF",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00gk",
+          "name": "Tab bar separator",
+          "x": 0,
+          "y": 757,
+          "width": 390,
+          "height": 1,
+          "fill": "#E9E9EC",
+          "cornerRadius": 0
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00gl",
+          "name": "Selected Study tab",
+          "x": 62,
+          "y": 766,
+          "width": 70,
+          "height": 30,
+          "fill": "#EFE9FF",
+          "cornerRadius": 15
+        },
+        {
+          "type": "path",
+          "id": "rt00gm",
+          "name": "Study tab icon",
+          "x": 87,
+          "y": 771,
+          "width": 20,
+          "height": 19,
+          "geometry": "M0 1Q6 .5 10 4Q14 .5 20 1V15Q14 14.5 10 18Q6 14.5 0 15ZM1.5 2.6V13.4Q6 13.3 9.2 15.5V5.4Q6 2.7 1.5 2.6ZM10.8 5.4V15.5Q14 13.3 18.5 13.4V2.6Q14 2.7 10.8 5.4Z",
+          "viewBox": [
+            0,
+            0,
+            20,
+            19
+          ],
+          "fill": "#171719",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt00gn",
+          "name": "Study tab label",
+          "x": 80,
+          "y": 796,
+          "content": "Study",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#4823A1"
+        },
+        {
+          "type": "path",
+          "id": "rt00go",
+          "name": "Devices tab icon",
+          "x": 280,
+          "y": 771,
+          "width": 25,
+          "height": 19,
+          "geometry": "M0 0H18V3H16.5V1.5H1.5V11.6H14V13.1H9.75V16H13.5V17.5H4.5V16H8.25V13.1H0ZM16 4H25V18H16ZM17.5 5.5V16.5H23.5V5.5Z",
+          "viewBox": [
+            0,
+            0,
+            25,
+            19
+          ],
+          "fill": "#63646B",
+          "fillRule": "nonzero"
+        },
+        {
+          "type": "text",
+          "id": "rt00gp",
+          "name": "Devices tab label",
+          "x": 270,
+          "y": 796,
+          "content": "Devices",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "fontFamily": "Arial Nova",
+          "textGrowth": "auto",
+          "fill": "#63646B"
+        },
+        {
+          "type": "rectangle",
+          "id": "rt00gq",
+          "name": "Home indicator",
+          "x": 128,
+          "y": 832,
+          "width": 134,
+          "height": 4,
+          "fill": "#171719",
+          "cornerRadius": 2
+        }
+      ]
+    }
+  ]
+}
