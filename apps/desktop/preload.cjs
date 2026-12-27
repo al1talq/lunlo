@@ -1,8 +1,13 @@
 'use strict'
 const { contextBridge, ipcRenderer } = require('electron')
 
-// Only the six local operations are visible to the sandboxed study view.
+// Keep the network listener and credentials outside the renderer.
 contextBridge.exposeInMainWorld('lunlo', {
+  phoneOn: () => ipcRenderer.invoke('study:phoneOn'),
+  phoneOff: () => ipcRenderer.invoke('study:phoneOff'),
+  phonePoll: () => ipcRenderer.invoke('study:phonePoll'),
+  phoneClaim: id => ipcRenderer.invoke('study:phoneClaim', id),
+  phoneRelease: () => ipcRenderer.invoke('study:phoneRelease'),
   onUnlock: listener => {
     ipcRenderer.removeAllListeners('study:unlocked')
     ipcRenderer.on('study:unlocked', () => listener())

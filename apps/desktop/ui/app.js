@@ -96,6 +96,7 @@ const local = () => s.spaces[current()]
 let browsing = null
 // One-shot opt-in. Quitting the app or leaving this space cancels it.
 let queued = null
+let phone = null, invitation = null
 function cancelQueue() {
   clearTimeout(queued?.timeout)
   queued = null
@@ -238,11 +239,11 @@ function runContent() {
           : lines
             ? count + ' of ' + sp.resources.length + ' opened'
             : 'Ready to study',
-        sp.task,
+        r.task ?? sp.task,
       ) +
       resume(sp) +
       (opening ? '' : lines) +
-      actions(primary('continue', 'Start focus', opening), btn('cancelPrep', 'Back', '', '', opening)) +
+      actions(primary('continue', r.phoneId && phone ? 'Start on PC' : 'Start focus', opening), btn('cancelPrep', 'Back', '', '', opening)) +
       materialTools()
     )
   }
@@ -258,7 +259,7 @@ function runContent() {
     '</div><h1 class="timer" tabindex="-1" role="timer">' +
     format(r.deadline - now()) +
     '</h1><p class="task">' +
-    esc(sp.task) +
+    esc(r.task ?? sp.task) +
     '</p>' +
     actions(
       expired() ? primary('finishTimer', 'Finish') : btn('exit', 'End early', 'ghost'),
@@ -342,7 +343,11 @@ function draw() {
     '<div class="grow"></div>' +
     tool('settings', 'Settings', 'settings', true) +
     '</header><section class="content" aria-label="Study space">' +
-    content() +
+    (invitation && !s.run
+      ? head('From your phone', subject(invitation.spaceId).name, invitation.task) +
+        meta(invitation.minutes + ' min · ' + subject(invitation.spaceId).resources.length + ' materials') +
+        actions(primary('phoneReady', 'Ready'), btn('phoneOff', 'Disconnect'))
+      : content()) +
     '</section><footer>' +
     (orbit ? orbitDock() : '') +
     '</footer>'
@@ -398,6 +403,11 @@ function show(name) {
       return present(
         name,
         'Settings',
+        (phone ? para(phone.secure ? 'Open on your phone' : 'Preview on this PC only') +
+          '<p id="phoneUrl">' + esc(phone.url) + '</p><strong id="phoneCode">' + esc(phone.code) + '</strong>' +
+          meta('Single-use code · Shares space names, first tasks and durations until disconnected.') +
+          btn('phoneOff', 'Disconnect')
+          : row('phoneOn', 'Connect phone', 'Share spaces for this visit · LAN requires TLS')) +
         meta('Saved on this PC') +
           toggle('Reduce motion', 'motion', s.motion) +
           toggle('Higher contrast', 'contrast', s.contrast) +
@@ -470,7 +480,7 @@ function show(name) {
         meta(esc(sp.name)) +
           (list || para('Add a link, file or app to open with Ready.')) +
           actions(btn('add', 'Add material', 'ghost')) +
-          (!s.run && list && window.lunlo.onUnlock
+          (!s.run && !phone && list && window.lunlo.onUnlock
             ? queued ? row('cancelQueue', 'Cancel next unlock') : row('queue', 'Open on next unlock', '', 'clock')
             : ''),
       )
@@ -534,12 +544,16 @@ async function register(index, kind, title, url) {
   }
   if (item) await saveMaterial(index, item)
 }
-async function launch(items, ready) {
+async function launch(items, ready, incoming) {
   const requests = items.map(M.intent)
   await commit(() => {
     if (ready) {
       s.mode = 'launch'
       s.run = { results: [] }
+      if (incoming) {
+        s.index = incoming.spaceId
+        Object.assign(s.run, { phoneId: incoming.id, task: incoming.task, minutes: incoming.minutes, pending: true })
+      }
     }
     s.run.results = s.run.results.filter((o) => !requests.some((x) => x.id === o.id)).concat(requests)
   })
@@ -548,6 +562,7 @@ async function launch(items, ready) {
   try {
     const results = await Promise.all(requests.map(M.launch))
     await commit(() => {
+      if (s.run.phoneId) s.run.pending = false
       s.run.results = s.run.results.map((o) => results.find((x) => x.id === o.id) || o)
     })
   } finally {
@@ -587,7 +602,7 @@ async function handle(a) {
         para('Keep Lunlo open in this space. The next time you unlock this PC today, Lunlo will open the saved materials once. The timer stays off.') +
         actions(btn('close', 'Cancel'), primary('armQueue', 'Set up unlock')))
     case 'armQueue': {
-      if (r || panel !== 'queue' || !sp.resources.length) return
+      if (r || phone || panel !== 'queue' || !sp.resources.length) return
       const expiry = new Date().setHours(24, 0, 0, 0)
       cancelQueue()
       queued = { index: s.index, expiry, timeout: setTimeout(() => {
@@ -695,6 +710,32 @@ async function handle(a) {
       }
       break
     }
+    case 'phoneOn':
+      try {
+        phone = await window.lunlo.phoneOn()
+        cancelQueue()
+        return show('settings')
+      } catch {
+        return feedback('Could not connect. Check the LAN address, certificate and port.')
+      }
+    case 'phoneOff':
+      await window.lunlo.phoneOff()
+      phone = invitation = null
+      break
+    case 'phoneReady': {
+      if (r || !invitation) return
+      const incoming = await window.lunlo.phoneClaim(invitation.id)
+      invitation = null
+      draw()
+      if (!incoming) return feedback('This request changed. Review it again.')
+      cancelQueue()
+      try {
+        await launch(subject(incoming.spaceId).resources, true, incoming)
+      } finally {
+        await window.lunlo.phoneRelease()
+      }
+      break
+    }
     case 'ready':
       if (r || s.mode !== 'study') return
       cancelQueue()
@@ -710,7 +751,7 @@ async function handle(a) {
     case 'continue':
       if (s.mode !== 'launch') return
       await commit(() => {
-        r.deadline = now() + sp.minutes * 60000
+        r.deadline = now() + (r.minutes ?? sp.minutes) * 60000
         s.mode = 'focus'
       })
       break
@@ -905,6 +946,39 @@ addEventListener('wheel', (e) => {
     dispatch(e.deltaY > 0 ? 'next' : 'previous')
   }
 })
+// A phone request can change a timer but cannot dispatch a native launch.
+let polling = false
+setInterval(async () => {
+  if (!phone || busy || polling) return
+  polling = true
+  const session = phone
+  try {
+    const update = await window.lunlo.phonePoll()
+    if (busy || session !== phone || !update) return
+    if (invitation?.id !== update.queued?.id) {
+      invitation = update.queued
+      if (invitation) cancelQueue()
+      draw()
+    }
+    const command = update.request
+    if (!command || s.run?.phoneId !== command.id) return
+    const start = command.type === 'start' && s.mode === 'launch'
+    const end = command.type === 'end' && s.mode === 'focus'
+    if (!(start || end)) return
+    await perform(async () => {
+      await commit(() => {
+        s.run.deadline = command.deadline
+        s.mode = start && !expired() ? 'focus' : 'complete'
+      })
+      browsing = null
+      draw()
+    })
+  } catch {
+    feedback('Phone connection interrupted. Check Settings.')
+  } finally {
+    polling = false
+  }
+}, 600)
 motion.onchange = prefs
 setInterval(() => {
   if (s.mode !== 'focus' || busy) return

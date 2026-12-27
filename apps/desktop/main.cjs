@@ -4,7 +4,7 @@ const path = require('node:path')
 const { createStore } = require('./native/store.cjs')
 const { entry, serve, allowedSender } = require('./host.cjs')
 
-let win
+let win, winCleanup
 let closing = false
 const pending = new Set()
 app.setAppUserModelId('com.lunlo.desktop')
@@ -42,7 +42,7 @@ let ticker
 function syncProgress(state) {
   clearInterval(ticker)
   const end = state?.run?.deadline
-  const duration = state?.spaces?.[state.index]?.minutes * 60000
+  const duration = (state?.run?.minutes ?? state?.spaces?.[state.index]?.minutes) * 60000
   if (state?.mode !== 'focus' || !Number.isSafeInteger(end) || !(duration > 0 && duration <= 7200000)) {
     win.setProgressBar(-1)
     win.flashFrame(false)
@@ -61,7 +61,10 @@ function syncProgress(state) {
 }
 
 function connect(store) {
-  const arities = { load: 0, save: 1, pick: 1, register: 1, open: 2, forget: 1 }
+  const phone = require('./native/handoff.cjs').phoneBridge()
+  Object.assign(store, phone)
+  winCleanup = () => phone.phoneOff()
+  const arities = { phoneOn: 0, phoneOff: 0, phonePoll: 0, phoneClaim: 1, phoneRelease: 0, load: 0, save: 1, pick: 1, register: 1, open: 2, forget: 1 }
   for (const [method, arity] of Object.entries(arities)) {
     ipcMain.handle('study:' + method, async (event, ...args) => {
       if (closing || !allowedSender(event, win) || args.length !== arity) throw new Error('Request refused.')
@@ -69,7 +72,11 @@ function connect(store) {
       pending.add(job)
       try {
         const value = await job
-        if (method === 'load' || method === 'save') syncProgress(method === 'load' ? value : args[0])
+        if (method === 'load' || method === 'save') {
+          const state = method === 'load' ? value : args[0]
+          phone.observe(state)
+          syncProgress(state)
+        }
         return value
       } catch {
         // Never return filesystem errors or paths through IPC.
@@ -107,7 +114,7 @@ async function boot() {
     }
   })
   win.on('focus', () => win.flashFrame(false))
-  win.on('closed', () => clearInterval(ticker))
+  win.on('closed', () => { clearInterval(ticker); winCleanup() })
   win.webContents.on('will-navigate', event => event.preventDefault())
   win.webContents.on('will-attach-webview', event => event.preventDefault())
   win.webContents.on('render-process-gone', (_event, details) => {

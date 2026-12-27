@@ -56,6 +56,8 @@ export async function load() {
   if (['launch', 'focus', 'complete'].includes(mode)) {
     if (
       !spaces[index].name ||
+      (run?.phoneId !== undefined && (!validId(run.phoneId) || !string(run.task, 92) ||
+        !run.task.trim() || !Number.isInteger(run.minutes) || run.minutes < 15 || run.minutes > 120)) ||
       !Array.isArray(run?.results) ||
       !run.results.every(
         (o) =>
