@@ -156,3 +156,15 @@ test('valid actions are forwarded once and desktop details and callback errors s
     await denied(await request('/action', { version: 1, type: 'start', id }, auth), 409)
   }
 })
+
+test('authenticated reads and writes supply the PC clock without changing the state payload', async t => {
+  const { request, pair } = await setup(t)
+  const auth = await pair()
+  for (const [path, body] of [['/state', undefined], ['/action', prepare]]) {
+    const before = Date.now()
+    const response = await request(path, body, auth)
+    const time = Number(response.headers.get('X-Lunlo-Time'))
+    assert.ok(time >= before && time <= Date.now())
+    assert.deepEqual(await response.json(), state)
+  }
+})

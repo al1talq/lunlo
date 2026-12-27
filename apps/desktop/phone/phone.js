@@ -24,6 +24,8 @@ let snapshot = null
 let selected = null
 let busy = false
 let pending = null
+// Anchor the countdown to the PC clock, then advance with elapsed browser time.
+let pcOffset = null
 
 function show(view) {
   for (const panel of [pair, home, draft, session]) panel.hidden = panel !== view
@@ -62,7 +64,8 @@ function listSpaces() {
 function tick() {
   const prep = snapshot?.preparation
   if (prep?.status !== 'focus') return
-  const seconds = Math.max(0, Math.ceil((prep.deadline - Date.now()) / 1000))
+  const now = pcOffset === null ? Date.now() : performance.now() + pcOffset
+  const seconds = Math.max(0, Math.ceil((prep.deadline - now) / 1000))
   timer.textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0')
   byId('end').hidden = seconds === 0
   byId('message').textContent = seconds ? '' : 'Checking the end time with your PC…'
@@ -103,6 +106,10 @@ async function request(path, body) {
     cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(7000)
   })
   if (!response.ok) throw response.status
+  if (path !== '/pair') {
+    const pcTime = Number(response.headers.get('X-Lunlo-Time'))
+    pcOffset = Number.isSafeInteger(pcTime) && pcTime > 0 ? pcTime - performance.now() : null
+  }
   return response.json()
 }
 
@@ -127,16 +134,17 @@ async function sync(action, code) {
     if (changed || recovered || action) error.textContent = ''
     // Start and end return before Windows acknowledges the timer change.
     if (['start', 'end'].includes(action?.type)) {
-      pending = { id: action.id, status: snapshot.preparation.status, until: Date.now() + 10000 }
+      pending = { id: action.id, status: snapshot.preparation.status, until: performance.now() + 10000 }
     }
     const prep = next.preparation
     if (pending && (prep?.id !== pending.id || prep.status !== pending.status)) pending = null
-    if (pending && Date.now() >= pending.until) {
+    if (pending && performance.now() >= pending.until) {
       pending = null
       error.textContent = 'Windows hasn’t confirmed the timer change. Check your PC.'
     }
     snapshot = next
     if (changed || action) render()
+    else tick()
   } catch (status) {
     if (status === 401) {
       sessionStorage.removeItem('lunlo')
