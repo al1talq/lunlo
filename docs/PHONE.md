@@ -10,6 +10,8 @@ The browser companion runs inside the Windows app. It shares a timer and a singl
 4. Review any failed launches on the PC. Choose **Start focus** on the phone page. Both screens use the same deadline. End early with confirmation or let time run out. Finish on Windows and save an optional note.
 5. **Settings → Disconnect** stops the listener and revokes access. Closing just the tab does not revoke access. To pair again after closing the tab, losing the code or five incorrect attempts, disconnect and reconnect from Windows.
 
+After the fifth incorrect code the phone pauses pairing immediately. In PC Settings choose **Disconnect**, then **Connect phone**. Open the displayed address again, even if it looks the same, and use the new code.
+
 ## On a private network
 
 This developer setup needs a private IPv4 address assigned to the PC and a TLS certificate trusted by the phone with that IP in its subject alternative names. Keep the PEM key outside the repository and readable only by its owner. Do not bypass certificate warnings. Use a trusted private network with both devices connected and TCP 4173 reachable from the phone. No port forwarding is needed.
@@ -27,7 +29,7 @@ Alternatively launch the unpacked `dist\win-unpacked\Lunlo.exe` in that shell. U
 
 ## Local contract v1
 
-- The listener starts only on request. One successful JSON POST to `/pair` with an eight-digit string field `code` returns a random bearer token. The phone keeps it in session storage. A refresh in the same tab can resume. A new listener needs a new pairing.
+- The listener starts only on request. One successful JSON POST to `/pair` with an eight-digit string field `code` returns a random bearer token. The phone keeps it in session storage. A refresh in the same tab can resume when session storage is available. When storage is blocked the phone shows a warning and keeps access in memory only until the page closes or reloads. A new listener needs a new pairing.
 - Authenticated GET `/state` and POST `/action` return version 1, assigned spaces (planet slot, revision, name, first task, minutes) and an optional preparation. A preparation carries its ID, slot, task, minutes, observed status and optional UTC epoch millisecond deadline. Names and tasks are shared as typed. Keep sensitive text out of those fields. Notes, resource lists and launch targets stay on Windows.
 - Prepare requires the current revision, 1–92 characters of task text, an integer duration of 15–120 minutes and a null replacement ID or the exact queued ID after confirmation. Editing the setup invalidates the queue. Cancel requires its ID. Pending requests expire at PC local midnight, disconnect or app exit. Connecting cancels local next-unlock preparation and disables it while connected.
 - Windows claims the displayed ID once and persists launch intents before opening local registrations. The phone sees queued, ready, partial or failed. Details remain on the PC. Start and end requests carry the matching ID. The phone waits for Windows to save the timer change. Check Windows if confirmation fails. Windows sets the deadline. The phone uses the PC time in the `X-Lunlo-Time` response header (Unix milliseconds) on each successful state or action request. It counts elapsed time between updates and resynchronizes on reconnect. Network delays can make the display lag briefly. Keep the PC clock accurate.

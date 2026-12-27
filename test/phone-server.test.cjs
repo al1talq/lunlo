@@ -97,7 +97,8 @@ test('only one concurrent pairing succeeds, credentials required, close revokes 
 test('five failed guesses lock pairing until restart', async t => {
   const { request, code } = await setup(t)
   const wrong = code === '00000000' ? '00000001' : '00000000'
-  for (let i = 0; i < 5; i++) await denied(await request('/pair', { code: wrong }), 401)
+  for (let i = 0; i < 4; i++) await denied(await request('/pair', { code: wrong }), 401)
+  await denied(await request('/pair', { code: wrong }), 429)
   await denied(await request('/pair', { code }), 429)
 })
 

@@ -11,10 +11,11 @@ async function run() {
   const service = handoff()
   const spaces = [{ name: 'Chemistry', task: 'Review', minutes: 25, resources: [] }]
   service.observe({ spaces })
-  const server = await startPhoneServer({
+  const start = () => startPhoneServer({
     host: '127.0.0.1', port: 0, phoneDir: join(__dirname, '../apps/desktop/phone'),
     snapshot: service.snapshot, action: service.action
   })
+  let server = await start()
   let browser
   try {
     browser = await chromium.launch()
@@ -28,6 +29,18 @@ async function run() {
       const wallClock = Date.now
       Date.now = () => wallClock() + 3600000
     })
+    await phone.goto('http://127.0.0.1:' + server.port)
+    const wrong = server.code === '00000000' ? '00000001' : '00000000'
+    for (let attempt = 1; attempt <= 5; attempt++) {
+      await phone.fill('#code', wrong)
+      const response = phone.waitForResponse(r => r.url().endsWith('/pair'))
+      await phone.tap('#pair button')
+      assert.equal((await response).status(), attempt === 5 ? 429 : 401)
+    }
+    await phone.getByText(/five incorrect codes/i).waitFor()
+    assert.equal(await phone.isDisabled('#pair button'), true)
+    await server.close()
+    server = await start()
     await phone.goto('http://127.0.0.1:' + server.port)
     await phone.fill('#code', server.code)
     await phone.tap('#pair button')
@@ -85,8 +98,22 @@ async function run() {
     assert.equal(await phone.isVisible('#draft'), false)
     assert.match(await phone.innerText('#error'), /changed/)
     assert.equal(service.poll().queued, null)
+    await server.close()
+    server = await start()
+    await phone.addInitScript(() => {
+      Object.defineProperty(window, 'sessionStorage', {
+        get() { throw new DOMException('Storage blocked', 'SecurityError') }
+      })
+    })
+    await phone.goto('http://127.0.0.1:' + server.port)
+    await phone.fill('#code', server.code)
+    await phone.tap('#pair button')
+    await phone.waitForSelector('#spaces button')
+    await phone.waitForSelector('#storageWarning')
+    await phone.reload()
+    await phone.waitForSelector('#pair button')
     assert.deepEqual(errors, [])
-    console.log('PASS Chromium pairing, Prepare, focus, clock skew, offline recovery, reload, early exit and defaults')
+    console.log('PASS Chromium lockout recovery, storage-disabled pairing, Prepare, focus, clock skew, offline recovery, reload, early exit and defaults')
   } finally {
     await browser?.close()
     await server.close()
