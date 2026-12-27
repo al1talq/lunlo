@@ -6,7 +6,7 @@ Status: requirements to verify during implementation, not guarantees of existing
 
 | Scenario | Required behavior |
 | --- | --- |
-| PC sleeping, locked, or disconnected | Persist pending preparation; launch only when eligible after unlock or Ready; show waiting state |
+| PC sleeping, locked, or disconnected | Keep the synced routine and show PC availability. Expire unclaimed Ready requests so a later reconnect requires a fresh Ready. |
 | Duplicate delivery or unlock | Reuse operation IDs and the local launch ledger; do not automatically relaunch completed resources |
 | Crash during a native launch | Mark uncertain results unknown; ask for explicit retry instead of claiming exactly-once OS execution |
 | Missing file or uninstalled app | Report the failed item, continue independent resources, offer remapping |

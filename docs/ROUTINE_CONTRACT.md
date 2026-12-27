@@ -1,34 +1,37 @@
 # Proposed routine contract
 
-## Author and send
+## Author and sync
 
-The phone saves reusable spaces with a title, a default task, and optional ordered, labeled HTTPS links. Reject links containing credentials. A routine contains ordered, timed study blocks that reference saved space revisions and may include timed breaks. An optional planned start appears in the schedule. Windows **Ready** starts the routine.
-
-**Send** captures one immutable routine revision, including the block order, durations, planned start, and each study block’s task and links. The handoff identifies the account, phone, target PC, active pairing, routine revision, and operation. Edits after Send require a new revision and explicit Send.
+The phone saves reusable spaces with a title, a default task, and optional ordered, labeled HTTPS links. Reject links containing credentials. A routine contains ordered, timed study blocks that reference saved space revisions and may include timed breaks. An optional planned start informs the schedule and reminders.
 
 The phone approves a named Windows PC on the same account without a pairing code. The pairing survives restarts and network changes. Either app can revoke it. Reapproval creates a new pairing ID.
 
-## Delivery and replacement
+The phone saves edits locally and syncs each complete plan revision. A revision is immutable and includes the block order, durations, planned start, and each study block’s task and links. Record the local study date, time zone, and absolute end-of-day expiration at creation. A planned start must precede expiration. Edits to the same study day's plan and delivery retries preserve that deadline.
 
-- **Saved on this phone** means the draft is stored locally and Send has yet to be confirmed.
-- **Pending send** means the student confirmed Send while offline. The phone retries on reconnect with the original operation ID and deadline.
-- **Waiting for PC** means the service accepted the handoff and is waiting for the PC to acknowledge it. Show the PC’s last known connectivity.
-- **Received on PC** means Windows acknowledged the stored revision. It remains eligible for Ready.
+- **Saved on this phone** means the latest edit is durable locally.
+- **Waiting for PC** means the service accepted the latest revision and is waiting for the PC to acknowledge it.
+- **Synced to [PC]** means Windows acknowledged storing the latest revision. Show the PC’s connectivity separately. On Windows, show the last sync time with the displayed plan.
 
-At Send confirmation, set expiry to the end of the student’s local study day and record the time zone and UTC deadline. A planned start must precede that deadline. Reconnect and retries preserve the original deadline. Windows reconciles current state and validates the pairing before claiming a handoff or taking another routine action.
-
-Keep one queued handoff per PC. Explicit replacement names the expected handoff and revision under the same active pairing. Atomically cancel the old handoff and queue the replacement. Only an unclaimed, unexpired handoff under an active pairing is eligible. Revocation invalidates queued handoffs, and reapproval accepts only new sends under the new pairing ID.
+Keep one current plan per pair. Publish a newer revision against its expected predecessor, and retry the same payload and operation ID after transport failures. A superseded revision becomes ineligible for a new run. If Windows sees a newer service revision at Ready, refresh the displayed plan and ask the student to choose Ready again. Revocation invalidates undelivered revisions and pending actions. The new pairing starts with an empty queue.
 
 ## Ready and Next
 
-Windows **Ready** claims the queued revision and starts its first block. A study block displays its captured task and saved links and requests a launch for any links it has. A break starts its timer. Leave unrelated windows and tabs alone.
+**Ready** on either device requests a run for an exact revision under the active pairing. Phone Ready first syncs the latest complete revision. A start request expires after a short server-recorded deadline if Windows has yet to claim it. Windows claims an eligible revision before applying side effects and verifies that the request is still in time. On an expired or unreachable start, show the saved plan and offer Ready again.
 
-Windows **Next** can deliberately finish the current block early or proceed after its timer expires. It starts exactly one following block. The routine ends when the final block expires or is deliberately finished early. Persist each started block’s absolute deadline across restart and reconnect.
+Atomically create one run for competing Ready actions targeting the same revision while a start or run is active. Return that run’s ID and current result to both clients. Replaying the original operation returns its recorded result even after the run ends. A deliberate restart of a finished routine requires a fresh Ready action confirmed against the current state.
 
-Validate device identity, active pairing, target PC, revision, and transition eligibility before applying an action. Next includes the expected current block. Replaying an operation ID with the same payload returns the recorded result. Reusing that ID with a different payload returns a conflict. Windows records launch intent before opening links and reports outcomes for each link. After a crash, report an uncertain launch as `unknown` and leave the link available for manual use.
+A study block displays its captured task and requests a launch for its approved resources. A break starts its timer. Windows records launch intent before requesting each open and reports each outcome. After a crash, report uncertain launches as `unknown` and leave resources available to open manually. Preserve unrelated tabs and windows.
+
+Windows **Next** includes the expected current block and advances exactly once. Each started block keeps its absolute deadline through restart and reconnect. The final block’s end completes the run. Edits during a run preserve its captured order and resources.
 
 ## Native focus protection
 
-A routine allows one optional native protection start for the whole routine. It requires platform authorization and an explicit foreground action on the phone. Report protection as applied after the device confirms enforcement and registers its own fixed local end time.
+If selected in the plan, Ready requests one protection start for the run. Bind that request to the account, pairing, target phone, run ID, and an absolute confirmation deadline. A notification may bring the student to Lunlo for authorization or confirmation. Opening Lunlo retrieves the same pending request. Replays and reconnects reuse the request and its deadlines.
 
-Ready, Next, study block expiry, and breaks leave that protection deadline fixed. The phone clears protection at the deadline or on explicit local early exit, including while offline. When a device learns the pairing was revoked, it clears associated protection and rejects further routine actions under that pairing.
+The phone validates the pairing, run, and deadlines before applying supported protection. Show applied status after the phone reports that enforcement and local expiry are armed. Stamp one fixed protection end time for the run and preserve it through late confirmation, session changes, and retries. Use separate reported states for protection and the Windows timer. An elapsed deadline and confirmed cleanup are distinct observations.
+
+Provide a local early exit and verify expiry while offline. After learning that the pairing was revoked, clear associated protection and reject new actions. Reconcile observed state on reconnect. [Native feasibility](FOCUS_FEASIBILITY.md)
+
+## Reminders
+
+Schedule opted-in phone notifications for the plan revision, replacing pending notifications when the planned time changes. Cancel pending reminders when the run starts or the plan is canceled. Skip elapsed reminders and open the current plan from an older notification. Notification delivery leaves run and protection state unchanged.

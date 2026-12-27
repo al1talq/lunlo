@@ -19,15 +19,15 @@ These independent investigations establish feasibility before building the compl
 
 4. Version the shared contracts and define compatibility and validation fixtures.
 5. Build authenticated device registration, one-time approval without a pairing code, durable synchronization, and reconnect reconciliation. Verify pairing persistence and revocation using installed clients. [Synchronization issue](https://github.com/al1talq/lunlo/issues/5)
-6. Build phone-side study space creation and a routine composer with editable session durations. Send a whole ordered routine to the paired Windows companion and prove **Ready** and **Next session** before adding automation. [Study routine specification](STUDY_ROUTINES.md)
-7. Integrate foreground phone focus activation, observed device status, local expiration, and early exit.
+6. Build phone-side study space creation and a routine composer with editable session durations. Synchronize phone edits to the paired Windows companion and prove **Ready** on both devices and **Next session** on Windows. Add opt-in phone reminders. [Connected study specification](CONNECTED_STUDY.md)
+7. Integrate the phone protection request from PC Ready, any foreground phone confirmation, observed device status, local expiration, and early exit.
 
 Exit gate for native integration: a student can build a multi-subject routine before arriving at their PC and advance it on Windows with no AI dependency. Verify the handoff and posted status through disconnect and reconnect on physical iPhone and Android devices.
 
 ## Milestone 3: Validate with students
 
 8. Add short push-to-talk preparation and ambiguity handling, preserving manual fallback.
-9. Add supported-browser short-form restrictions and regression coverage for educational videos.
+9. Prove supported-browser short-form restrictions, including Instagram Reels, and verify ordinary posts, messaging, and educational videos remain accessible.
 10. Finish onboarding, permission recovery, privacy/account deletion, and public distribution readiness; run the student beta before public release.
 
 ## Student beta

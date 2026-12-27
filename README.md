@@ -21,10 +21,10 @@ The preview's temporary access code and browser timer are specific to the protot
 ## Planned experience
 
 1. Save reusable study spaces with the resources and first task for each class.
-2. Build a routine on the phone with timed sessions and optional breaks, then send it to the paired PC.
-3. Choose **Ready** on Windows to begin. Use **Next session** on the PC to work through the plan.
-4. Enable optional phone protection once in the phone app where supported.
-5. Finish with a short note about where to begin next time. [Study routine specification](docs/STUDY_ROUTINES.md)
+2. Build a routine on the phone with timed sessions, optional breaks, and phone reminders. Lunlo syncs the plan to the paired PC.
+3. Choose **Ready** on either device to begin. Use **Next session** on Windows to work through the plan.
+4. Choose optional phone protection where supported and confirm on the phone if prompted.
+5. Finish with a short note about where to begin next time. [Connected study specification](docs/CONNECTED_STUDY.md)
 
 ## Project references
 
