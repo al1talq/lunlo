@@ -45,4 +45,5 @@ Use short-lived branches and focused pull requests after the initial foundation 
 ## Team coordination and Graphify
 
 - The Lead owns the contract, integration, and GitHub pull request. Give each worker explicit paths and keep one active writer per path. Use Sol for implementation and QA by default. Keep Astra use exceptional to protect the project's Codex usage budget.
+- Keep each agent on its current model during an assignment. Choose **Keep current model** on advisory prompts. Switch only when availability, a hard usage limit, or a specific unresolved blocker makes it necessary. Record why the change was needed.
 - Use Graphify for codebase questions and to refresh the local source graph after structural changes. Follow the installed graphify skill. Use the code-only extraction documented in [Development](docs/DEVELOPMENT.md) for routine work.

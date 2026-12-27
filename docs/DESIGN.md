@@ -10,6 +10,16 @@ Use a quiet space theme: deep navy, warm white, muted lavender, and a small moon
 
 The companion may acknowledge preparation and completion. Keep it still during focus. Avoid animated star fields behind reading content, reward loops, streak pressure, and extra reasons to check the phone.
 
+## Mobile home screen
+
+The first concept shows sample classes and device status in a 390 × 844 phone frame. [Rendered preview](../design/mobile-home/mobile-home.png) · [Editable Pencil canvas](../design/mobile-home/mobile-home.pen)
+
+Start with Lunlo's name, a small device-status label, and an open **Welcome back** area above the workspace list. Keep the upper area on the night-sky background with a sparse, static field of stars. Leave quiet space around the greeting and keep stars low contrast behind text.
+
+Give each saved class a rounded block with its own illustrated planet. Show the class name and its next task in a consistent reading order. The title and action communicate what the block does, and the planet helps students recognize it. Keep the blocks to the workspace section and leave room for native navigation and accessibility text sizes.
+
+Use Comic Sans MS in the concept for the greeting and workspace text. The preview can render with the locally installed font. App distribution requires separate font rights before bundling it. [Microsoft font redistribution guidance](https://learn.microsoft.com/en-us/typography/fonts/font-faq)
+
 ## Information hierarchy
 
 Preparation: class setup, first task, selected resources, duration, and one clear action.
