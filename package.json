@@ -13,7 +13,8 @@
     "test:packaged": "node test/packaged.cjs",
     "pack": "electron-builder --win --x64 --dir",
     "dist": "electron-builder --win nsis --x64 --publish never",
-    "postinstall": "install-electron"
+    "build:phone": "npm --prefix website run build:phone",
+    "postinstall": "install-electron && npm --prefix website ci --include=dev && npm run build:phone"
   },
   "devDependencies": {
     "electron": "45.8.2",
