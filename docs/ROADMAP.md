@@ -1,23 +1,28 @@
 # Roadmap
 
-Status: planning foundation. GitHub issues are the execution queue; this document explains ordering and release gates.
+GitHub issues are the execution queue. This roadmap tracks the browser prototype and the installed app release gates.
+
+## Browser prototype
+
+The [browser prototype](BROWSER_PROTOTYPE.md) exercises class setup, Prepare, Ready, timer, and notes. The installed app milestone starts with persistent device pairing and carries those flows into the apps. [Handoff issue](https://github.com/al1talq/lunlo/issues/6)
 
 ## Milestone 1: Prove platform capabilities
 
 1. Prove physical-iPhone selection, authorization, shields, local expiration, and early exit. Record supported OS/duration constraints and distribution entitlement steps.
 2. Prove approved Windows link, file, and app launching on unlock/Ready, including replay and crash recovery. Confirm native toolchain prerequisites.
 3. Prove Chrome/Edge native messaging, tab grouping, site restrictions, and cleanup after reconnect/restart.
+Evaluate Android app protection, permission recovery, offline expiry, and early exit on a physical Android device. Check current distribution requirements before choosing an enforcement approach.
 
 These independent investigations establish feasibility before building the complete interface. A feasibility result must include reproducible evidence and limitations; it is not a public-ready feature.
 
 ## Milestone 2: Connect the study flow
 
 4. Version the shared contracts and define compatibility and validation fixtures.
-5. Build authenticated durable synchronization with ownership policies and reconnect reconciliation.
+5. Build authenticated device registration, one-time approval without a pairing code, durable synchronization, and reconnect reconciliation. Verify pairing persistence and revocation using installed clients. [Synchronization issue](https://github.com/al1talq/lunlo/issues/5)
 6. Build saved workspace authoring, local resource registration, preparation queue, and first-task display.
 7. Integrate foreground phone focus activation, observed device status, local expiration, and early exit.
 
-Exit gate: a manually selected saved setup works end to end on a physical iPhone and Windows computer, with truthful partial states and no AI dependency.
+Exit gate for native integration: a manually selected saved setup works end to end on physical iPhone and Android devices paired with Windows, with truthful partial states and no AI dependency.
 
 ## Milestone 3: Validate with students
 
