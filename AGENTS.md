@@ -48,3 +48,9 @@ Use short-lived branches and focused pull requests after the initial foundation 
 ## Inherited workspace instruction
 
 When explicitly invoked with `/graphify`, read and use the installed graphify skill before doing anything else. Do not manufacture a graph or install graph tooling for unrelated repository setup work.
+
+## Model choice and usage
+
+Before each assignment, the Leader and every agent should choose the least expensive available model and reasoning level that can reliably meet the acceptance criteria. Use shell tools for mechanical checks, a lightweight model with low reasoning for routine edits and triage, and a standard coding model for implementation and tests. Reserve stronger models or high reasoning for complex cross-device changes, high-risk decisions or a specific blocker. Explain any escalation. Keep the choice stable during the task. If the session cannot switch models, say so and limit duplicate work.
+
+Check available usage before starting another substantial task. Save tested work in small commits and push early. For authorized merges, verify main while sufficient usage remains. Leave a buffer for tests and a handoff. Never merge failing changes to meet a quota.

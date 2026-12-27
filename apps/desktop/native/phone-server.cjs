@@ -140,7 +140,9 @@ async function startPhoneServer({ host, port, tls, phoneDir, snapshot, action })
       if (!command) return fail(400, 'Invalid action')
     }
     try {
-      json(200, publicState(state ? snapshot() : action(command)))
+      const current = publicState(state ? snapshot() : action(command))
+      res.setHeader('X-Lunlo-Time', String(Date.now()))
+      json(200, current)
     } catch {
       fail(409, 'Refresh and try again')
     }
