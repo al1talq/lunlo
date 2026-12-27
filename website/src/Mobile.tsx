@@ -7,6 +7,9 @@ import { Globe, PlanetPicker, PlanetStage } from './PlanetPicker';
 import { nextPlanet, planetFor, type Planet } from './planets';
 import { useStudyStore, clock, dayAt, type Session, type Data } from './studyStore';
 
+import type { Phone, PhoneView, Space } from './phoneClient';
+
+type Link = { client: Phone; view: PhoneView };
 const tabs = { Study: LayoutGrid, Activity: History, Settings };
 type Tab = keyof typeof tabs | 'Profile' | 'Devices';
 type Panel = 'Study spaces' | 'New space' | 'Change planet' | 'Prepare' | 'Resume note' | 'End focus?' | 'Focus complete' | 'Break complete';
@@ -193,7 +196,7 @@ function Activity({ history }: { history: Session[] }) {
 
 type SettingsProps = { data: Data; patch: (changes: Partial<Data>) => void };
 
-function Devices({ data, patch, back }: SettingsProps & { back: () => void }) {
+function Devices({ data, patch, back, link }: SettingsProps & { back: () => void; link?: Link }) {
   const [device, setDevice] = useState<'phone' | 'pc' | null>(null);
   const [confirming, setConfirming] = useState(false);
   const close = () => { setDevice(null); setConfirming(false); };
@@ -206,7 +209,7 @@ function Devices({ data, patch, back }: SettingsProps & { back: () => void }) {
     {(['phone', 'pc'] as const).map(id => data[id] && (
       <button className="mobile-row setting-row" key={id} onClick={() => setDevice(id)} aria-haspopup="dialog">
         {id === 'phone' ? <Smartphone/> : <Monitor/>}
-        <span><strong>{data[id]}</strong><small>{id === 'phone' ? 'This device' : 'Saved PC'}</small></span>
+        <span><strong>{data[id]}</strong><small>{id === 'phone' ? 'This device' : link ? link.view.offline ? 'Unavailable' : 'Connected' : 'Saved PC'}</small></span>
         <ChevronRight size={18}/>
       </button>
     ))}
@@ -225,7 +228,8 @@ function Devices({ data, patch, back }: SettingsProps & { back: () => void }) {
           <label>Device name<input required pattern=".*\S.*" name="deviceName" maxLength={36} defaultValue={name}/></label>
           <button className="wide icy">Save changes</button>
         </form>
-        {device === 'pc' && <button className="wide disconnect" onClick={() => setConfirming(true)}>
+        {device === 'pc' && link && <p>To revoke access, open Settings on Windows and choose Disconnect.</p>}
+        {device === 'pc' && !link && <button className="wide disconnect" onClick={() => setConfirming(true)}>
           <Unlink size={17}/>Disconnect device
         </button>}
       </>}
@@ -317,8 +321,12 @@ function Preferences({ data, patch, openDevices, profile = false, today }: Setti
   </section>;
 }
 
-export function Mobile() {
-  const { data, patch, finish, saveSpace } = useStudyStore();
+export function Mobile({ link }: { link?: Link }) {
+  const { data, patch, finish, saveSpace, record } = useStudyStore();
+  const snap = link?.view.snapshot;
+  const prep = snap?.preparation;
+  const [choice, setChoice] = useState<Space | null>(null);
+  const current = snap?.spaces.find(item => item.id === prep?.spaceId) ?? snap?.spaces.find(item => item.id === choice?.id) ?? snap?.spaces[0];
   const [tab, setTab] = useState<Tab>('Study');
   const [deviceOrigin, setDeviceOrigin] = useState<Tab>('Settings');
   function openDevices() {
@@ -327,13 +335,17 @@ export function Mobile() {
   }
   const [panel, setPanel] = useState<Panel | null>(null);
   const [now, setNow] = useState(Date.now);
-  const { timer, pc, space, duration, notes, history, sound, vibration, goal } = data;
+  const { timer, pc, duration, notes, history, sound, vibration, goal } = data;
+  const space = current?.name ?? data.space;
   const [draft, setDraft] = useState<Planet>('Moon');
   const [editingSpace, setEditingSpace] = useState(space);
   const [problem, setProblem] = useState('');
   const planet = panel === 'New space' || panel === 'Change planet' ? draft : planetFor(data.themes, space);
   const close = () => setPanel(null);
-  const remaining = timer ? timer.paused ?? Math.max(0, Math.ceil((timer.end - now) / 1000)) : duration * 60;
+  const active = prep?.status === 'focus';
+  const ready = prep && ['ready', 'partial', 'failed'].includes(prep.status);
+  const sharedSeconds = active && prep.deadline && link ? Math.max(0, Math.ceil((prep.deadline - link.view.now) / 1000)) : null;
+  const remaining = sharedSeconds ?? (prep && prep.status !== 'complete' ? prep.minutes * 60 : timer ? timer.paused ?? Math.max(0, Math.ceil((timer.end - now) / 1000)) : prep?.status === 'complete' ? 0 : duration * 60);
   const today = minutesOf(history.filter(item => onDay(item, new Date(now))));
   useEffect(() => {
     document.title = 'Lunlo · ' + tab;
@@ -355,6 +367,16 @@ export function Mobile() {
     return () => { clearInterval(interval); window.removeEventListener('focus', tick); };
   }, [timer, sound, vibration, finish]);
 
+  useEffect(() => {
+    if (prep?.status !== 'complete' || !prep.deadline || !prep.completedAt) return;
+    const start = prep.deadline - prep.minutes * 60000;
+    const seconds = Math.max(0, Math.floor((prep.completedAt - start) / 1000));
+    if (record({ preparationId: prep.id, space, start, seconds })) {
+      if (sound) chime();
+      if (vibration && canVibrate) navigator.vibrate([100, 80, 100]);
+    }
+  }, [prep, record, sound, space, vibration]);
+
   function startTimer(isBreak: boolean) {
     const start = Date.now();
     const seconds = (isBreak ? data.breakMinutes : duration) * 60;
@@ -375,7 +397,39 @@ export function Mobile() {
     }
   }
 
-  const actions = [
+  function selectSpace(item?: Space) {
+    if (!item) return setPanel('Study spaces');
+    setChoice(item);
+    setPanel('Prepare');
+  }
+  const sharedIds = [
+    'spaces', active ? 'end' : prep?.status === 'queued' ? 'cancel' : 'openPrepare',
+    ready ? 'start' : undefined, undefined
+  ];
+  const sharedDisabled = [
+    false,
+    link?.view.disabled || !!ready || prep?.status === 'complete' || (active && !remaining),
+    link?.view.disabled || active || prep?.status === 'queued',
+    !current
+  ];
+  const connectedActions = [
+    { label: 'Study spaces', Icon: LayoutGrid, action: () => setPanel('Study spaces') },
+    { label: prep?.status === 'queued' ? 'Cancel' : active ? 'End focus' : 'Prepare', Icon: ListChecks,
+      action: () => {
+        if (active) setPanel('End focus?');
+        else if (prep?.status === 'queued') void link?.client.sync({ type: 'cancel', id: prep.id });
+        else selectSpace(current);
+      } },
+    { label: prep?.status === 'complete' ? 'Break' : active ? 'Focusing' : 'Focus', Icon: Scan, action: () => {
+      if (ready && prep) {
+        if (sound) prepareAudio();
+        void link?.client.sync({ type: 'start', id: prep.id });
+      } else if (prep?.status === 'complete') startTimer(true);
+      else if (!prep) selectSpace(current);
+    } },
+    { label: 'Resume note', Icon: NotebookPen, action: () => setPanel('Resume note') },
+  ];
+  const actions = link && !timer ? connectedActions : [
     { label: 'Study spaces', Icon: LayoutGrid, action: () => setPanel('Study spaces') },
     { label: timer?.isBreak ? 'End break' : timer ? 'End focus' : 'Prepare', Icon: ListChecks, action: () => timer?.isBreak ? patch({ timer: null }) : setPanel(timer ? 'End focus?' : 'Prepare') },
     { label: timer ? timer.paused !== undefined ? 'Resume' : 'Pause' : 'Focus', Icon: timer ? timer.paused !== undefined ? Play : Pause : Scan, action: toggleFocus },
@@ -390,23 +444,39 @@ export function Mobile() {
   }}>
     <PlanetStage className="mobile-world" planet={planet}/>
     <header className="between mobile-head"><span>lunlo.</span>{(tab === 'Study' || tab === 'Activity') && <button onClick={openDevices}>
-      {pc ? <Monitor size={16}/> : <MonitorOff size={16}/>} {pc ? 'PC saved' : 'No PC linked'}
+      {pc ? <Monitor size={16}/> : <MonitorOff size={16}/>} {link ? link.view.offline ? 'PC unavailable' : 'PC connected' : pc ? 'PC saved' : 'No PC linked'}
     </button>}</header>
+    {link?.view.temporary && <small id="storageWarning">Keep this page open. Refreshing requires a new PC code.</small>}
+    {link?.view.error && <p role="alert" id="error">{link.view.error}</p>}
+    {link?.view.offline && <button id="retry" className="glass" onClick={() => link.client.sync()}>Retry connection</button>}
     <div className="mobile-content">
       {tab === 'Study' && <section className="study-screen">
         <div className="mobile-timer">
-          <h1>{timer?.isBreak ? (timer.paused !== undefined ? 'Break paused' : 'Break timer') : timer ? timer.paused !== undefined ? 'Focus paused' : timer.space : 'Focus timer'}</h1>
-          <div role="timer">{clock(remaining)}</div>
+          <h1>{active ? space : timer?.isBreak ? (timer.paused !== undefined ? 'Break paused' : 'Break timer') : timer ? timer.paused !== undefined ? 'Focus paused' : timer.space : 'Focus timer'}</h1>
+          <div id={active ? "timer" : undefined} role="timer">{clock(remaining)}</div>
           <div className="mobile-stat"><TrendingUp size={14}/>{today} {today === 1 ? 'minute' : 'minutes'} studied</div>
-          {data.task && <p className="current-task">{space} · {data.task}</p>}
+          {link?.view.waiting && <p role="status">Waiting for PC…</p>}
+          {prep && !timer && <div className="current-task">
+            <p>{prep.task}</p>
+            <strong role="status">{({
+              queued: 'Choose Ready on your PC', ready: 'Ready · Tap Focus', partial: 'Some materials opened. Check your PC.',
+              failed: 'Materials failed to open. Check your PC.', focus: remaining ? 'Timer only · No blocking' : 'Checking the end time with your PC…',
+              complete: 'Focus complete'
+            })[prep.status]}</strong>
+            {prep.status === 'complete' && <p>Finish on Windows to prepare another space.</p>}
+          </div>}
+          {!link && data.task && <p className="current-task">{space} · {data.task}</p>}
         </div>
         <div className="study-actions">{actions.map(({ label, Icon, action }, i) =>
-          <button key={i} className={'glass tile' + (i === 2 ? ' icy' : '')} onClick={action}>
+          <button key={i}
+            id={link && !timer ? sharedIds[i] : undefined}
+            disabled={!!link && !timer && sharedDisabled[i]}
+            className={'glass tile' + (i === 2 ? ' icy' : '')} onClick={action}>
             <Icon size={i === 0 ? 24 : 20}/><span>{i === 0 ? <>Study<br/>spaces</> : label}</span><ArrowUpRight size={16}/>
           </button>)}</div>
       </section>}
       {tab === 'Activity' && <Activity history={history}/>}
-      {tab === 'Devices' && <Devices data={data} patch={patch} back={() => setTab(deviceOrigin)}/>}
+      {tab === 'Devices' && <Devices link={link} data={data} patch={patch} back={() => setTab(deviceOrigin)}/>}
       {(tab === 'Settings' || tab === 'Profile') && <Preferences key={tab} profile={tab === 'Profile'} today={today} data={data} patch={patch} openDevices={openDevices}/>}
     </div>
     <footer className="mobile-dock">
@@ -418,7 +488,18 @@ export function Mobile() {
       <button className={'glass profile-btn' + (tab === 'Profile' ? ' icy' : '')} aria-current={tab === 'Profile' ? 'page' : undefined} aria-label="Profile" onClick={() => setTab('Profile')}><UserRound size={21}/></button>
     </footer>
     {panel && <Sheet key={panel} title={panel} close={close}>
-      {panel === 'Study spaces' && <>
+      {panel === 'Study spaces' && snap && <>
+        {snap.spaces.map(item => <div key={item.id} className="mobile-row space-choice">
+          <button disabled={!!timer || (!!prep && prep.status !== 'queued')} onClick={() => selectSpace(item)}>
+            <Globe planet={planetFor(data.themes, item.name)}/>{item.name}{current?.id === item.id && <Check size={18}/>}
+          </button>
+          <button aria-label={'Change planet for ' + item.name} onClick={() => {
+            setEditingSpace(item.name); setDraft(planetFor(data.themes, item.name)); setProblem(''); setPanel('Change planet');
+          }}><Pencil size={17}/></button>
+        </div>)}
+        <p>{prep && prep.status !== 'queued' ? 'Finish the session on Windows before preparing another space.' : 'Create and edit spaces on your PC.'}</p>
+      </>}
+      {panel === 'Study spaces' && !snap && <>
         {data.spaces.map(name => <div className="mobile-row space-choice" key={name}>
           <button disabled={!!timer && name !== space} onClick={() => { if (name !== space) patch({ space: name }); setPanel(timer ? 'Resume note' : 'Prepare'); }}>
             <Globe planet={planetFor(data.themes, name)}/>{name}{name === space && <Check size={18}/>}
@@ -444,7 +525,8 @@ export function Mobile() {
         {problem && <p role="alert">{problem}</p>}
         <button className="icy wide">{panel === 'New space' ? 'Add space' : 'Save changes'}</button>
       </form>}
-      {panel === 'Prepare' && <form onSubmit={e => {
+      {panel === 'Prepare' && link && choice && <ConnectedDraft link={link} choice={choice} close={close} select={setChoice}/>}
+      {panel === 'Prepare' && !link && <form onSubmit={e => {
         e.preventDefault();
         const fields = new FormData(e.currentTarget);
         patch({ space: String(fields.get('space')), task: String(fields.get('task')).trim(), duration: Number(fields.get('duration')) });
@@ -465,6 +547,14 @@ export function Mobile() {
         patch({ notes: { ...notes, [space]: String(new FormData(e.currentTarget).get('note')).trim() } });
         close();
       }}><label>{space}<textarea name="note" rows={5} maxLength={500} defaultValue={notes[space]} placeholder="Where should you pick up next time?"/></label><button className="icy wide">Save note</button></form>}
+      {panel === 'End focus?' && link && <>
+        <p>End this focus session early on your PC?</p>
+        <button className="icy wide" disabled={!active || link.view.disabled} onClick={() => {
+          if (active) void link.client.sync({ type: 'end', id: prep.id });
+          close();
+        }}>End session</button>
+        <button className="wide" onClick={close}>Keep studying</button>
+      </>}
       {panel === 'End focus?' && timer && <>
         <p>Save your time in Activity and reset the timer?</p>
         <button className="icy wide" onClick={() => {
@@ -483,4 +573,31 @@ export function Mobile() {
       {panel === 'Break complete' && <button className="icy wide" onClick={close}>Done</button>}
     </Sheet>}
   </main>;
+}
+
+function ConnectedDraft({ link, choice, close, select }: {
+  link: Link; choice: Space; close: () => void; select: (item: Space) => void;
+}) {
+  const snap = link.view.snapshot!;
+  const [original] = useState(snap.preparation);
+  const valid = snap.spaces.some(item => item.id === choice.id && item.revision === choice.revision)
+    && original?.id === snap.preparation?.id && original?.status === snap.preparation?.status;
+  if (!valid) return <p id="error" role="alert">Your space or session changed on the PC. Close this sheet and review it before preparing again.</p>;
+  return <form id="draft" onSubmit={event => {
+    event.preventDefault();
+    const fields = new FormData(event.currentTarget);
+    const task = String(fields.get('task')).trim();
+    if (!task || (original && !confirm('Replace the queued task “' + original.task + '”?'))) return;
+    void link.client.sync({ type: 'prepare', spaceId: choice.id, revision: choice.revision,
+      task, minutes: Number(fields.get('duration')), replaceId: original?.id ?? null });
+    close();
+  }}>
+    <label>Study space<select value={choice.id} onChange={e => select(snap.spaces.find(s => s.id === Number(e.target.value))!)}>
+      {snap.spaces.map(s => <option key={s.id} value={s.id}>{s.name}</option>)}
+    </select></label>
+    <label>First task<input id="task" name="task" key={choice.id} required pattern=".*\S.*" maxLength={92} defaultValue={choice.task}/></label>
+    <label>Minutes<input id="minutes" type="number" name="duration" key={choice.id} required min={15} max={120} defaultValue={choice.minutes}/></label>
+    <small>Choose Ready on Windows to open your course materials. Focus starts separately.</small>
+    <button id="prepare" className="icy wide" disabled={link.view.disabled}>{original ? 'Replace preparation' : 'Prepare session'}</button>
+  </form>;
 }

@@ -2,12 +2,18 @@
 
 The browser companion runs inside the Windows app. It shares a timer and a single pending preparation with one browser. Windows stays in charge of opening materials. No account, hosted service or phone installation is involved.
 
+## Shared mobile interface
+
+The paired browser and the website preview use the screens in `website/src/Mobile.tsx` from the Lunlo Pen design. The Windows app serves a local build with the phone client, fonts and planets. Root `npm ci` installs the locked website dependencies and builds the bundle. After editing the mobile sources, run `npm run build:phone` at the root and restart the listener.
+
+**Study**, **Activity**, **Devices**, **Profile** and **Settings** share the same navigation. Tap the PC indicator for Devices. The paired dashboard starts with the spaces Windows supplies and an empty history. Completed sessions include the PC completion timestamp in milliseconds so Activity can count early exits once. Activity, notes, names, planet choices and preferences stay in browser storage for this address. Changing port, browser or device can show a different history. Disconnect on Windows to revoke pairing. Clearing site data removes local history.
+
 ## On one PC
 
 1. Save a space. Open **Settings → Connect phone**. By default the address begins with `http://127.0.0.1` and works only on that computer.
 2. Open that address in a new browser tab. Enter all eight digits shown in Settings. Close the Settings dialog, leaving Lunlo open.
-3. Select the space in the browser, edit the first task and minutes and press **Prepare**. Check the request on Windows. Nothing launches until you choose **Ready** there.
-4. Review any failed launches on the PC. Choose **Start focus** on the phone page. Both screens use the same deadline. End early with confirmation or let time run out. Finish on Windows and save an optional note.
+3. Tap **Study spaces**, select a class, edit the first task and minutes and press **Prepare session**. Check the request on Windows. Nothing launches until you choose **Ready** there.
+4. Review any failed launches on the PC. Choose **Focus** on the phone page. Both screens use the same deadline. End early with confirmation or let time run out. Finish on Windows and save an optional note.
 5. **Settings → Disconnect** stops the listener and revokes access. Closing just the tab does not revoke access. To pair again after closing the tab, losing the code or five incorrect attempts, disconnect and reconnect from Windows.
 
 After the fifth incorrect code the phone pauses pairing immediately. In PC Settings choose **Disconnect**, then **Connect phone**. Open the displayed address again, even if it looks the same, and use the new code.
@@ -46,7 +52,7 @@ Run `node --test test/phone-clock.test.cjs test/phone-https.test.cjs` with Node 
 On a physical phone, record the Windows build, phone OS, browser and outcome for each step.
 
 1. Connect on private Wi-Fi with a trusted certificate. Confirm the displayed IP matches the certificate. Pair, then check that a second browser cannot reuse the code.
-2. Tap **Start focus** during a slow refresh. Expect one request if the session is unchanged. If the PC changed the session, review it before trying again.
+2. Tap **Focus** during a slow refresh. Expect one request if the session is unchanged. If the PC changed the session, review it before trying again.
 3. Disconnect Wi-Fi during focus, sleep the phone for a minute and reconnect. Confirm the countdown catches up to the PC and no materials launch again.
 4. Confirm early exit on the phone and check the Windows acknowledgment. Repeat with the PC disconnected and verify that the phone reports lost access. End the timer on Windows.
 5. Disconnect and reconnect from Windows. Verify that the old tab cannot access the new session and a fresh code works.

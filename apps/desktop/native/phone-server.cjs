@@ -45,7 +45,11 @@ function publicState({ version, spaces, preparation }) {
   if (!validId(id) || !planet(spaceId) || !taskText(task) || !duration(minutes) ||
       !['queued', 'ready', 'partial', 'failed', 'focus', 'complete'].includes(status) ||
       !(deadline === null || Number.isSafeInteger(deadline))) throw Error()
-  return { version, spaces: result, preparation: { id, spaceId, task, minutes, status, deadline } }
+  const shared = { id, spaceId, task, minutes, status, deadline }
+  if (status === 'complete' && Number.isSafeInteger(preparation.completedAt)) {
+    shared.completedAt = preparation.completedAt
+  }
+  return { version, spaces: result, preparation: shared }
 }
 
 function matches(input, expected) {
@@ -63,11 +67,16 @@ async function startPhoneServer({ host, port, tls, phoneDir, snapshot, action })
     throw Error('Missing TLS key or certificate')
   }
 
-  const assets = new Map([
-    ['/', ['text/html', await readFile(join(phoneDir, 'index.html'))]],
-    ['/phone.js', ['text/javascript', await readFile(join(phoneDir, 'phone.js'))]],
-    ['/phone.css', ['text/css', await readFile(join(phoneDir, 'phone.css'))]]
-  ])
+  const assets = new Map([['/', ['text/html', await readFile(join(phoneDir, 'index.html'))]]])
+  // Serve only the companion bundle and its local artwork, never arbitrary paths.
+  for (const [file, mime] of [
+    ['phone.js', 'text/javascript'], ['phone.css', 'text/css'],
+    ['fonts/nunito-variable.ttf', 'font/ttf'], ['fonts/instrument-sans-latin.woff2', 'font/woff2'],
+    ['moon-smooth.png', 'image/png'],
+    ...['earth', 'saturn', 'mars', 'jupiter', 'neptune'].map(name => ['planets/' + name + '.webp', 'image/webp'])
+  ]) {
+    assets.set('/' + file, [mime, await readFile(join(phoneDir, 'build', file))])
+  }
   const code = String(randomInt(100000000)).padStart(8, '0')
   let attempts = 5
   let authorization
@@ -96,7 +105,7 @@ async function startPhoneServer({ host, port, tls, phoneDir, snapshot, action })
     }
     if (method === 'GET' && assets.has(url)) {
       const [type, bytes] = assets.get(url)
-      res.writeHead(200, { 'Content-Type': type + '; charset=utf-8' })
+      res.writeHead(200, { 'Content-Type': type.startsWith('text/') ? type + '; charset=utf-8' : type })
       return res.end(bytes)
     }
     const pair = method === 'POST' && url === '/pair'

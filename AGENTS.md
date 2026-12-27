@@ -22,6 +22,10 @@ When coordinating the Lunlo team, use the existing Frontend, Backend, and Integr
 - Windows v1 website restrictions apply to supported browser profiles, not the whole operating system.
 - Keep essential communication accessible and provide a deliberate early exit.
 
+## Mobile interface
+
+Use the five Lunlo screens in `website/lunlo.pen` and their shared implementation in `website/src/Mobile.tsx` for the paired browser. Preserve Study, Activity, Devices, Profile and Settings, the timer, tile layout, typography, planets and dock. Keep sample data confined to the design preview. Check the actual paired screens at 390 × 844 with `node test/phone-companion.cjs --capture` after rebuilding the phone bundle.
+
 ## Windows study controls
 
 - Keep the study screen simple. Remove duplicate controls and preserve the existing 3D artwork, camera, lighting, and motion when editing the interface.

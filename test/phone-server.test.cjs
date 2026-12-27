@@ -2,7 +2,7 @@
 
 const test = require('node:test')
 const assert = require('node:assert/strict')
-const { mkdtemp, writeFile, rm } = require('node:fs/promises')
+const { mkdir, mkdtemp, writeFile, rm } = require('node:fs/promises')
 const { tmpdir } = require('node:os')
 const { join } = require('node:path')
 const http = require('node:http')
@@ -16,8 +16,11 @@ const settings = { host: '127.0.0.1', port: 0, snapshot: () => state, action: ()
 async function setup(t, overrides = {}) {
   const phoneDir = await mkdtemp(join(tmpdir(), 'lunlo-phone-'))
   t.after(() => rm(phoneDir, { recursive: true, force: true }))
-  for (const file of ['index.html', 'phone.js', 'phone.css', 'private']) {
-    await writeFile(join(phoneDir, file), file)
+  for (const dir of ['fonts', 'planets']) await mkdir(join(phoneDir, 'build', dir), { recursive: true })
+  for (const file of ['index.html', 'private', 'build/phone.js', 'build/phone.css', 'build/moon-smooth.png',
+    'build/fonts/nunito-variable.ttf', 'build/fonts/instrument-sans-latin.woff2',
+    ...['earth', 'saturn', 'mars', 'jupiter', 'neptune'].map(name => 'build/planets/' + name + '.webp')]) {
+    await writeFile(join(phoneDir, file), file.replace('build/', ''))
   }
   const server = await startPhoneServer({ ...settings, phoneDir, ...overrides })
   t.after(server.close)

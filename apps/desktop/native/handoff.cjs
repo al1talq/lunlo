@@ -9,6 +9,9 @@ function handoff(clock = Date.now) {
   function current() {
     if (prep?.status === 'queued' && !claimed && !occupied && clock() >= expiry) prep = null
     if (prep?.status === 'focus' && clock() >= prep.deadline) prep.status = 'complete'
+    if (prep?.status === 'complete' && prep.deadline != null) {
+      prep.completedAt ??= Math.min(clock(), prep.deadline)
+    }
     return prep
   }
   function observe(state) {
