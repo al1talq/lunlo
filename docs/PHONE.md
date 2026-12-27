@@ -48,3 +48,7 @@ On a physical phone, record the Windows build, phone OS, browser and outcome for
 3. Disconnect Wi-Fi during focus, sleep the phone for a minute and reconnect. Confirm the countdown catches up to the PC and no materials launch again.
 4. Confirm early exit on the phone and check the Windows acknowledgment. Repeat with the PC disconnected and verify that the phone reports lost access. End the timer on Windows.
 5. Disconnect and reconnect from Windows. Verify that the old tab cannot access the new session and a fresh code works.
+
+### Browser check without Windows
+
+With the locked Playwright dependency installed, run `npx playwright install chromium --only-shell` followed by `node test/phone-companion.cjs`. This runs the real phone page and HTTP listener on loopback with simulated PC observations. It exercises a phone clock one hour ahead, loss of connectivity, reload, both early-exit choices and preservation of saved defaults. An unrelated class edit keeps the current draft. Changing the selected class or its queued session requires review before resubmission. This check does not open materials or require Electron.
