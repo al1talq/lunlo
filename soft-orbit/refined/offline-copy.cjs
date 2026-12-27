@@ -1,0 +1,28 @@
+﻿const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+const {pathToFileURL}=require('node:url')
+const path=require('node:path')
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome'})
+ try{
+  const page=await browser.newPage({offline:true,viewport:{width:1440,height:900}})
+  const errors=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  page.setDefaultTimeout(8000)
+  const click=a=>page.locator('[data-act="'+a+'"]').first().click()
+  await page.goto(pathToFileURL(path.join(__dirname,'Lunlo.html')).href)
+  await page.waitForSelector('canvas.lit')
+  for(const a of ['signin','approve','edit'])await click(a)
+  await page.fill('#subject','Chemistry')
+  await page.fill('#task','Review chemical bonds')
+  await click('saveSpace')
+  await click('enter')
+  await page.waitForSelector('canvas[data-progress="1.000"]')
+  await click('solo')
+  await click('continue')
+  await click('desktop')
+  await page.waitForSelector('.timer')
+  assert.deepEqual(errors,[])
+  console.log('Offline 3D preview, pairing, create space, landing and desktop-only focus passed.')
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

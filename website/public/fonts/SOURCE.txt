@@ -1,0 +1,4 @@
+Manrope variable font, Latin subset. Source: https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap
+Font binary: https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2
+License source: https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt
+The SIL Open Font License is included as OFL.txt.

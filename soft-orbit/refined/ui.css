@@ -1,0 +1,284 @@
+﻿@font-face{font-family:Instrument;src:url(instrument-sans-latin.woff2);font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;font-family:Instrument,Segoe UI,sans-serif;color:#f4f7fc;background:#050e1e;--ice:#e3f2fa;--soft:#d0deef;--line:#bbdaff44;--pad:4.5vw;--scrim:.87}
+*{box-sizing:border-box}
+body,h1,h2,p,h3{margin:0}
+body{overflow:hidden;isolation:isolate}
+body>*{position:fixed}
+#sky,canvas,#shade,#planets,main{inset:0}
+#sky{background:radial-gradient(ellipse 39% 55% at 68% 44%,#20426b,#0b1a32 51%,transparent 100%),linear-gradient(#030914,#0a1c35)}
+canvas{width:100%;height:100%;transition:filter .3s;pointer-events:none}
+#shade{pointer-events:none;background:linear-gradient(90deg,#0209165c,transparent 53%);transition:opacity .35s}
+.surface #shade{background:linear-gradient(90deg,rgba(3,10,23,.94),rgba(4,13,26,.78) 34%,transparent 69%),linear-gradient(#030911cf,transparent 23%,transparent 75%,#02091388)}
+main{pointer-events:none;display:flex;flex-direction:column;padding:4.7vh var(--pad) 5.2vh}
+button,input,textarea,select{font:inherit;color:inherit}
+button{background:transparent;border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:.64rem;padding:.56rem .84rem;min-height:42px;cursor:pointer;border-radius:9px;font-size:1rem;font-weight:510;transition:background .15s,transform .13s;pointer-events:auto}
+button:hover{background:#ecf7ff19}button:active{transform:scale(.97)}button:disabled{opacity:.53;cursor:default}
+:focus-visible{outline:3px solid #ade2ff;outline-offset:4px}
+button svg,.inline svg{width:1.24em;height:1.24em;stroke-width:1.65;flex:none}
+header,footer,.row,.inline{display:flex;align-items:center;gap:12px}
+header{min-height:48px}
+.brand{font-size:clamp(2rem,2.68vw,3.6rem);font-weight:700;letter-spacing:-.075em;line-height:1;margin-right:18px}
+.grow{flex:1}
+.kicker{color:var(--ice);font-size:.82rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.kicker:before{content:'';display:inline-block;width:34px;height:1px;background:currentColor}
+.content{margin:auto 0;max-width:min(46vw,47rem);max-height:calc(100dvh - 208px);overflow:auto;padding:10px 10px 14px;margin-left:-10px;scrollbar-width:thin;pointer-events:auto;overflow-wrap:anywhere;animation:appear .33s both}
+h1{font-size:clamp(3.5rem,6.75vw,7.15rem);letter-spacing:-.071em;line-height:1.01;font-weight:540;margin:20px 0 18px -.045em;text-wrap:balance}
+h1.long{font-size:clamp(3.2rem,5.55vw,6.7rem)}
+h1.timer{font-size:clamp(5.8rem,9vw,9rem);font-variant-numeric:tabular-nums;letter-spacing:-.045em;line-height:1.07}
+.task{font-size:clamp(1.25rem,1.7vw,1.8rem);line-height:1.32;letter-spacing:-.028em;color:#e5edf8;max-width:29em}
+.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:clamp(25px,4.1vh,46px) 0 13px}
+.primary{padding:0 1.34rem;border-radius:12px;min-height:54px;color:#102c48;background:var(--ice);font-size:1.09rem;font-weight:620;gap:17px;box-shadow:inset 0 1px #fff8}
+.primary:hover{background:#fff}.primary svg{margin-left:12px}
+.minor{font-size:.93rem;font-weight:500}.ghost{border-color:var(--line);background:#10203477}
+.meta,small{color:var(--soft);font-size:.92rem;line-height:1.5}
+.meta{margin-top:12px}
+.status{margin-top:20px;display:flex;gap:7px;align-items:flex-start;flex-direction:column}
+.status button,.plain{justify-content:flex-start;padding:6px 4px;min-height:32px;text-align:left;color:var(--soft);font-size:.96rem}
+footer{min-height:50px;flex-wrap:wrap}
+footer button.nav{width:46px;height:46px;border-radius:50%;border-color:#ffffff70;padding:0}
+.position{margin:0 10px;display:inline-flex;align-items:center;gap:14px;font-size:.84rem;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.position i{height:1px;background:#fff5;width:clamp(48px,7vw,130px)}.position i b{display:block;height:1px;background:#fff}
+kbd{font:500 .76rem Instrument;padding:3px 6px;background:#09152799;border:1px solid #fff4;border-radius:4px}
+#demo{right:var(--pad);bottom:5.35vh;border-color:#d0e4ff57;color:#def;background:#08152ad9;min-height:36px;padding:7px 13px;font-size:.83rem}
+#toast{max-width:85vw;left:50%;bottom:5vh;transform:translateX(-50%);background:#132438;border-radius:10px;padding:14px 20px;box-shadow:0 3px 24px #0003;pointer-events:none;z-index:10}
+#toast:empty{display:none}
+#planets button{position:absolute;border-radius:50%;aspect-ratio:1;translate:-50% -50%;background:none;padding:0}
+#planets span{position:absolute;bottom:calc(100% + 8px);text-align:center;width:max-content;max-width:19vw;white-space:normal;opacity:0;transition:opacity .17s;pointer-events:none;text-shadow:0 1px 6px #000;transform:translateX(var(--edge));font-size:1.09rem}
+#planets button:is(:hover,:focus-visible) span{opacity:1}
+#planets small{display:block;font-size:.86rem}
+#planets button:nth-child(2) span,#planets button:nth-child(4) span{bottom:auto;top:calc(100% + 6px)}
+.surface #planets,.bare main,.bare #demo,.bare #shade,.bare #planets,.bare #toast{display:none}
+dialog{background:#0b192af7;color:inherit;border:1px solid var(--line);border-radius:19px;box-shadow:0 22px 90px #01071366;padding:26px 29px;width:min(475px,94vw);max-height:90dvh;inset:0 var(--pad) 0 auto;margin:auto 0;overflow:auto;scrollbar-width:thin;backdrop-filter:blur(21px)}
+dialog[open]{animation:appear .24s both}dialog::backdrop{background:#020a1540}
+dialog .row{gap:8px;flex-wrap:wrap}dialog .row+.row{margin-top:7px}
+h2{font-size:1.83rem;letter-spacing:-.046em;font-weight:570;flex:1}
+h3{font-weight:570;margin:20px 0 9px;font-size:1.05rem}
+dialog p{color:#d7e2ee;line-height:1.42;margin:13px 0 18px}
+dialog button{font-size:.97rem;text-align:left}
+dialog .line,.launchLine{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:53px;width:100%;padding:9px 1px;justify-content:flex-start;overflow-wrap:anywhere}
+dialog .line small{margin-left:auto;text-align:right}
+dialog .line:hover{border-radius:5px}
+dialog .primary{min-height:46px;font-size:1rem}
+dialog .actions{margin-top:21px;gap:6px}
+label{display:block;margin-top:15px;color:var(--soft);font-size:.93rem}
+input,textarea,select{width:100%;margin-top:6px;border-radius:8px;padding:10px 13px;color:#fff;background:#11243a;border:1px solid #b0d5ff5e;min-height:42px;font-size:1rem}
+input[type=range]{accent-color:var(--ice);min-height:24px;padding:0}
+textarea{min-height:96px;resize:vertical}
+textarea::placeholder,input::placeholder{color:#bbccdc}
+.launchLine{max-width:430px;justify-content:space-between}
+.launchLine button{font-size:.91rem;min-height:35px}
+.note{max-width:460px}
+.notice{display:block;color:#ffe3bc;margin-top:12px}
+label.toggle{display:flex;align-items:center;gap:12px;cursor:pointer;min-height:36px}
+.toggle input{width:20px;min-height:20px;margin:0;accent-color:#a1cdee}
+#demo,.ghost,.primary,dialog{user-select:none}
+@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.large{font-size:118%}.contrast #shade{background:linear-gradient(90deg,#000 0%,#000d 44%,transparent 85%),linear-gradient(#0009,transparent,#0006)}
+.contrast button{border-color:currentColor}.contrast{--soft:white;--line:#fff9}
+@media(max-width:1100px){:root{--pad:3.4vw}header{gap:5px}kbd{display:none}.content{max-width:48vw}.actions{gap:6px}header button{font-size:.92rem}.primary{min-height:48px;padding:0 15px;gap:10px}}
+@media(max-height:740px){main{padding-block:3vh}.actions{margin:19px 0 6px}.content{max-height:calc(100dvh - 142px)}h1{margin:14px 0;font-size:clamp(3.15rem,6vw,5rem)}#demo{bottom:3.3vh}.status{margin-top:9px}}
+@media(max-width:880px){header .label,.wide{display:none}.brand{margin:0}.content{max-width:52vw}.primary svg{margin-left:0}h1.timer{font-size:4.4rem}}
+@media(max-aspect-ratio:92/100),(max-width:660px){
+ main{padding:2vh 5vw 3vh}header{gap:0}header button{padding:7px;min-width:38px}.brand{font-size:1.84rem}
+ .content{margin-top:auto;margin-bottom:1.9vh;max-width:100%;max-height:48dvh}
+ h1,h1.long{font-size:clamp(2.3rem,10.4vw,4.4rem);margin:10px 0}.task{font-size:1.12rem}
+ .actions{margin:14px 0 7px}.status{margin-top:8px}.meta{margin-top:7px}
+ #demo{bottom:3.7vh}footer{gap:6px}.position{gap:8px}
+ dialog{inset:0;margin:auto}
+ #shade,.surface #shade,.contrast #shade{background:linear-gradient(#02081288,transparent 15%,transparent 36%,#040c18eb 52%,#06101c 100%)}
+ .surface .content{max-height:68dvh}.surface #shade{background:linear-gradient(transparent,#041024ef 34%)}
+ .surface .content{background:#05101bcc;border-radius:14px}
+}
+/* The visible sweep of Saturn's rings also selects Saturn. */
+#planets button[data-act="go:1"]::before{content:'';position:absolute;left:50%;top:50%;width:calc(4.14 * var(--radius));height:calc(1.58 * var(--radius));translate:-50% -50%;transform:rotate(-24deg);border-radius:50%;pointer-events:auto}
+#planets button[data-act="go:1"].hero::before{transform:rotate(-14deg);height:calc(1.28 * var(--radius))}
+#planets button[data-act="go:1"].hero span{top:calc(100% + 28px)}
+#planets button[data-act="go:1"].hero:focus-visible{outline:0;box-shadow:none}
+#planets button[data-act="go:1"].hero:focus-visible::before{outline:3px solid #d4efff;outline-offset:8px}
+/* Final optical adjustments */
+h1:not(.timer){letter-spacing:-.037em}
+h1.long{word-spacing:.048em}
+button.primary{font-weight:580}
+.preview .content:focus-within{scrollbar-gutter:auto}
+#planets button.below span{background:#071324e8}
+#planets button.hero.below span{background:transparent}
+#planets button[data-act="go:1"].hero span{top:calc(100% + min(12vh,120px))}
+@media (max-width:1024px){
+ footer button.nav{width:43px;height:43px}
+ .preview .content{max-width:48vw}
+ .actions{gap:.4rem}
+}
+@media(max-aspect-ratio:92/100),(max-width:660px){
+ .preview .content{max-width:100%;margin-top:auto;padding:8px 0 10px 10px}
+ .preview .summary{gap:.86rem}
+ #planets button:not(.hero) span{display:block;font-size:.92rem;max-width:35vw}
+ #planets button:not(.hero) span small{display:none}
+ #planets button:not(.hero):nth-child(n) span{top:calc(100% + 7px);bottom:auto}
+ .preview .sync{display:none}
+}
+@media(max-aspect-ratio:92/100) and (max-height:700px){
+ .preview .content{max-height:44dvh;margin-bottom:8px}
+ .summary{margin-top:.42rem}.actions{margin-top:10px}
+ .preview h1,.preview h1.long{font-size:2rem;margin-block:.42rem}
+ .task{font-size:1rem}
+}
+/* Refine type rhythm and native controls */
+h1{font-weight:540;letter-spacing:-.044em;word-spacing:.022em}
+h1.long{letter-spacing:-.04em}
+.preview h1.long{font-size:clamp(2.55rem,4.78vw,6.25rem)}
+.preview .content{pointer-events:none}
+.preview .content:focus-within{scrollbar-gutter:stable}
+.summary{font-size:1rem;font-weight:450}
+.tools button,.listAction{font-size:1rem;font-weight:490}
+header button{font-weight:480}
+dialog .line{border:0;border-bottom:1px solid #394b62;padding-inline:5px;position:relative}
+dialog .line:hover{border-radius:0;background:#a3c3e814}
+dialog .line:focus-visible{z-index:2}
+dialog .line small{text-align:right}
+dialog .line[data-act=noop]{cursor:default}
+dialog p{overflow-wrap:anywhere}
+dialog .row h2{font-weight:570;letter-spacing:-.025em}
+dialog h3{margin:26px 0 8px}
+dialog .toggle{margin-top:7px}
+dialog .toggle input{border:1px solid #afc4df}
+input[type=checkbox]{appearance:none;display:grid;place-content:center;border-radius:5px;padding:0;background:#15273d}
+input[type=checkbox]:checked{background:var(--ice);border-color:var(--ice)}
+input[type=checkbox]:checked:before{content:'';width:5px;height:10px;transform:translateY(-1px) rotate(45deg);border:solid #102c48;border-width:0 2px 2px 0}
+@media(forced-colors:active){input[type=checkbox]{appearance:auto}}
+#planets button span,#planets button:nth-child(n) span{bottom:calc(100% + 20px)}
+#planets button.below span{bottom:auto;top:calc(100% + 20px)}
+#planets button.hero span{bottom:auto;top:calc(100% + 30px)}
+#planets button[data-act="go:1"] span{bottom:calc(100% + 32px)}
+#planets button.below[data-act="go:1"] span{bottom:auto;top:calc(100% + 32px)}
+#planets button.hero[data-act="go:1"] span{top:calc(100% + min(13vh,135px))}
+@media(max-aspect-ratio:92/100),(max-width:660px){
+ .preview h1.long{font-size:clamp(1.85rem,8.9vw,3.25rem)}
+ .preview .content{margin-bottom:clamp(12px,5.8vh,75px)}
+ .preview .summary{font-size:.94rem}
+ .preview .content:focus-within{scrollbar-gutter:auto}
+ .listAction{font-size:.92rem}
+}
+@media(max-height:690px) and (min-width:661px) and (min-aspect-ratio:93/100){.preview .content{margin-block:auto}.tools{margin-top:.7rem}.preview h1.long{font-size:clamp(1.8rem,4.5vw,3rem)}}
+@media(min-aspect-ratio:92/100){
+ body.surface #shade{background:linear-gradient(90deg,#030a17ed,#040d1acc 39%,transparent 73%),linear-gradient(#030911ec,transparent 27%,transparent 75%,#02091388)}
+ body.surface.contrast #shade{background:linear-gradient(90deg,#000,#000e 46%,transparent 79%),linear-gradient(#000b,transparent)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.reduce *{transition:none!important;animation:none!important}
+#sky{background-size:cover;background-position:center}
+#planets button.hero span{bottom:auto;top:calc(100% + 32px)}
+#planets button:nth-child(5) span{bottom:auto;top:calc(100% + 12px)}
+#planets button span{background:#081423df;padding:7px 12px;border-radius:9px}
+#planets button.hero span{background:transparent}
+@media(max-aspect-ratio:92/100){#planets span{display:none}}
+.travel #shade{background:linear-gradient(90deg,#030914ed,#030914b9 39%,transparent 72%),linear-gradient(#030911b0,transparent 25%)}
+.complete canvas{filter:brightness(1.1) saturate(.93)!important}
+#sky{background-color:#071327}
+@media(min-aspect-ratio:92/100){
+.surface #shade{background:linear-gradient(90deg,#030a17eb,#040d1ac9 38%,transparent 73%),linear-gradient(#030911e0,transparent 25%,transparent 75%,#02091388)}
+.contrast.surface #shade{background:linear-gradient(90deg,#000,#000e 46%,transparent 79%),linear-gradient(#000b,transparent)}
+}
+@media(forced-colors:active){button{border-color:ButtonText}#shade{background:Canvas}.primary{background:Highlight;color:HighlightText}}
+body:not(.surface) #shade{background:linear-gradient(#020713b3,transparent 16%,transparent 82%,#040c1ad9 99%),linear-gradient(90deg,#02091686,#02091652 34%,transparent 51%)}
+body.contrast #shade{background:linear-gradient(90deg,#000 0%,#000d 44%,transparent 85%),linear-gradient(#0009,transparent,#0006)}
+body.travel #shade{background:linear-gradient(90deg,#030914ed,#030914b9 39%,transparent 72%),linear-gradient(#030911b0,transparent 25%)}
+@media(max-aspect-ratio:92/100){body:not(.surface) #shade{background:linear-gradient(#02081299,transparent 15%,transparent 39%,#040c18eb 52%,#06101c 100%)}}
+@media(max-width:550px){.content{pointer-events:auto}footer{padding-right:64px}.position{margin:0 4px}.position i{width:32px}}
+/* Orbit and study views */
+main{z-index:2}
+#toast,#demo,.skipTravel{z-index:3}
+:root{--line:#91a6be9c}
+h1{letter-spacing:-.059em;line-height:1.04;font-weight:560;margin-top:1.15rem;margin-bottom:1rem}
+h1:focus{outline:none}
+.preview h1.long{font-size:clamp(2.6rem,4.88vw,6rem)}
+.task{letter-spacing:-.018em}
+.kicker{font-weight:600;letter-spacing:.19em}
+.kicker:before{width:28px}
+.summary,.summary span,.tools{display:flex;align-items:center;flex-wrap:wrap}
+.summary{margin-top:1.15rem;gap:1.35rem;color:var(--soft);font-weight:470}
+.summary span{gap:.56rem}
+.summary svg{width:1.16em;height:1.16em;stroke-width:1.65}
+.tools{margin-top:1rem;gap:1rem}
+.listAction{padding:.7rem .8rem;gap:.72rem}
+.actions{gap:1rem}
+.primary{padding-inline:1.45rem;min-height:56px;letter-spacing:-.012em;border-radius:11px;font-weight:600;gap:1.15rem}
+.primary svg{margin-left:.52rem}
+.primary:hover{box-shadow:0 4px 18px #78c1eb22}
+button:hover{transition-duration:.13s}button:active{transition-duration:.1s}
+button:focus-visible{outline:3px solid #d4efff;outline-offset:3px;box-shadow:0 0 0 3px #102a46}
+.sync{font-size:.89rem;color:var(--soft);margin-left:auto;margin-right:6.1rem}
+#demo{font-size:.88rem}
+dialog{border-radius:16px;background:#0b192afc;backdrop-filter:none;border-color:#445469;padding:28px 30px}
+dialog .line,.launchLine{border-radius:0;border-color:#43536a;line-height:1.4}
+dialog .line small{flex-shrink:0;max-width:48%}
+dialog .line:hover{background:#afdaf811}
+dialog .row{margin-bottom:6px}
+dialog h2{font-weight:590;letter-spacing:-.038em}
+dialog input,dialog textarea,dialog select,textarea{border-color:#7188a2}
+dialog input[type=checkbox]{accent-color:#c9e5ff}
+dialog button{font-size:1rem}
+dialog .notice:empty{display:none}
+#planets button{border:none;min-height:0;transition:none}
+#planets button[hidden]{display:none}
+body.switching #planets button span{opacity:0}
+body:not(.surface) #shade::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .22s;background:linear-gradient(90deg,#020813bc,#020813a8 34%,transparent 60%),linear-gradient(#02071399,transparent 21%,transparent 76%,#02071388)}
+body.switching:not(.surface) #shade::after{opacity:1}
+@media(max-aspect-ratio:92/100),(max-width:660px){
+ body:not(.surface) #shade::after{background:linear-gradient(transparent 34%,#040c18ea 53%,#06101c)}
+}
+#planets button:active{transform:none}
+#planets button span,#planets button:nth-child(n) span{bottom:calc(100% + 13px);top:auto;width:max-content;max-width:21vw;font-size:1rem;font-weight:560;background:#071324eb;line-height:1.4;border-radius:8px}
+#planets button.below span{bottom:auto;top:calc(100% + 13px)}
+#planets button.hero span{background:transparent}
+#planets button.hero:focus-visible{outline-offset:10px}
+#planets button span small{font-size:.88rem;color:#cddef4;font-weight:450}
+.skipTravel{display:none;right:calc(var(--pad) + 85px);bottom:5.35vh;background:#08152ad9;color:#e8f5ff;border-color:var(--line);min-height:36px;font-size:.9rem}
+.travel:not(.bare) .skipTravel{display:inline-flex}
+@media(max-width:1080px){
+ .actions{gap:.6rem}.primary{min-height:50px;padding-inline:1.05rem}
+ .listAction{padding:.6rem}.brand{margin-right:5px}
+}
+@media(max-width:880px){
+ .sync{display:none}.summary{margin-top:.8rem;font-size:.94rem}
+ .primary svg{margin:0}.actions{gap:.5rem}.primary{gap:.65rem}
+ .listAction{font-size:.94rem}.preview h1.long{font-size:2.65rem}
+}
+@media(max-height:740px){h1{margin-block:12px}.skipTravel{bottom:3.3vh}}
+@media(max-aspect-ratio:92/100),(max-width:660px){
+ .preview h1.long{font-size:clamp(2rem,8.8vw,3.4rem)}
+ h1,h1.long{margin-block:.62rem}
+ .summary{gap:1rem;font-size:.94rem}
+ .skipTravel{bottom:3.7vh}.primary{min-height:46px;padding-inline:1rem}.listAction{padding:.3rem}
+ .tools{gap:.55rem;margin-top:.65rem}
+ dialog{padding:20px}
+}
+@media(max-aspect-ratio:92/100),(max-width:660px){
+ .preview .content{margin-bottom:clamp(6px,3vh,28px);max-height:calc(47dvh - 72px);pointer-events:auto}
+ .preview .actions{margin-top:14px}
+ .preview .summary{margin-top:10px}
+}
+@media(min-width:661px) and (min-aspect-ratio:93/100){
+ #planets button.lowerSlot:nth-child(n) span{top:calc(100% + 6px);bottom:auto;max-width:26vw;padding:4px 9px;white-space:nowrap}
+ #planets button.lowerSlot:nth-child(n) small{display:none}
+}
+@media(max-height:610px) and (max-width:660px){
+ .preview .content{max-height:calc(47dvh - 54px)}
+ .preview .actions{margin-top:9px}
+ .preview h1.long{font-size:clamp(1.8rem,8vw,2.55rem)}
+}
+
+/* Controls only. The scene retains its original hit geometry and lighting. */
+.materials,.planetEdit{min-height:42px;color:var(--ice)}
+button.materials:hover,button.materials:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.materialRow{display:flex;align-items:center;gap:8px;border-bottom:1px solid #43536a}
+dialog .materialRow .line{min-width:0;flex:1;border:0}
+.materialRow button:last-child{width:42px;flex:none;padding:0;color:var(--soft)}
+.materialRow button:last-child svg{width:17px;height:17px}
+button.planetEdit{padding:0 5px 0 0;font-size:.82rem;gap:12px}
+.planetEdit svg{width:15px;height:15px}
+#planets .hero span svg{vertical-align:middle;margin-right:4px;width:17px}
+dialog .line .kind{display:block;text-align:left;max-width:100%;font-size:.84rem}
+dialog .line .grow{min-width:0}
+dialog input[type=file]{max-width:100%;padding:10px}
+.summary{row-gap:0}
+@media(max-width:520px){.summary{column-gap:10px}.summary .materials{font-size:.9rem}}
