@@ -139,7 +139,12 @@ async function sync(action, code) {
     const next = action ? await request('/action', { version: 1, ...action }) : await request('/state')
     if (next.version !== 1) throw Error()
     const changed = JSON.stringify(snapshot) !== JSON.stringify(next)
-    canSubmit = !changed
+    // An edit to another class should not discard a task being typed.
+    const editing = !action && selected && !draft.hidden
+    const keepDraft = editing && next.spaces.some(space =>
+      space.id === selected.id && space.revision === selected.revision) &&
+      JSON.stringify(next.preparation) === JSON.stringify(snapshot?.preparation)
+    canSubmit = !changed || keepDraft
     const recovered = !retry.hidden
     retry.hidden = true
     if (changed || recovered || action) error.textContent = ''
@@ -154,7 +159,10 @@ async function sync(action, code) {
       error.textContent = 'Windows hasn’t confirmed the timer change. Check your PC.'
     }
     snapshot = next
-    if (changed || action) render()
+    if (changed && editing && !keepDraft) {
+      error.textContent = 'Your space or session changed on the PC. Review it before preparing again.'
+    }
+    if ((changed && !keepDraft) || action) render()
     else tick()
   } catch (status) {
     if (status === 401) {
