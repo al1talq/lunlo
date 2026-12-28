@@ -10,7 +10,7 @@ const { spawnSync } = require('node:child_process');
 const { createStore } = require('../apps/desktop/native/store.cjs');
 
 async function fixture(t) {
-  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'lunlo-test-'));
+  const dir = await fs.mkdtemp(path.join(await fs.realpath(os.tmpdir()), 'lunlo-test-'));
   t.after(() => fs.rm(dir, { recursive: true, force: true }));
   const launches = [];
   const store = (choose = async () => null, launch = async (...args) => launches.push(args)) =>
@@ -140,4 +140,18 @@ test('launch errors stay private and failed operations are not repeated', async 
   assert.doesNotMatch(result.message, /private/);
   assert.equal((await store().open(id, op)).status, 'skipped');
   assert.deepEqual(launches, []);
+});
+
+test('picker rejects redirected parent directories and accepts Windows case variants', async t => {
+  const { store, dir } = await fixture(t);
+  const real = path.join(dir, 'Materials');
+  const alias = path.join(dir, 'Other');
+  await fs.mkdir(real);
+  await fs.writeFile(path.join(real, 'Notes.pdf'), 'fixture');
+  await fs.symlink(real, alias, process.platform === 'win32' ? 'junction' : 'dir');
+  await assert.rejects(store(async () => path.join(alias, 'Notes.pdf')).pick('file'));
+  if (process.platform === 'win32') {
+    const item = await store(async () => path.join(dir, 'materials', 'Notes.pdf')).pick('file');
+    assert.equal(item.kind, 'file');
+  }
 });

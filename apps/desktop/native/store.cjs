@@ -30,7 +30,13 @@ async function inspect(kind, target) {
   const ext = path.extname(target).toLowerCase();
   if (!(kind === 'file' && documents.has(ext) || kind === 'app' && ext === '.exe')) throw new Error();
   const stat = await fs.lstat(target, { bigint: true });
-  if (!stat.isFile() || await fs.realpath(target) !== target) throw new Error();
+  if (!stat.isFile()) throw new Error();
+  const resolved = await fs.realpath(target);
+  // Windows can report a different drive or directory case for the same path.
+  // Keep rejecting redirected paths, including junctions and directory symlinks.
+  if (resolved !== target && (process.platform !== 'win32' || resolved.toLowerCase() !== target.toLowerCase())) {
+    throw new Error();
+  }
   // Documents can change as students edit them. Require approval again after an app update.
   if (kind === 'app') return [stat.dev, stat.ino, stat.size, stat.mtimeNs].join('-');
   return null;
