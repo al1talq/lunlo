@@ -1,0 +1,49 @@
+name: Lunlo release checks
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'apps/**'
+      - 'website/**'
+      - 'test/**'
+      - 'package*.json'
+      - '.github/workflows/release-checks.yml'
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            website/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm --prefix website run build:mobile
+      - run: npx playwright install chromium webkit
+      - run: node test/mobile-release.cjs
+      - run: node test/phone-companion.cjs
+      - run: node test/phone-flow.cjs
+      - run: node test/unlock.cjs
+      - run: npm run dist
+      - run: npm run test:packaged
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lunlo-Windows-x64-unsigned-preview
+          path: dist/Lunlo-Setup-*-x64.exe
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lunlo-Mobile
+          path: website/dist/Lunlo.html
+          if-no-files-found: error

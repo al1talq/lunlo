@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "build:mobile": "node build-mobile.js",
     "build:phone": "node build-phone.js",
     "dev": "vite --host 0.0.0.0 --configLoader native",
     "build": "tsc -b && vite build --configLoader native",

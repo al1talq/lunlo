@@ -5,7 +5,7 @@ import { ArrowUpRight, Bell, Check, ChevronLeft, ChevronRight, Clock, Coffee, Do
 import './mobile.css';
 import { Globe, PlanetPicker, PlanetStage } from './PlanetPicker';
 import { nextPlanet, planetFor, type Planet } from './planets';
-import { useStudyStore, clock, dayAt, type Session, type Data } from './studyStore';
+import { standalone, useStudyStore, clock, dayAt, type Session, type Data } from './studyStore';
 
 import type { Phone, PhoneView, Space } from './phoneClient';
 
@@ -213,7 +213,7 @@ function Devices({ data, patch, back, link }: SettingsProps & { back: () => void
         <ChevronRight size={18}/>
       </button>
     ))}
-    {!data.pc && <p className="no-pc" role="status">No PC linked.</p>}
+    {!data.pc && <p className="no-pc" role="status">No PC linked.{standalone && ' For shared focus, open Settings on Windows, choose Connect phone and use the address shown there. This standalone timer stays separate.'}</p>}
     {device && name && <Sheet key={String(confirming)} title={confirming ? 'Disconnect device?' : name} close={close}>
       {confirming ? <>
         <p>This removes {name} from your saved devices here. Your study history and notes will stay on this phone.</p>
@@ -322,7 +322,7 @@ function Preferences({ data, patch, openDevices, profile = false, today }: Setti
 }
 
 export function Mobile({ link }: { link?: Link }) {
-  const { data, patch, finish, saveSpace, record } = useStudyStore();
+  const { data, patch, finish, saveSpace, record, reset } = useStudyStore();
   const snap = link?.view.snapshot;
   const prep = snap?.preparation;
   const [choice, setChoice] = useState<Space | null>(null);
@@ -402,6 +402,12 @@ export function Mobile({ link }: { link?: Link }) {
     setChoice(item);
     setPanel('Prepare');
   }
+  function prepareLocal() {
+    if (data.spaces.length) return setPanel('Prepare');
+    setProblem('');
+    setDraft('Moon');
+    setPanel('New space');
+  }
   const sharedIds = [
     'spaces', active ? 'end' : prep?.status === 'queued' ? 'cancel' : 'openPrepare',
     ready ? 'start' : undefined, undefined
@@ -431,7 +437,7 @@ export function Mobile({ link }: { link?: Link }) {
   ];
   const actions = link && !timer ? connectedActions : [
     { label: 'Study spaces', Icon: LayoutGrid, action: () => setPanel('Study spaces') },
-    { label: timer?.isBreak ? 'End break' : timer ? 'End focus' : 'Prepare', Icon: ListChecks, action: () => timer?.isBreak ? patch({ timer: null }) : setPanel(timer ? 'End focus?' : 'Prepare') },
+    { label: timer?.isBreak ? 'End break' : timer ? 'End focus' : 'Prepare', Icon: ListChecks, action: () => timer?.isBreak ? patch({ timer: null }) : timer ? setPanel('End focus?') : prepareLocal() },
     { label: timer ? timer.paused !== undefined ? 'Resume' : 'Pause' : 'Focus', Icon: timer ? timer.paused !== undefined ? Play : Pause : Scan, action: toggleFocus },
     { label: 'Resume note', Icon: NotebookPen, action: () => setPanel('Resume note') },
   ];
@@ -446,6 +452,7 @@ export function Mobile({ link }: { link?: Link }) {
     <header className="between mobile-head"><span>lunlo.</span>{(tab === 'Study' || tab === 'Activity') && <button onClick={openDevices}>
       {pc ? <Monitor size={16}/> : <MonitorOff size={16}/>} {link ? link.view.offline ? 'PC unavailable' : 'PC connected' : pc ? 'PC saved' : 'No PC linked'}
     </button>}</header>
+    {standalone && <small className="temporary-warning" role="status">Storage unavailable. Changes will last only until you close this page.</small>}
     {link?.view.temporary && <small id="storageWarning">Keep this page open. Refreshing requires a new PC code.</small>}
     {link?.view.error && <p role="alert" id="error">{link.view.error}</p>}
     {link?.view.offline && <button id="retry" className="glass" onClick={() => link.client.sync()}>Retry connection</button>}
@@ -478,7 +485,16 @@ export function Mobile({ link }: { link?: Link }) {
       </section>}
       {tab === 'Activity' && <Activity history={history}/>}
       {tab === 'Devices' && <Devices link={link} data={data} patch={patch} back={() => setTab(deviceOrigin)}/>}
+      {tab === 'Settings' && standalone && timer && <p role="status">End the current timer before clearing data.</p>}
       {(tab === 'Settings' || tab === 'Profile') && <Preferences key={tab} profile={tab === 'Profile'} today={today} data={data} patch={patch} openDevices={openDevices}/>}
+      {standalone && tab === 'Settings' && <div className="local-privacy">
+        <p>Spaces, activity and notes stay in this browser. Export history before clearing data.</p>
+        <button className="glass wide" disabled={!!timer} onClick={() => {
+          if (confirm('Permanently clear your spaces, notes, activity, profile and preferences in this browser?')) {
+            reset(); setTab('Study');
+          }
+        }}>Clear local data</button>
+      </div>}
     </div>
     <footer className="mobile-dock">
       <nav className="glass" aria-label="Main tabs">{(Object.keys(tabs) as (keyof typeof tabs)[]).map(name => {

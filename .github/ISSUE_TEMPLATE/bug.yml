@@ -5,7 +5,7 @@ labels: ["type:bug"]
 body:
   - type: markdown
     attributes:
-      value: "Lunlo is currently a planning foundation. Use synthetic examples; omit secrets, personal study content, and local file paths."
+      value: "Lunlo is in preview. Use synthetic examples; omit secrets, personal study content, and local file paths."
   - type: textarea
     id: problem
     attributes:

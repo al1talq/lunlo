@@ -2,9 +2,11 @@
 import { planets, type Planet } from './planets';
 import './planets.css';
 
+declare global { interface Window { lunloArtwork?: Record<string, string> } }
+
 export function Globe({ planet }: { planet: Planet }) {
   return <span className="globe" data-globe={planet} aria-hidden="true">
-    <img src={planet === 'Moon' ? '/moon-smooth.png' : '/planets/' + planet.toLowerCase() + '.webp'} alt="" draggable={false}/>
+    <img src={window.lunloArtwork?.[planet] ?? (planet === 'Moon' ? '/moon-smooth.png' : '/planets/' + planet.toLowerCase() + '.webp')} alt="" draggable={false}/>
   </span>;
 }
 
