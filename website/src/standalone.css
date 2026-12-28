@@ -1,0 +1,5 @@
+.local-privacy { padding: 0 6px 24px; color: var(--muted); line-height: 1.45; }
+.local-privacy p { margin: 12px 0; }
+.temporary-warning { display: none; }
+.session-only .temporary-warning { display: block; padding: 8px 0; }
+#offline-warning { position: fixed; top: 0; background: #102c48; color: white; padding: 4px; }

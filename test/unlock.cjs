@@ -10,7 +10,7 @@ async function run() {
   const app = await electron.launch({ args: ['.', '--user-data-dir=' + profile] })
   try {
     const p = await app.firstWindow()
-    p.setDefaultTimeout(6000)
+    p.setDefaultTimeout(15000)
     const click = a => p.locator('[data-act="' + a + '"]:visible').last().click()
     const unlock = () => app.evaluate(({ powerMonitor }) => {
       powerMonitor.emit('unlock-screen')

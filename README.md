@@ -8,11 +8,15 @@
 
 Pick a class on your phone. Open its materials on Windows. Start when you’re ready.
 
-[Quick start](#quick-start) · [Connect a phone](docs/PHONE.md) · [Windows guide](docs/WINDOWS.md) · [Roadmap](docs/ROADMAP.md)
+[Download mobile](https://github.com/al1talq/lunlo/raw/refs/heads/main/downloads/Lunlo.html) · [Windows setup](#quick-start) · [Connect a phone](docs/PHONE.md) · [Windows guide](docs/WINDOWS.md) · [Roadmap](docs/ROADMAP.md)
 
 ![A saved Chemistry space on the Moon in Lunlo for Windows](docs/images/orbit.jpg)
 
 </div>
+
+## Standalone mobile
+
+[Download Lunlo.html](https://github.com/al1talq/lunlo/raw/refs/heads/main/downloads/Lunlo.html) and open it in a browser that supports local HTML. Use **Focus** immediately or **Prepare** to create a space. It runs offline, keeps data in the browser and needs no Windows PC. See [mobile installation, limitations and privacy](docs/MOBILE.md).
 
 ## Quick start
 

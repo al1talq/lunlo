@@ -4,14 +4,20 @@ import type { Planet, Themes } from './planets';
 export type Session = { preparationId?: string; space: string; start: number; seconds: number };
 type Timer = { space: string; start: number; end: number; duration: number; paused?: number; isBreak?: boolean };
 const connected = document.documentElement.hasAttribute('data-companion');
-const key = connected ? 'lunlo-companion-v1' : 'lunlo-mobile-v1';
+export const standalone = document.documentElement.hasAttribute('data-standalone');
+const key = standalone ? 'lunlo-standalone-v1' : connected ? 'lunlo-companion-v1' : 'lunlo-mobile-v1';
+let temporary = false;
 let memory: string | null = null;
 function read() {
-  try { return localStorage.getItem(key) ?? memory; } catch { return memory; }
+  if (temporary) return memory;
+  try { return localStorage.getItem(key); } catch { temporary = true; return memory; }
 }
 function write(value: string) {
   memory = value;
-  try { localStorage.setItem(key, value); } catch { /* Keep the page usable without browser storage. */ }
+  if (!temporary) {
+    try { localStorage.setItem(key, value); } catch { temporary = true; }
+  }
+  if (temporary) document.documentElement.classList.add('session-only');
 }
 const defaults = { breakMinutes: 5, goal: 0, sound: false, vibration: false, themes: {} as Themes };
 
@@ -23,20 +29,23 @@ export function dayAt(offset: number) {
 }
 
 function initialData() {
-  const spaces = connected ? [] : ['Chemistry', 'Calculus', 'English'];
-  const history: Session[] = connected ? [] : [12, 25, 40, 0, 30, 20, 15].flatMap((minutes, i) => {
+  const spaces = connected || standalone ? [] : ['Chemistry', 'Calculus', 'English'];
+  const history: Session[] = connected || standalone ? [] : [12, 25, 40, 0, 30, 20, 15].flatMap((minutes, i) => {
     const date = dayAt(-i);
     date.setHours(9, 30);
     return minutes ? [{ space: spaces[i % spaces.length], start: Math.min(+date, Date.now() - minutes * 60000), seconds: minutes * 60 }] : [];
   });
   return { ...defaults, spaces, space: spaces[0] ?? '', notes: {} as Record<string, string>, tasks: {} as Record<string, string>, task: '', duration: 25,
-    name: '', phone: connected && !/iPhone/.test(navigator.userAgent) ? 'This phone' : 'iPhone', pc: (connected ? 'Windows PC' : null) as string | null, reduced: false, history, timer: null as Timer | null };
+    name: '', phone: (connected || standalone) && !/iPhone/.test(navigator.userAgent) ? 'This phone' : 'iPhone', pc: (connected ? 'Windows PC' : null) as string | null, reduced: false, history, timer: null as Timer | null };
 }
 export type Data = ReturnType<typeof initialData>;
 function loadData(): Data {
   const saved = read();
   if (!saved) return initialData();
-  const { online, ...data } = JSON.parse(saved);
+  let parsed;
+  try { parsed = JSON.parse(saved); } catch { return initialData(); }
+  if (!Array.isArray(parsed?.spaces) || !Array.isArray(parsed.history)) return initialData();
+  const { online, ...data } = parsed;
   return { ...defaults, tasks: {}, phone: 'iPhone', pc: typeof online === 'boolean' ? 'Windows PC' : null, ...data };
 }
 export const clock = (seconds: number) => [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
@@ -85,7 +94,12 @@ export function useStudyStore() {
     setData(next);
     return true;
   }, []);
-  return { data, patch, finish, saveSpace, record };
+  function reset() {
+    const clean = initialData();
+    write(JSON.stringify(clean));
+    setData(clean);
+  }
+  return { data, patch, finish, saveSpace, record, reset };
 }
 
 function finishTimer(timer: Timer) {
