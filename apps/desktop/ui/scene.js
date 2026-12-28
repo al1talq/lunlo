@@ -5,7 +5,13 @@ import {world} from './terrain.js'
 const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>clamp(x)**2*(3-2*clamp(x))
 export const worlds=['Moon','Saturn','Earth','Mars','Neptune','Jupiter']
 export function stage(canvas,hit){
- const r=new T.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'})
+ // Use the bundled planet images when a software renderer would stall input.
+ const r=new T.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance',failIfMajorPerformanceCaveat:true})
+ const gl=r.getContext(),info=gl.getExtension('WEBGL_debug_renderer_info')
+ if(info&&/SwiftShader|Microsoft Basic Render|llvmpipe/i.test(gl.getParameter(info.UNMASKED_RENDERER_WEBGL))){
+  r.dispose()
+  throw new Error('Using static planet artwork on software graphics.')
+ }
  const s=new T.Scene(),camera=new T.PerspectiveCamera(45,1.6,.03,165)
  const nodes=worlds.map(name=>{const n=planet(name);s.add(n);return n})
  const seed=[[.68,.48,.297,8],[.334,.168,.061,17],[.418,.78,.069,12],[.855,.179,.034,19],[.225,.835,.036,16],[.93,.704,.044,17]]

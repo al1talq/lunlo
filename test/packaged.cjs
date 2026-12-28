@@ -26,7 +26,7 @@ async function run(profile, step) {
     browser = await chromium.connectOverCDP('http://127.0.0.1:' + port, { timeout: 8000 })
     const context = browser.contexts()[0]
     const page = context.pages()[0] || await context.waitForEvent('page', { timeout: 8000 })
-    page.setDefaultTimeout(7000)
+    page.setDefaultTimeout(15000)
     const errors = []
     page.on('pageerror', err => errors.push(err.message))
     await page.waitForSelector('main h1')

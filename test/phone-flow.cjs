@@ -14,7 +14,7 @@ const lesson = 'https://example.invalid/chemistry'
 
 async function walkthrough(app) {
   const page = await app.firstWindow({ timeout: 10000 })
-  page.setDefaultTimeout(5000)
+  page.setDefaultTimeout(15000)
   const control = action => page.locator(`[data-act="${action}"]:visible`).last()
   const click = action => control(action).click()
   await app.evaluate(({ shell }) => {

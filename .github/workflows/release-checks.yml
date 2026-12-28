@@ -1,5 +1,8 @@
 name: Lunlo release checks
 on:
+  push:
+    branches: [main]
+    paths: ['docs/releases/preview-1.md']
   workflow_dispatch:
   pull_request:
     branches: [main]
@@ -16,21 +19,24 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: npm
           cache-dependency-path: |
             package-lock.json
             website/package-lock.json
-      - run: npm ci
+      - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npm --prefix website run build:mobile
       - run: npx playwright install chromium webkit
-      - run: node test/mobile-release.cjs
+      - name: Run mobile tests against the downloadable file
+        run: |
+          Copy-Item downloads/Lunlo.html website/dist/Lunlo.html -Force
+          node test/mobile-release.cjs
       - run: node test/phone-companion.cjs
       - run: node test/phone-flow.cjs
       - run: node test/unlock.cjs
@@ -47,3 +53,29 @@ jobs:
           name: Lunlo-Mobile
           path: website/dist/Lunlo.html
           if-no-files-found: error
+  preview:
+    needs: windows
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: Lunlo-Windows-x64-unsigned-preview
+          path: preview
+      - name: Create the tested preview once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag=v0.2.0-preview.1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          cp downloads/Lunlo.html preview/
+          (cd preview && sha256sum Lunlo.html Lunlo-Setup-0.2.0-x64.exe > SHA256SUMS.txt)
+          gh release create "$tag" --prerelease --target "$GITHUB_SHA" \
+            --title "Lunlo 0.2.0 · Study preview" --notes-file docs/releases/preview-1.md \
+            preview/Lunlo.html preview/Lunlo-Setup-0.2.0-x64.exe preview/SHA256SUMS.txt
